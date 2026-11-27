@@ -31,6 +31,14 @@ TRACKED_REGISTRY_BYTES = [
     FOUR_MEME_ROUTER_BYTES,
 ]
 
+# Flap bonding-curve Portal on BNB Chain (docs.flap.sh -> Deployed Contract Addresses -> Bonding curve protocol). It emits TokenCreated
+# and FlapNFTGated for every launch; chain/flap.py reads them. Deliberately NOT in TRACKED_REGISTRY_BYTES: every Flap token's code
+# references the Portal, so that list would make all of them look like Agent ID mints.
+FLAP_PORTAL = "0xe2cE6ab80874Fa9Fa2aAE65D277Dd6B8e65C9De0"
+
+# Flap's VaultPortal (launches a tax token with its vault, through the Portal). Listed below in VAULT_FACTORIES, where it has always been.
+FLAP_VAULT_PORTAL = "0x90497450f2a706f1951b5bdda52B4E5d16f34C06"
+
 DEFAULT_WALLET = os.environ.get("AGENT_WALLET", "0xA3FbE3664dB8478c094dD36b2BB306d72CBCb37A")
 
 # On-Chain DEX & Infrastructure Addresses
@@ -50,9 +58,10 @@ USDC_ADDRESS = "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"
 
 # Recognized Launchpad & Vault Factories
 VAULT_FACTORIES = [
-    "0x90497450f2a706f1951b5bdda52b4e5d16f34c06",  # Flap Vault Factory (AIDROP, etc.)
+    "0x90497450f2a706f1951b5bdda52b4e5d16f34c06",  # Flap VaultPortal (AIDROP, etc.), see FLAP_VAULT_PORTAL
     FOUR_MEME_FACTORY.lower(),                       # Four.meme Token Factory / AMAP
-    FOUR_MEME_ROUTER.lower()                         # Four.meme Buy Router
+    FOUR_MEME_ROUTER.lower(),                        # Four.meme Buy Router
+    FLAP_PORTAL.lower(),                             # Flap Portal (bonding curve launches and trades)
 ]
 
 
@@ -67,5 +76,6 @@ def known_infra_addresses() -> set:
         FOUR_MEME_FACTORY.lower(),
         FOUR_MEME_ROUTER.lower(),
         PANCAKE_ROUTER_V2.lower(),
+        FLAP_PORTAL.lower(),
         "0x13f4ea83d0bd40e75c8222255bc855a974568dd4",
     }

@@ -33,7 +33,7 @@ from chain.rpc import (  # noqa: F401  (moved to chain/rpc.py; re-exported so `m
     BscRpcClient, build_rpc_endpoints, clean_chain_text, decode_string, keccak_selector, _UNSAFE_TEXT_RE,
 )
 from chain.addresses import (  # noqa: F401  (moved to chain/addresses.py; re-exported so `monitor.X` keeps working)
-    AGENT_ID_BYTES, AGENT_ID_REGISTRY, BNCB_ADDRESS, DEFAULT_WALLET, FOUR_MEME_FACTORY, FOUR_MEME_FACTORY_BYTES, FOUR_MEME_ROUTER,
+    AGENT_ID_BYTES, AGENT_ID_REGISTRY, BNCB_ADDRESS, DEFAULT_WALLET, FOUR_MEME_FACTORY, FOUR_MEME_FACTORY_BYTES, FLAP_PORTAL, FLAP_VAULT_PORTAL, FOUR_MEME_ROUTER,
     FOUR_MEME_ROUTER_BYTES, PANCAKE_FACTORY_V2, PANCAKE_ROUTER_V2, SPACE_ID_MASTER_BYTES, SPACE_ID_MASTER_REGISTRY,
     TRACKED_REGISTRY_BYTES, USD1_ADDRESS, USDC_ADDRESS, USDT_ADDRESS, VAULT_FACTORIES, WBNB_ADDRESS, known_infra_addresses,
 )
