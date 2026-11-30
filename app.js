@@ -3744,11 +3744,26 @@ function updateProxyCount() {
 // (chain/launchpads.py), so when it is present it is the answer. Records without it (stored before the label existed, or not yet
 // labelled) fall back to isLaunchpadDropHeuristic: that is a loose guess (any proxy clone, fair-mint or launchpad-ish signal text),
 // kept only so those records do not vanish from the tab. It is NOT attribution.
-const LAUNCHPAD_LABELS = ['four.meme', 'flap'];
+// Every launchpad the worker can label (chain/launchpads.py CREATION_EVENTS) may appear here for a nicer name and colour. A label
+// that is NOT listed still counts as a launchpad drop and still gets a badge (its own text, neutral colour), so adding a launchpad
+// on the worker side needs no change in this file.
+const LAUNCHPAD_BADGES = {
+  'four.meme': { name: 'Four.meme', color: '#f0b90b' },
+  'flap': { name: 'Flap', color: '#4cc9ff' },
+};
+function launchpadLabel(d) {
+  return String((d && d.launchpad) || '').trim().toLowerCase();
+}
+function launchpadBadgeHtml(d) {
+  const label = launchpadLabel(d);
+  if (!label) return '';
+  const meta = LAUNCHPAD_BADGES[label] || { name: label, color: '#9aa4b2' };
+  const c = meta.color;
+  return ` <span class="badge badge-launchpad" style="color: ${c}; border-color: ${c}66; background: ${c}1f;" title="Created through ${escapeHtml(meta.name)} (read from its own on-chain creation event)">${escapeHtml(meta.name)}</span>`;
+}
 function isLaunchpadDrop(d) {
   if (!d) return false;
-  const label = String(d.launchpad || '').toLowerCase();
-  if (label) return LAUNCHPAD_LABELS.includes(label);
+  if (launchpadLabel(d)) return true;
   return isLaunchpadDropHeuristic(d);
 }
 
@@ -6719,7 +6734,7 @@ function renderTable(keepLimit = false) {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-floor" data-label="DEX PRICE"><span class="cell-val">${cellFloor}</span></td>
@@ -6736,7 +6751,7 @@ function renderTable(keepLimit = false) {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-holders" data-label="${isPort ? 'HOLDINGS' : 'HOLDERS / BUYS'}"><span class="cell-val">${cellHolders}</span></td>
@@ -7072,7 +7087,7 @@ function appendNextTableBatch() {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-floor" data-label="DEX PRICE"><span class="cell-val">${cellFloor}</span></td>
@@ -7089,7 +7104,7 @@ function appendNextTableBatch() {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-holders" data-label="${isPort ? 'HOLDINGS' : 'HOLDERS / BUYS'}"><span class="cell-val">${cellHolders}</span></td>
@@ -11684,6 +11699,8 @@ if (typeof module !== 'undefined' && module.exports) {
     updateLaunchpadCount,
     isLaunchpadDrop,
     isLaunchpadDropHeuristic,
+    launchpadBadgeHtml,
+    launchpadLabel,
     formatCryptoPrice,
     computeItemProfit,
     applyMarketOverlay,

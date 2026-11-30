@@ -8084,3 +8084,14 @@ button.search-empty-btn {
 .u-gold { color:var(--color-yellow); }
 .u-row-between { display:flex;justify-content:space-between;align-items:center; }
 .u-fs-xs-700 { font-size:var(--fs-xs);font-weight:700; }
+
+/* launchpad the token was created through (app.js launchpadBadgeHtml); colours come inline from LAUNCHPAD_BADGES */
+.badge-launchpad {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border: 1px solid;
+  border-radius: 4px;
+  white-space: nowrap;
+  box-shadow: none;
+}

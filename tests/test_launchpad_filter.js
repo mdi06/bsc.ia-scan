@@ -1,13 +1,19 @@
 // Launchpad tab: the `launchpad` field written by the worker (from the launchpad's own creation event) decides; the old
 // heuristic applies only to records without the field. Run with: node tests/test_launchpad_filter.js
 const assert = require('assert');
-const { isLaunchpadDrop, isLaunchpadDropHeuristic } = require('../app.js');
+const { isLaunchpadDrop, isLaunchpadDropHeuristic, launchpadBadgeHtml } = require('../app.js');
 
 // labelled: the label is the answer, whatever the heuristic would say
 assert.strictEqual(isLaunchpadDrop({ launchpad: 'four.meme' }), true);
 assert.strictEqual(isLaunchpadDrop({ launchpad: 'flap', is_proxy_clone: false }), true);
 assert.strictEqual(isLaunchpadDrop({ launchpad: 'Flap' }), true);
-assert.strictEqual(isLaunchpadDrop({ launchpad: 'somewhere-else', is_proxy_clone: true, signals: ['four.meme'] }), false);
+// a launchpad added on the worker side later counts and is badged without any change here
+assert.strictEqual(isLaunchpadDrop({ launchpad: 'newpad' }), true);
+assert.ok(launchpadBadgeHtml({ launchpad: 'four.meme' }).includes('Four.meme'));
+assert.ok(launchpadBadgeHtml({ launchpad: 'flap' }).includes('>Flap<'));
+assert.ok(launchpadBadgeHtml({ launchpad: 'newpad' }).includes('>newpad<'));
+assert.strictEqual(launchpadBadgeHtml({}), '');
+assert.strictEqual(launchpadBadgeHtml({ launchpad: '<img>' }).includes('<img>'), false);
 
 // unlabelled: the fallback heuristic, unchanged
 const clone = { is_proxy_clone: true, proxy_type: 'EIP-1167 Clone' };

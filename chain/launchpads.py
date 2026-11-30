@@ -26,12 +26,15 @@ FLAP = "flap"
 FOUR_MEME_TOKEN_CREATE_TOPIC = "0x396d5e902b675b032348d3d2e9517ee8f0c4a926603fbc075d3d282ff00cad20"
 FLAP_TOKEN_CREATED_TOPIC = flap.TOKEN_CREATED_TOPIC
 
-# emitter (lowercase) -> (launchpad label, topic0 of its creation event)
+# THE REGISTRY. To add a launchpad: add one entry here (emitter address, topic0 of its creation event, which data words hold the
+# creator and the token, how many words the event has at least) and a fixture + test; the worker, the report script and the UI badge
+# pick the label up (the UI shows an unknown label as plain text, app.js LAUNCHPAD_BADGES gives it a name and colour).
+# emitter (lowercase) -> spec
 CREATION_EVENTS = {
-    FOUR_MEME_FACTORY.lower(): (FOUR_MEME, FOUR_MEME_TOKEN_CREATE_TOPIC),
-    FLAP_PORTAL.lower(): (FLAP, FLAP_TOKEN_CREATED_TOPIC),
+    FOUR_MEME_FACTORY.lower(): {"label": FOUR_MEME, "topic": FOUR_MEME_TOKEN_CREATE_TOPIC, "creator_word": 0, "token_word": 1, "min_words": 8},
+    FLAP_PORTAL.lower(): {"label": FLAP, "topic": FLAP_TOKEN_CREATED_TOPIC, "creator_word": 1, "token_word": 3, "min_words": 7},
 }
-LABELS = (FOUR_MEME, FLAP)
+LABELS = tuple(spec["label"] for spec in CREATION_EVENTS.values())
 
 DEFAULT_WINDOW = 5000            # public endpoints answered up to 10,000 blocks; ranges above that were rejected
 MAX_ENTRIES = 60000              # ~ 6 days of both launchpads together; oldest entries are dropped first
@@ -52,18 +55,13 @@ def decode_creation(log: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     another contract never counts."""
     spec = CREATION_EVENTS.get((log.get("address") or "").lower())
     topics = log.get("topics") or []
-    if not spec or not topics or topics[0].lower() != spec[1]:
+    if not spec or not topics or topics[0].lower() != spec["topic"]:
         return None
     w = _words(log.get("data"))
-    label = spec[0]
-    if label == FOUR_MEME:
-        if len(w) < 8:
-            return None
-        creator, token = _addr(w[0]), _addr(w[1])
-    else:
-        if len(w) < 7:
-            return None
-        creator, token = _addr(w[1]), _addr(w[3])
+    if len(w) < spec["min_words"]:
+        return None
+    label = spec["label"]
+    creator, token = _addr(w[spec["creator_word"]]), _addr(w[spec["token_word"]])
     blk = log.get("blockNumber")
     li = log.get("logIndex")
     return {
@@ -102,8 +100,8 @@ def fetch_creation_logs(rpc, from_block: int, to_block: int, window: int = DEFAU
     it looks like "no launches". Check the per-day counts of any long scan; public-bsc.nownodes.io answered back to 1M blocks (5000-block cap)."""
     out: List[Dict[str, Any]] = []
     start = from_block
-    emitters = [FOUR_MEME_FACTORY, FLAP_PORTAL]
-    topics = [[FOUR_MEME_TOKEN_CREATE_TOPIC, FLAP_TOKEN_CREATED_TOPIC, *extra_topics]]
+    emitters = list(CREATION_EVENTS)
+    topics = [list(dict.fromkeys([spec["topic"] for spec in CREATION_EVENTS.values()] + list(extra_topics)))]
     size = max(1, window)
     while start <= to_block:
         end = min(start + size - 1, to_block)
