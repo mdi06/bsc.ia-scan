@@ -93,6 +93,8 @@ Each project gets a 0–100 traction score, shown as **Cold**, **Warming Up**, *
 | `GET`/`POST /api/favorites` | Wallet-bound watchlists |
 | `GET /health` | Health check |
 
+**`launchpad` field.** A record in `/api/feed`, `/api/projects` and the other lists carries `"launchpad": "four.meme"` or `"flap"` when the token was created through that launchpad, and no `launchpad` key otherwise (absent means "not labelled", not "created elsewhere"). The label comes only from the launchpad's own creation event: Four.meme's TokenManager2 `TokenCreate` and the Flap Portal's `TokenCreated` (see `chain/launchpads.py`), never from address suffixes or contract shape. Records stored before the label existed stay unlabelled until a backfill is run. `python scripts/launchpad_stats.py` reports per-launchpad launches and Radar's coverage (read-only).
+
 ---
 
 ## Frontend maintenance

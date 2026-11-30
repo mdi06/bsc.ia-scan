@@ -262,7 +262,7 @@ export function openModal(item, source = 'direct') {
   content.innerHTML = `
     <div class="modal-header">
       <div class="modal-title-group">
-        <div class="modal-title">🔍 ${escapeHtml(name)} (${escapeHtml(sym)}) - Deep Dive Inspection</div>
+        <div class="modal-title">🔍 ${escapeHtml(name)} (${escapeHtml(sym)}) - Deep Dive Inspection${launchpadBadgeHtml(item)}</div>
         ${navTotal > 1 && navIndex !== -1 ? `
           <div class="modal-nav-compact" role="group" aria-label="In-Modal Token Navigation">
             <button class="modal-nav-btn prev-btn" id="modalPrevBtn" onclick="navigateInspectModal(-1)" ${hasPrev ? '' : 'disabled'} title="${prevTitle}" aria-label="Previous Token">

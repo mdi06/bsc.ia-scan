@@ -32,6 +32,7 @@ def test_known_infra_set_is_unchanged():
         "0xf251f83e40a78868fcfa3fa4599dad6494e46034",  # four.meme router
         "0x10ed43c718714eb63d5aa57b78b54704e256024e",  # Pancake router
         "0x13f4ea83d0bd40e75c8222255bc855a974568dd4",
+        "0xe2ce6ab80874fa9fa2aae65d277dd6b8e65c9de0",  # Flap Portal
     }
 
 

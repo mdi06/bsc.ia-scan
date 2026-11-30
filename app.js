@@ -3740,8 +3740,61 @@ function updateProxyCount() {
   }
 }
 
+// Launchpad tab. A record's `launchpad` field ("four.meme" | "flap") is set by the worker from the launchpad's own creation event
+// (chain/launchpads.py), so when it is present it is the answer. Records without it (stored before the label existed, or not yet
+// labelled) fall back to isLaunchpadDropHeuristic: that is a loose guess (any proxy clone, fair-mint or launchpad-ish signal text),
+// kept only so those records do not vanish from the tab. It is NOT attribution.
+// Every launchpad the worker can label (chain/launchpads.py CREATION_EVENTS) may appear here for a nicer name and colour. A label
+// that is NOT listed still counts as a launchpad drop and still gets a badge (its own text, neutral colour), so adding a launchpad
+// on the worker side needs no change in this file.
+const LAUNCHPAD_BADGES = {
+  'four.meme': { name: 'Four.meme', color: '#f0b90b' },
+  'flap': { name: 'Flap', color: '#4cc9ff' },
+};
+function launchpadLabel(d) {
+  return String((d && d.launchpad) || '').trim().toLowerCase();
+}
+function launchpadBadgeHtml(d) {
+  const label = launchpadLabel(d);
+  if (!label) return '';
+  const meta = LAUNCHPAD_BADGES[label] || { name: label, color: '#9aa4b2' };
+  const c = meta.color;
+  return ` <span class="badge badge-launchpad" style="color: ${c}; border-color: ${c}66; background: ${c}1f;" title="Created through ${escapeHtml(meta.name)} (read from its own on-chain creation event)">${escapeHtml(meta.name)}</span>`;
+}
+// Sub-filter inside the Launchpad tab: '' = every launchpad, else one label. Only records that carry that label match, so
+// unlabelled (heuristic) records drop out while one launchpad is selected. Chips come from LAUNCHPAD_BADGES.
+let launchpadSub = '';
+function matchesLaunchpadSub(d) {
+  return !launchpadSub || launchpadLabel(d) === launchpadSub;
+}
+function renderLaunchpadSubFilters() {
+  if (typeof document === 'undefined') return;
+  const box = document.getElementById('launchpadSubFilters');
+  if (!box) return;
+  const on = activeFilter === 'LAUNCHPAD' || activeTab === 'LAUNCHPAD';
+  box.style.display = on ? '' : 'none';
+  if (!on) return;
+  const counts = {};
+  allDrops.forEach(d => { const l = launchpadLabel(d); if (l) counts[l] = (counts[l] || 0) + 1; });
+  const labels = Object.keys(LAUNCHPAD_BADGES).concat(Object.keys(counts).filter(l => !LAUNCHPAD_BADGES[l]));
+  const chip = (key, name, n) => `<button class="pill pill-sub${launchpadSub === key ? ' active' : ''}" data-lp-sub="${escapeHtml(key)}">${escapeHtml(name)}${n === null ? '' : ` (${n})`}</button>`;
+  box.innerHTML = chip('', 'All launchpads', null) + labels.map(l => chip(l, (LAUNCHPAD_BADGES[l] || { name: l }).name, counts[l] || 0)).join('');
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('click', (e) => {
+    const b = e.target && e.target.closest ? e.target.closest('[data-lp-sub]') : null;
+    if (!b) return;
+    launchpadSub = b.getAttribute('data-lp-sub') || '';
+    scheduleTableRender();
+  });
+}
 function isLaunchpadDrop(d) {
   if (!d) return false;
+  if (launchpadLabel(d)) return true;
+  return isLaunchpadDropHeuristic(d);
+}
+
+function isLaunchpadDropHeuristic(d) {
   const std = String(d.standard || '').toLowerCase();
   const cat = String(d.category || (d.classification && d.classification.category) || '').toUpperCase();
   const pType = String(d.proxy_type || '').toLowerCase();
@@ -5197,7 +5250,7 @@ function getFilteredDrops() {
   if (activeTab === 'SECONDARY') {
     list = list.filter(d => isSecondaryMarketAsset(d));
   } else if (activeTab === 'LAUNCHPAD') {
-    list = list.filter(d => isLaunchpadDrop(d));
+    list = list.filter(d => isLaunchpadDrop(d) && matchesLaunchpadSub(d));
   } else if (activeTab === 'SMART') {
     list = list.filter(d => (d.smart_wallets && d.smart_wallets.length > 0) || (d.smart_minters && d.smart_minters.length > 0));
   } else if (activeTab === 'PORTFOLIO') {
@@ -5213,7 +5266,7 @@ function getFilteredDrops() {
 
   // Toolbar filter pills
   if (activeFilter === 'LAUNCHPAD') {
-    list = list.filter(d => isLaunchpadDrop(d));
+    list = list.filter(d => isLaunchpadDrop(d) && matchesLaunchpadSub(d));
   } else if (activeFilter === 'SNIPER_READY') {
     list = list.filter(d => isSniperReady(d));
   } else if (activeFilter === 'NFT_SURGE') {
@@ -6180,6 +6233,7 @@ let tableRowCache = new Map();
 
 // Render Table Rows
 function renderTable(keepLimit = false) {
+  renderLaunchpadSubFilters();
   if (typeof document === 'undefined') return;
   const tbody = document.getElementById('tableBody');
   if (!tbody) return;
@@ -6708,7 +6762,7 @@ function renderTable(keepLimit = false) {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-floor" data-label="DEX PRICE"><span class="cell-val">${cellFloor}</span></td>
@@ -6725,7 +6779,7 @@ function renderTable(keepLimit = false) {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-holders" data-label="${isPort ? 'HOLDINGS' : 'HOLDERS / BUYS'}"><span class="cell-val">${cellHolders}</span></td>
@@ -7061,7 +7115,7 @@ function appendNextTableBatch() {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-floor" data-label="DEX PRICE"><span class="cell-val">${cellFloor}</span></td>
@@ -7078,7 +7132,7 @@ function appendNextTableBatch() {
         <td class="col-block"><code>${blk}</code></td>
         <td class="col-sm">${smBadge}</td>
         <td class="col-project">${tokenLink}${gateBadgeHtml(item)}</td>
-        <td class="col-type">${stdBadge}</td>
+        <td class="col-type">${stdBadge}${launchpadBadgeHtml(item)}</td>
         <td class="col-safety">${safeBadge}</td>
         <td class="col-interest">${intBadge}</td>
         <td class="col-holders" data-label="${isPort ? 'HOLDINGS' : 'HOLDERS / BUYS'}"><span class="cell-val">${cellHolders}</span></td>
@@ -11672,6 +11726,11 @@ if (typeof module !== 'undefined' && module.exports) {
     updateProxyCount,
     updateLaunchpadCount,
     isLaunchpadDrop,
+    isLaunchpadDropHeuristic,
+    matchesLaunchpadSub,
+    setLaunchpadSub: (v) => { launchpadSub = v; },
+    launchpadBadgeHtml,
+    launchpadLabel,
     formatCryptoPrice,
     computeItemProfit,
     applyMarketOverlay,

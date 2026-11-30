@@ -5,7 +5,7 @@ import logging
 import re
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
-from chain.addresses import DEFAULT_WALLET, VAULT_FACTORIES
+from chain.addresses import DEFAULT_WALLET, FLAP_PORTAL, VAULT_FACTORIES
 from chain.rpc import BscRpcClient, keccak_selector
 from smart_wallets import get_cached_smart_wallets
 
@@ -167,6 +167,8 @@ def is_launchpad_factory(code: str, contract_addr: str = "") -> Tuple[bool, Opti
     Identifies launchpad factories (Flap, ToshX, Four.meme, etc.)
     that deploy proxy clones for fair-mint tokens/NFTs.
     """
+    if contract_addr and contract_addr.lower() == FLAP_PORTAL.lower():
+        return True, "Flap Portal"
     if contract_addr and contract_addr.lower() in [f.lower() for f in VAULT_FACTORIES]:
         return True, "Flap Vault Factory"
 

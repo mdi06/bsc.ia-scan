@@ -35,7 +35,7 @@ CALLDATA_COLD_MIN_CHARS = 512
 # String values of these keys repeat across thousands of records (a few dozen distinct values): store one copy.
 INTERN_KEYS = frozenset({
     "rating", "icon", "risk_level", "risk_badge", "sniper_badge", "mint_price_str", "mint_value_wei", "standard",
-    "nft_surge_badge", "status", "chain", "dex",
+    "nft_surge_badge", "status", "chain", "dex", "launchpad",
 })
 
 _MISSING = object()
