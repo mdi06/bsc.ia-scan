@@ -101,5 +101,5 @@ def test_worker_records_agent_id_launch_and_skips_other_gates(monkeypatch):
     worker._process_flap_gated_launch(None, launch, "0xwallet")           # seen twice: recorded once
     [rec] = saved
     assert rec["contract"] == TOKEN and rec["symbol"] == "JAGENT" and rec["tx_hash"] == GATED_TX
-    assert rec["deployer"] == launch["creator"] and rec["launchpad"] == "Flap" and rec["flap_gate_nft"] == REG
+    assert rec["deployer"] == launch["creator"] and rec["launchpad"] == "flap" and rec["flap_gate_nft"] == REG
     assert rec["mint_price_str"] == "DEX Traded" and not worker._has_mint(rec)

@@ -3740,8 +3740,19 @@ function updateProxyCount() {
   }
 }
 
+// Launchpad tab. A record's `launchpad` field ("four.meme" | "flap") is set by the worker from the launchpad's own creation event
+// (chain/launchpads.py), so when it is present it is the answer. Records without it (stored before the label existed, or not yet
+// labelled) fall back to isLaunchpadDropHeuristic: that is a loose guess (any proxy clone, fair-mint or launchpad-ish signal text),
+// kept only so those records do not vanish from the tab. It is NOT attribution.
+const LAUNCHPAD_LABELS = ['four.meme', 'flap'];
 function isLaunchpadDrop(d) {
   if (!d) return false;
+  const label = String(d.launchpad || '').toLowerCase();
+  if (label) return LAUNCHPAD_LABELS.includes(label);
+  return isLaunchpadDropHeuristic(d);
+}
+
+function isLaunchpadDropHeuristic(d) {
   const std = String(d.standard || '').toLowerCase();
   const cat = String(d.category || (d.classification && d.classification.category) || '').toUpperCase();
   const pType = String(d.proxy_type || '').toLowerCase();
@@ -11672,6 +11683,7 @@ if (typeof module !== 'undefined' && module.exports) {
     updateProxyCount,
     updateLaunchpadCount,
     isLaunchpadDrop,
+    isLaunchpadDropHeuristic,
     formatCryptoPrice,
     computeItemProfit,
     applyMarketOverlay,

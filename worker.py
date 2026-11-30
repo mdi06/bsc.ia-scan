@@ -22,12 +22,27 @@ import urllib.request
 
 import filters
 import monitor
-from chain import flap
+from chain import flap, launchpads
 from common.runtime import run_memory_guard_loop
 from db import db
 from typing import Optional, List, Dict, Any
 
 history_lock = threading.RLock()
+
+# token -> launchpad, fed by run_launchpad_index_loop from the launchpads' own creation events (chain/launchpads.py).
+LAUNCHPAD_INDEX = launchpads.LaunchpadIndex()
+LAUNCHPAD_INDEX_MODE = os.environ.get("LAUNCHPAD_INDEX", "on").strip().lower()      # "off" keeps the loop from starting
+LAUNCHPAD_CATCHUP_BLOCKS = 1200      # blocks read at start-up so tokens created just before a restart are still labelled
+
+
+def stamp_launchpad(entry: dict) -> None:
+    """Sets entry["launchpad"] ("four.meme" / "flap") when the creation event of entry["contract"] has been indexed. No RPC: a miss
+    leaves the record untouched, and run_launchpad_index_loop labels it when the event is read. Never overwrites a label."""
+    if entry.get("launchpad"):
+        return
+    lp = LAUNCHPAD_INDEX.lookup(entry.get("contract"))
+    if lp:
+        entry["launchpad"] = lp
 
 # In-process copy of the drop list, refreshed from the DB at most every 15s.
 SHARED_HISTORY = None
@@ -312,6 +327,7 @@ def _process_registry_candidate(rpc, tx_h, b, snd, tx_val, inp, wallet, known_in
             "sniper_checklist": []
         }
         _attach_mint_terms(rpc, new_entry, det)
+        stamp_launchpad(new_entry)
         with history_lock:
             history = get_shared_history()
             if not any(x.get("contract", "").lower() == dep_addr for x in history):
@@ -1711,6 +1727,7 @@ def run_proxy_factory_watcher_loop():
                                         "factory_badge": fac_badge
                                     }
                                     _attach_mint_terms(rpc, new_entry, det)
+                                    stamp_launchpad(new_entry)
                                     with history_lock:
                                         history = get_shared_history()
                                         if not any(x.get("contract", "").lower() == cand.lower() for x in history):
@@ -1780,7 +1797,7 @@ def _process_flap_gated_launch(rpc, launch: dict, wallet: str) -> None:
             "sniper_status": "TRACKING",
             "sniper_badge": "⏳ Tracking",
             "sniper_checklist": [],
-            "launchpad": "Flap",
+            "launchpad": launchpads.FLAP,          # the Portal's own TokenCreated event: verified by construction
             "flap_gate_nft": launch["nft"],
         }
         with history_lock:
@@ -1813,6 +1830,55 @@ def run_flap_gated_loop():
         except Exception as e:
             print(f"[⚠️ Flap Watcher Error] {e}", flush=True)
         time.sleep(12)
+
+
+def label_history_from_creations(creations: list) -> int:
+    """Gives every history record whose token appears in `creations` (launchpads.decode_creation output) its launchpad. Existing
+    labels are kept. Returns how many records changed."""
+    by_token = {c["token"]: c["launchpad"] for c in creations}
+    if not by_token:
+        return 0
+    changed = 0
+    with history_lock:
+        history = get_shared_history()
+        for item in history:
+            if item.get("launchpad"):
+                continue
+            lp = by_token.get(str(item.get("contract") or "").lower())
+            if lp:
+                item["launchpad"] = lp
+                monitor.save_history(history, delta=item)
+                changed += 1
+    return changed
+
+
+def run_launchpad_index_loop():
+    """Follows the creation events of Four.meme's TokenManager2 and the Flap Portal (one eth_getLogs per round, both emitters,
+    filtered by address and topic0), keeps token -> launchpad in memory and labels records already in history."""
+    if LAUNCHPAD_INDEX_MODE == "off":
+        print("[🏷️ Launchpad] off (LAUNCHPAD_INDEX=off)", flush=True)
+        while True:
+            time.sleep(3600)
+    print("[🏷️ Launchpad] Indexing Four.meme / Flap creation events...", flush=True)
+    rpc = monitor.BscRpcClient(monitor.LOG_RPC_ENDPOINTS)
+    head = rpc.get_block_number()
+    while head is None:
+        time.sleep(2.0)
+        head = rpc.get_block_number()
+    last_block = head - LAUNCHPAD_CATCHUP_BLOCKS
+    while True:
+        try:
+            curr = rpc.get_block_number()
+            if curr and curr > last_block:
+                # a failed read raises before last_block moves, so the same range is read again next round
+                added = LAUNCHPAD_INDEX.scan(rpc, last_block + 1, curr)
+                last_block = curr
+                n = label_history_from_creations(added)
+                if n:
+                    print(f"[🏷️ Launchpad] labelled {n} record(s)", flush=True)
+        except Exception as e:
+            print(f"[⚠️ Launchpad Index Error] {e}", flush=True)
+        time.sleep(6)
 
 
 def run_agent_id_counter_loop():
@@ -2186,6 +2252,7 @@ def start_worker():
         (run_proxy_factory_watcher_loop, "ProxyWatcher"),
         (run_agent_id_counter_loop, "AgentIdCounter"),
         (run_flap_gated_loop, "FlapGated"),
+        (run_launchpad_index_loop, "LaunchpadIndex"),
         (run_mint_terms_backfill_loop, "MintTermsBackfill"),
         (run_tokens_per_mint_loop, "TokensPerMint"),
         (run_memory_guard_loop, "MemoryGuard")

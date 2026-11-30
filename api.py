@@ -544,7 +544,7 @@ def _filter_counts(projects) -> dict:
 MOMENTUM_TOP_NAMES = 3     # the stats bar names this many momentum drops
 # Part of every feed / stats ETag. Bump it when the response bodies gain or change fields: a browser holding a body
 # from before (same content version and totals, e.g. right after a restart) must not get a 304 and keep the old shape.
-RESPONSE_SHAPE = 4
+RESPONSE_SHAPE = 5     # 5: records may carry `launchpad` ("four.meme" | "flap")
 
 
 def compute_mint_progress_stats(projects, now: Optional[float] = None) -> dict:
