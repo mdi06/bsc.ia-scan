@@ -3761,6 +3761,33 @@ function launchpadBadgeHtml(d) {
   const c = meta.color;
   return ` <span class="badge badge-launchpad" style="color: ${c}; border-color: ${c}66; background: ${c}1f;" title="Created through ${escapeHtml(meta.name)} (read from its own on-chain creation event)">${escapeHtml(meta.name)}</span>`;
 }
+// Sub-filter inside the Launchpad tab: '' = every launchpad, else one label. Only records that carry that label match, so
+// unlabelled (heuristic) records drop out while one launchpad is selected. Chips come from LAUNCHPAD_BADGES.
+let launchpadSub = '';
+function matchesLaunchpadSub(d) {
+  return !launchpadSub || launchpadLabel(d) === launchpadSub;
+}
+function renderLaunchpadSubFilters() {
+  if (typeof document === 'undefined') return;
+  const box = document.getElementById('launchpadSubFilters');
+  if (!box) return;
+  const on = activeFilter === 'LAUNCHPAD' || activeTab === 'LAUNCHPAD';
+  box.style.display = on ? '' : 'none';
+  if (!on) return;
+  const counts = {};
+  allDrops.forEach(d => { const l = launchpadLabel(d); if (l) counts[l] = (counts[l] || 0) + 1; });
+  const labels = Object.keys(LAUNCHPAD_BADGES).concat(Object.keys(counts).filter(l => !LAUNCHPAD_BADGES[l]));
+  const chip = (key, name, n) => `<button class="pill pill-sub${launchpadSub === key ? ' active' : ''}" data-lp-sub="${escapeHtml(key)}">${escapeHtml(name)}${n === null ? '' : ` (${n})`}</button>`;
+  box.innerHTML = chip('', 'All launchpads', null) + labels.map(l => chip(l, (LAUNCHPAD_BADGES[l] || { name: l }).name, counts[l] || 0)).join('');
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('click', (e) => {
+    const b = e.target && e.target.closest ? e.target.closest('[data-lp-sub]') : null;
+    if (!b) return;
+    launchpadSub = b.getAttribute('data-lp-sub') || '';
+    scheduleTableRender();
+  });
+}
 function isLaunchpadDrop(d) {
   if (!d) return false;
   if (launchpadLabel(d)) return true;
@@ -5223,7 +5250,7 @@ function getFilteredDrops() {
   if (activeTab === 'SECONDARY') {
     list = list.filter(d => isSecondaryMarketAsset(d));
   } else if (activeTab === 'LAUNCHPAD') {
-    list = list.filter(d => isLaunchpadDrop(d));
+    list = list.filter(d => isLaunchpadDrop(d) && matchesLaunchpadSub(d));
   } else if (activeTab === 'SMART') {
     list = list.filter(d => (d.smart_wallets && d.smart_wallets.length > 0) || (d.smart_minters && d.smart_minters.length > 0));
   } else if (activeTab === 'PORTFOLIO') {
@@ -5239,7 +5266,7 @@ function getFilteredDrops() {
 
   // Toolbar filter pills
   if (activeFilter === 'LAUNCHPAD') {
-    list = list.filter(d => isLaunchpadDrop(d));
+    list = list.filter(d => isLaunchpadDrop(d) && matchesLaunchpadSub(d));
   } else if (activeFilter === 'SNIPER_READY') {
     list = list.filter(d => isSniperReady(d));
   } else if (activeFilter === 'NFT_SURGE') {
@@ -6206,6 +6233,7 @@ let tableRowCache = new Map();
 
 // Render Table Rows
 function renderTable(keepLimit = false) {
+  renderLaunchpadSubFilters();
   if (typeof document === 'undefined') return;
   const tbody = document.getElementById('tableBody');
   if (!tbody) return;
@@ -11699,6 +11727,8 @@ if (typeof module !== 'undefined' && module.exports) {
     updateLaunchpadCount,
     isLaunchpadDrop,
     isLaunchpadDropHeuristic,
+    matchesLaunchpadSub,
+    setLaunchpadSub: (v) => { launchpadSub = v; },
     launchpadBadgeHtml,
     launchpadLabel,
     formatCryptoPrice,

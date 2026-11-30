@@ -24,3 +24,15 @@ assert.strictEqual(isLaunchpadDrop({ standard: 'ERC-721 (NFT Collection)', signa
 assert.strictEqual(isLaunchpadDrop(null), false);
 assert.strictEqual(isLaunchpadDrop({ launchpad: '', is_proxy_clone: true }), true);
 console.log('launchpad filter ok');
+
+// sub-filter: one launchpad at a time, '' = all
+{
+  const { matchesLaunchpadSub, setLaunchpadSub } = require('../app.js');
+  setLaunchpadSub('flap');
+  assert.strictEqual(matchesLaunchpadSub({ launchpad: 'flap' }), true);
+  assert.strictEqual(matchesLaunchpadSub({ launchpad: 'four.meme' }), false);
+  assert.strictEqual(matchesLaunchpadSub({}), false);
+  setLaunchpadSub('');
+  assert.strictEqual(matchesLaunchpadSub({ launchpad: 'four.meme' }), true);
+  assert.strictEqual(matchesLaunchpadSub({}), true);
+}
