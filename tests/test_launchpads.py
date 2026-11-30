@@ -54,15 +54,16 @@ class FakeRpc:
         if self.fail_first:
             self.fail_first -= 1
             raise RuntimeError("down")
-        if self.fail_wide and hi - lo + 1 > 300:
+        if self.fail_wide and hi - lo + 1 > 1000:
             raise RuntimeError("-32005 range too large")
         return [l for l in self.logs if lo <= int(l["blockNumber"], 16) <= hi and l["topics"][0] in p["topics"][0]]
 
 
-def test_query_is_narrow_and_halves_a_refused_window():
+def test_query_is_narrow_and_halves_a_refused_window(monkeypatch):
     rpc = FakeRpc(ALL, fail_wide=True)
     lo, hi = FIX["range"]
     idx = L.LaunchpadIndex()
+    monkeypatch.setattr(L.time, "sleep", lambda s: None)
     idx.scan(rpc, lo, hi, window=5000)
     assert len(idx) == 6
     for _, _, p in rpc.calls:
@@ -73,7 +74,7 @@ def test_retry_with_backoff_then_raise():
     sleeps = []
     rpc = FakeRpc(ALL, fail_first=2)
     assert L.get_logs_with_retry(rpc, {"fromBlock": "0x1", "toBlock": "0x2", "topics": [[]]}, sleep=sleeps.append) == []
-    assert sleeps == [0.5, 1.0]
+    assert sleeps == [1.0, 2.0]
     with pytest.raises(RuntimeError):
         L.get_logs_with_retry(FakeRpc(ALL, fail_first=9), {"fromBlock": "0x1", "toBlock": "0x2"}, sleep=lambda s: None)
 

@@ -77,7 +77,7 @@ def creations_from_logs(logs: Iterable[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return [c for c in (decode_creation(lg) for lg in logs) if c]
 
 
-def get_logs_with_retry(rpc, params: Dict[str, Any], attempts: int = 4, base_delay: float = 0.5, sleep=time.sleep) -> List[Dict[str, Any]]:
+def get_logs_with_retry(rpc, params: Dict[str, Any], attempts: int = 6, base_delay: float = 1.0, sleep=time.sleep) -> List[Dict[str, Any]]:
     """eth_getLogs that raises only after `attempts` tries with growing pauses. An endpoint answering nothing is an error, not
     "no logs": a caller that treated it as empty would silently report a launchpad as having no launches."""
     last: Optional[Exception] = None
@@ -92,9 +92,9 @@ def get_logs_with_retry(rpc, params: Dict[str, Any], attempts: int = 4, base_del
 
 
 def fetch_creation_logs(rpc, from_block: int, to_block: int, window: int = DEFAULT_WINDOW, sleep=time.sleep,
-                        extra_topics: Iterable[str] = ()) -> List[Dict[str, Any]]:
+                        extra_topics: Iterable[str] = (), progress=None) -> List[Dict[str, Any]]:
     """Raw creation logs of both launchpads for [from_block, to_block], in windows. A window the node refuses is halved (the public
-    nodes answer -32005 for a range that is too wide) down to 50 blocks, then the error is raised. `extra_topics` adds more topic0
+    nodes answer -32005 for a range that is too wide) down to 500 blocks, then the error is raised. `extra_topics` adds more topic0
     values to the same query (still only the two emitters); callers filter what they get back with decode_creation.
 
     RETENTION WARNING: an endpoint that has pruned a range answers [] instead of an error. bsc-rpc.publicnode.com serves only about the
@@ -109,13 +109,15 @@ def fetch_creation_logs(rpc, from_block: int, to_block: int, window: int = DEFAU
         end = min(start + size - 1, to_block)
         try:
             out += get_logs_with_retry(rpc, {"fromBlock": hex(start), "toBlock": hex(end), "address": emitters, "topics": topics},
-                                       sleep=sleep)
+                                       attempts=2 if size > 1000 else 6, sleep=sleep)      # a big window that fails is usually a node-side timeout: shrink first
         except RuntimeError:
-            if size <= 50:
+            if size <= 500:
                 raise
-            size = max(50, size // 2)
+            size = max(500, size // 2)
             continue
         start = end + 1
+        if progress:
+            progress(end, to_block, len(out))
     return out
 
 

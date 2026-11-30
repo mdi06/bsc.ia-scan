@@ -53,6 +53,43 @@ def decode_graduation(log: Dict[str, Any]) -> Optional[Dict[str, str]]:
     return {"launchpad": label, "token": "0x" + data[24:64].lower()}
 
 
+def fetch_logs_resumable(rpc, lo: int, hi: int, window: int, cache: Optional[str], chunk: int = 50000, outer_tries: int = 5, threads: int = 4) -> List[Dict[str, Any]]:
+    """fetch_creation_logs (plus the graduation topics) in `chunk`-block pieces. With `cache` (a local JSON file) finished pieces are
+    kept, so a run that dies on a flaky endpoint resumes instead of starting over. A piece is retried with long pauses before giving up."""
+    done: Dict[str, Any] = {}
+    if cache and os.path.exists(cache):
+        done = json.load(open(cache))
+    pieces, start = [], lo
+    while start <= hi:
+        end = min((start // chunk + 1) * chunk - 1, hi)      # pieces aligned to multiples of `chunk`, so a rerun reuses them
+        pieces.append((start, end))
+        start = end + 1
+
+    def fetch(piece):
+        s0, e0 = piece
+        for attempt in range(outer_tries):
+            try:
+                return L.fetch_creation_logs(rpc, s0, e0, window, extra_topics=(FOUR_MEME_LIQUIDITY_ADDED_TOPIC, FLAP_LAUNCHED_TO_DEX_TOPIC))
+            except RuntimeError as e:
+                if attempt == outer_tries - 1:
+                    raise
+                print(f"  {s0}-{e0}: {e}; waiting {30 * (attempt + 1)}s", file=sys.stderr, flush=True)
+                time.sleep(30 * (attempt + 1))
+
+    todo = [p for p in pieces if f"{p[0]}-{p[1]}" not in done]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=threads) as ex:
+        for piece, logs in zip(todo, ex.map(fetch, todo)):
+            done[f"{piece[0]}-{piece[1]}"] = logs
+            if cache:
+                json.dump(done, open(cache, "w"))
+            print(f"  blocks {piece[0]}-{piece[1]}: {len(logs)} logs", file=sys.stderr, flush=True)
+    out: List[Dict[str, Any]] = []
+    for s0, e0 in pieces:
+        out += done[f"{s0}-{e0}"]
+    return out
+
+
 def per_day(creations: Iterable[Dict[str, Any]], head: int, bps: float) -> Dict[int, int]:
     """Creations per day-ago bucket (0 = last 24h). A bucket of 0 inside the window means the endpoint lost logs, not a quiet day."""
     out: Dict[int, int] = {}
@@ -159,12 +196,15 @@ def main(argv=None) -> int:
     ap.add_argument("--rpc", default="https://public-bsc.nownodes.io",
                     help="archive-capable endpoint for the log scan. The default repo endpoint (publicnode) only keeps ~50k blocks of logs "
                          "and answers [] beyond that, so it cannot be used for days")
-    ap.add_argument("--window", type=int, default=5000, help="blocks per eth_getLogs call (halved automatically when refused; the default endpoint caps at 5000)")
+    ap.add_argument("--window", type=int, default=2000, help="blocks per eth_getLogs call (halved automatically when refused; the default endpoint caps at 5000 and times out on dense 5000-block ranges)")
+    ap.add_argument("--cache", help="local JSON file where finished 50k-block pieces are kept, so a failed run can be resumed (the head moves, so pieces are keyed by block range: reuse only within the same hour or so)")
     ap.add_argument("--json", help="also write the full report (with missing token lists) to this local file")
     args = ap.parse_args(argv)
 
     import monitor
     rpc = monitor.BscRpcClient([args.rpc])
+    if rpc._http_client is not None:
+        rpc._http_client.timeout = 90.0       # BscRpcClient's 5 s is for live polling; old ranges on a public node can take 20 s
     head = rpc.get_block_number()
     if not head:
         print("no RPC endpoint answered eth_blockNumber", file=sys.stderr)
@@ -172,7 +212,7 @@ def main(argv=None) -> int:
     bps = blocks_per_second(rpc, head)
     lo = head - int(args.days * 86400 * bps)
     print(f"scanning blocks {lo}-{head} for creation and graduation events (one query per {args.window} blocks)...", file=sys.stderr)
-    logs = L.fetch_creation_logs(rpc, lo, head, args.window, extra_topics=(FOUR_MEME_LIQUIDITY_ADDED_TOPIC, FLAP_LAUNCHED_TO_DEX_TOPIC))
+    logs = fetch_logs_resumable(rpc, lo, head, args.window, args.cache)
     creations = L.creations_from_logs(logs)
     graduated = {g["token"]: g["launchpad"] for g in filter(None, map(decode_graduation, logs))}
     days = per_day(creations, head, bps)
