@@ -248,9 +248,12 @@ class BscRpcClient:
         except Exception:
             return None
 
-    # JSON-RPC requests sent in one HTTP request by call_batch. Public endpoints differ in how many they accept;
-    # when one refuses, call_batch falls back to single calls, so a too-large value costs speed, not answers.
-    BATCH_CHUNK = 50
+    # JSON-RPC requests sent in one HTTP request by call_batch. Public endpoints differ in how many they accept:
+    # publicnode takes 100, but the bnbchain / defibit / ninicoin dataseeds answer every item of a batch of 40+ with
+    # a rate-limit error (tested 2026-12-03: 30 accepted everywhere). A refused batch is uploaded again to the next
+    # endpoint and, once all refuse, batching is off for BATCH_RETRY_AFTER_SEC, so every call goes out on its own:
+    # on the worker that was most of its outbound traffic. Keep this at what every endpoint accepts.
+    BATCH_CHUNK = 30
     BATCH_RETRY_AFTER_SEC = 60.0
     _batch_off_until = 0.0
 

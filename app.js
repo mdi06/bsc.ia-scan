@@ -4128,6 +4128,12 @@ function comparePulseLaunches(a, b) {
   return (y[0] - x[0]) || (y[1] - x[1]);
 }
 
+// A four.meme / Flap token still on its bonding curve: no DEX pool yet (lp_usd 0), so card 2's liquidity and turnover
+// checks cannot apply. Same rule as api.is_bonding_curve_launch.
+function isBondingCurveLaunch(d) {
+  return Boolean(d && d.launchpad) && !(Number(d.lp_usd || 0) > 0);
+}
+
 function pulseLaunchRow(d) {
   if (!d || isPulseNftRecord(d) || d.market_stale || isPulseFlaggedRisky(d)) return null;
   // a DEX pair older than 3 days is not a new launch (detected_at is only when the worker first saw the token)
@@ -4136,8 +4142,11 @@ function pulseLaunchRow(d) {
   const lp = Number(d.lp_usd || 0);
   const vol = Number(d.volume_24h || 0);
   const px = Number(d.token_price_usd || 0);
-  if (!(lp >= PULSE_LAUNCH_MIN_LP_USD) || !(vol >= PULSE_LAUNCH_MIN_VOLUME_USD) || !(px > 0)) return null;
-  if (vol / lp > PULSE_VOLUME_MAX_TURNOVER) return null;   // wash trading: the pool turns over its whole size dozens of times
+  if (!(vol >= PULSE_LAUNCH_MIN_VOLUME_USD) || !(px > 0)) return null;
+  if (!isBondingCurveLaunch(d)) {
+    if (!(lp >= PULSE_LAUNCH_MIN_LP_USD)) return null;
+    if (vol / lp > PULSE_VOLUME_MAX_TURNOVER) return null;   // wash trading: the pool turns over its whole size dozens of times
+  }
   const chg = d.price_change_24h;
   return {
     contract: d.contract, name: d.name || 'Unknown', symbol: d.symbol || '', standard: d.standard || '',
@@ -11762,6 +11771,7 @@ if (typeof module !== 'undefined' && module.exports) {
     loadMoreDrops,
     loadFreeMintsPage,
     serverPagedList,
+    isBondingCurveLaunch,
     mintProgressBucket,
     computeMintProgress,
     compareGainers,

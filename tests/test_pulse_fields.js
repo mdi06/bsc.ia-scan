@@ -91,6 +91,10 @@ console.log('test_pulse_fields.js: all assertions passed');
   const base = { contract: '0x' + '7'.repeat(40), standard: 'BEP-20 Token (18 decimals)', token_price_usd: 0.01, detected_at: '2026-11-24 10:00:00' };
   assert.strictEqual(pulseLaunchRow({ ...base, lp_usd: 4254, volume_24h: 352802 }), null, 'a pool turning over 83x is wash trading');
   assert.ok(pulseLaunchRow({ ...base, lp_usd: 14401, volume_24h: 202617 }), 'a pool turning over 14x is kept');
+  assert.ok(pulseLaunchRow({ ...base, launchpad: 'four.meme', lp_usd: 0, volume_24h: 5548 }), 'a bonding-curve token qualifies on volume alone');
+  assert.strictEqual(pulseLaunchRow({ ...base, launchpad: 'four.meme', lp_usd: 0, volume_24h: 749 }), null, 'still needs $1k volume');
+  assert.strictEqual(pulseLaunchRow({ ...base, lp_usd: 0, volume_24h: 5548 }), null, 'no pool and no launchpad: left out');
+  assert.strictEqual(pulseLaunchRow({ ...base, launchpad: 'flap', lp_usd: 4254, volume_24h: 352802 }), null, 'graduated: the turnover check applies again');
   console.log('✔ New launches: gainers first, wash-traded pools left out: PASS');
 }
 

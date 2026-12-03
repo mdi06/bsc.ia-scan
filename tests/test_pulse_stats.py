@@ -190,6 +190,22 @@ def test_wash_traded_launches_are_left_out_and_losers_rank_after_gainers():
     assert api.pulse_launch_row(rows[0], NOW) is None and api.pulse_launch_row(rows[1], NOW) is None
 
 
+def test_bonding_curve_launches_enter_card_2():
+    """A four.meme / Flap token still on its bonding curve has no DEX pool (lp_usd 0): it qualifies on volume and price
+    alone. Without a launchpad, or once it has a pool, the liquidity and turnover checks still apply."""
+    curve = drop(1, 600, launchpad="four.meme", token_price_usd=2.0e-5, lp_usd=0, volume_24h=5548, price_change_24h=517.0)
+    quiet = drop(2, 600, launchpad="four.meme", token_price_usd=3.2e-6, lp_usd=0, volume_24h=749)        # under $1k volume
+    no_price = drop(3, 600, launchpad="flap", token_price_usd=0, lp_usd=0, volume_24h=3000)
+    no_pad = drop(4, 600, token_price_usd=0.01, lp_usd=0, volume_24h=5000)                              # no pool, no launchpad
+    graduated = drop(5, 600, launchpad="four.meme", token_price_usd=0.01, lp_usd=4254, volume_24h=352802)  # 83x its pool
+    assert api.is_bonding_curve_launch(curve) and not api.is_bonding_curve_launch(graduated)
+    assert api.pulse_launch_row(curve, NOW)["name"] == "D1"
+    for d in (quiet, no_price, no_pad, graduated):
+        assert api.pulse_launch_row(d, NOW) is None, d["name"]
+    launches = api.compute_pulse_24h([curve, quiet, no_price, no_pad, graduated], now=NOW)["top_launches"]
+    assert [r["name"] for r in launches] == ["D1"]
+
+
 def test_nft_mints_rank_new_collections_by_mints_with_fill_share():
     rows = [
         nft(1, 600, 2405, 10000, smart_wallets=["a"] * 104),
