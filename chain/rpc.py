@@ -5,6 +5,7 @@ re-exports these names, so `monitor.BscRpcClient` and friends keep working."""
 import json
 import os
 import re
+import threading
 import time
 import urllib.request
 from typing import Any, Dict, List, Optional, Tuple
@@ -34,6 +35,84 @@ def build_rpc_endpoints(public: List[str], env: Optional[Dict[str, str]] = None)
     return endpoints
 
 
+class RpcTrafficStats:
+    """Counts RPC traffic per (loop, method) and prints a summary every RPC_STATS_LOG_SEC (default 600; 0 = off).
+
+    Outbound traffic is what a cloud host bills, and it is mostly request overhead: every HTTP request carries headers,
+    TLS and TCP framing on top of its JSON body. So each attempt, failed ones included, counts its body plus
+    HEADER_OVERHEAD. "loop" is the worker thread's name (pool threads lose their _N suffix)."""
+
+    HEADER_OVERHEAD = 300   # request line + headers + TLS/TCP framing of one small POST, roughly
+
+    def __init__(self, interval: Optional[float] = None):
+        if interval is None:
+            try:
+                interval = float(os.environ.get("RPC_STATS_LOG_SEC", "600"))
+            except ValueError:
+                interval = 600.0
+        self.interval = interval
+        self._lock = threading.Lock()
+        self._rows: Dict[Tuple[str, str], List[int]] = {}   # (loop, method) -> [http requests, calls, failed, sent, received]
+        self._since = time.time()
+        self._reporter: Optional[threading.Thread] = None
+
+    @staticmethod
+    def _loop_name() -> str:
+        return re.sub(r"_\d+$", "", threading.current_thread().name)
+
+    def record(self, method: str, calls: int, sent: int, received: int, ok: bool) -> None:
+        if self.interval <= 0:
+            return
+        key = (self._loop_name(), method)
+        with self._lock:
+            row = self._rows.setdefault(key, [0, 0, 0, 0, 0])
+            row[0] += 1
+            row[1] += calls
+            row[2] += 0 if ok else 1
+            row[3] += sent + self.HEADER_OVERHEAD
+            row[4] += received
+            if self._reporter is None:
+                self._reporter = threading.Thread(target=self._report_loop, name="RpcStats", daemon=True)
+                self._reporter.start()
+
+    def snapshot(self, reset: bool = False) -> Tuple[float, Dict[Tuple[str, str], List[int]]]:
+        with self._lock:
+            secs = max(time.time() - self._since, 1e-6)
+            rows = {k: list(v) for k, v in self._rows.items()}
+            if reset:
+                self._rows.clear()
+                self._since = time.time()
+        return secs, rows
+
+    def format(self, secs: float, rows: Dict[Tuple[str, str], List[int]], top: int = 15) -> str:
+        sent = sum(r[3] for r in rows.values())
+        per_day = 86400.0 / secs
+        lines = [f"[📊 RPC traffic] last {secs / 60:.0f} min: {sum(r[0] for r in rows.values())} HTTP requests, "
+                 f"~{sent / 1e6:.1f} MB sent (~{sent * per_day / 1e9:.2f} GB/day)"]
+        by_loop: Dict[str, int] = {}
+        for (loop, _), r in rows.items():
+            by_loop[loop] = by_loop.get(loop, 0) + r[3]
+        lines.append("    by loop: " + ", ".join(f"{loop} {b * per_day / 1e9:.2f}"
+                                                for loop, b in sorted(by_loop.items(), key=lambda kv: -kv[1])) + " GB/day")
+        for (loop, method), r in sorted(rows.items(), key=lambda kv: -kv[1][3])[:top]:
+            lines.append(f"    {r[3] * per_day / 1e9:5.2f} GB/day sent  {r[0] / secs:6.2f} req/s  {r[1] / secs:6.2f} calls/s"
+                         f"  {r[2]:5d} failed  {r[4] * per_day / 1e9:6.2f} GB/day recv  {loop} {method}")
+        return "\n".join(lines)
+
+    def _report_loop(self) -> None:
+        while True:
+            time.sleep(self.interval)
+            try:
+                secs, rows = self.snapshot(reset=True)
+                if rows:
+                    print(self.format(secs, rows), flush=True)
+            except Exception as exc:   # a reporting bug must never take the RPC client down
+                print(f"[📊 RPC traffic] report failed: {exc}", flush=True)
+
+
+RPC_STATS = RpcTrafficStats()
+
+
 class BscRpcClient:
     def __init__(self, endpoints: List[str]):
         self.endpoints = endpoints
@@ -52,17 +131,23 @@ class BscRpcClient:
         payload_dict = {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}
         headers = {"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"}
 
+        sent = len(json.dumps(payload_dict))
         for _ in range(len(self.endpoints)):
             rpc_url = self.endpoints[self.current_idx]
+            ok, received = False, 0
             try:
                 if self._http_client is not None:
                     resp = self._http_client.post(rpc_url, json=payload_dict, headers=headers)
+                    received = getattr(resp, "num_bytes_downloaded", 0) or 0
                     data = resp.json()
                 else:
                     payload = json.dumps(payload_dict).encode("utf-8")
                     req = urllib.request.Request(rpc_url, data=payload, headers=headers)
                     with urllib.request.urlopen(req, timeout=4) as resp:
-                        data = json.loads(resp.read().decode("utf-8"))
+                        raw = resp.read()
+                        received = len(raw)
+                        data = json.loads(raw.decode("utf-8"))
+                ok = True
 
                 if "error" in data:
                     err = data["error"]
@@ -73,8 +158,11 @@ class BscRpcClient:
                     raise RuntimeError(data["error"])
                 return data.get("result")
             except Exception:
+                ok = False
                 self.current_idx = (self.current_idx + 1) % len(self.endpoints)
                 continue
+            finally:
+                RPC_STATS.record(method, 1, sent, received, ok)
         return None
 
     def call_with_revert(self, method: str, params: list) -> Tuple[Optional[bool], Any]:
@@ -83,15 +171,22 @@ class BscRpcClient:
         endpoint failed. Used to read why a simulated mint is refused (an Error(string) or a custom error)."""
         payload_dict = {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}
         headers = {"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"}
+        sent = len(json.dumps(payload_dict))
         for _ in range(len(self.endpoints)):
             rpc_url = self.endpoints[self.current_idx]
+            ok, received = False, 0
             try:
                 if self._http_client is not None:
-                    data = self._http_client.post(rpc_url, json=payload_dict, headers=headers).json()
+                    resp = self._http_client.post(rpc_url, json=payload_dict, headers=headers)
+                    received = getattr(resp, "num_bytes_downloaded", 0) or 0
+                    data = resp.json()
                 else:
                     req = urllib.request.Request(rpc_url, data=json.dumps(payload_dict).encode("utf-8"), headers=headers)
                     with urllib.request.urlopen(req, timeout=4) as resp:
-                        data = json.loads(resp.read().decode("utf-8"))
+                        raw = resp.read()
+                        received = len(raw)
+                        data = json.loads(raw.decode("utf-8"))
+                ok = True
                 if "error" in data:
                     err = data["error"] if isinstance(data["error"], dict) else {"message": str(data["error"])}
                     msg = str(err.get("message") or "")
@@ -100,7 +195,10 @@ class BscRpcClient:
                     raise RuntimeError(msg)
                 return True, data.get("result")
             except Exception:
+                ok = False
                 self.current_idx = (self.current_idx + 1) % len(self.endpoints)
+            finally:
+                RPC_STATS.record(method, 1, sent, received, ok)
         return None, None
 
     def get_block_number(self) -> Optional[int]:
@@ -164,10 +262,15 @@ class BscRpcClient:
             return None
         payload = [{"jsonrpc": "2.0", "id": i, "method": m, "params": p} for i, (m, p) in enumerate(part)]
         headers = {"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"}
+        sent = len(json.dumps(payload))
+        methods = sorted({m for m, _ in part})
+        label = "batch:" + "+".join(methods)
         for _ in range(len(self.endpoints)):
             rpc_url = self.endpoints[self.current_idx]
+            ok, received = False, 0
             try:
                 resp = self._http_client.post(rpc_url, json=payload, headers=headers)
+                received = getattr(resp, "num_bytes_downloaded", 0) or 0
                 if getattr(resp, "status_code", 200) != 200:
                     raise RuntimeError(f"HTTP {resp.status_code}")
                 data = resp.json()
@@ -180,9 +283,13 @@ class BscRpcClient:
                     results.append(None if d is None or "error" in d else d.get("result"))
                 if len(part) > 1 and all(r is None for r in results):
                     raise RuntimeError("batch answered with nothing")
+                ok = True
                 return results
             except Exception:
+                ok = False
                 self.current_idx = (self.current_idx + 1) % len(self.endpoints)
+            finally:
+                RPC_STATS.record(label, len(part), sent, received, ok)
         self._batch_off_until = time.time() + self.BATCH_RETRY_AFTER_SEC
         return None
 
