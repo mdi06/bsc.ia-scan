@@ -398,6 +398,13 @@ def pulse_runner_row(d: dict) -> Optional[tuple]:
     }
 
 
+def is_bonding_curve_launch(d: dict) -> bool:
+    """A four.meme / Flap token still on its launchpad's bonding curve: it trades against the curve, not a DEX pool, so it
+    has no pool liquidity (lp_usd 0) and the liquidity and turnover checks of card 2 cannot apply. Once it graduates to
+    PancakeSwap its pool has liquidity and the usual checks apply again. Mirrors app.js isBondingCurveLaunch."""
+    return bool(d.get("launchpad")) and filters._num(d.get("lp_usd")) <= 0
+
+
 def pulse_launch_row(d: dict, now: Optional[float] = None) -> Optional[dict]:
     """A new token for card 2, or None if it does not qualify: live (not cleared as stale), real liquidity and
     volume, a price, not flagged as a rug / honeypot, and, when the worker knows it (`pair_created_at`), a DEX pair
@@ -411,10 +418,13 @@ def pulse_launch_row(d: dict, now: Optional[float] = None) -> Optional[dict]:
     lp = filters._num(d.get("lp_usd"))
     vol = filters._num(d.get("volume_24h"))
     px = filters._num(d.get("token_price_usd"))
-    if lp < PULSE_LAUNCH_MIN_LP_USD or vol < PULSE_LAUNCH_MIN_VOLUME_USD or px <= 0:
+    if vol < PULSE_LAUNCH_MIN_VOLUME_USD or px <= 0:
         return None
-    if vol / lp > PULSE_VOLUME_MAX_TURNOVER:
-        return None       # a pool turning over its whole size dozens of times: wash trading, the same rule as the DEX volume headline
+    if not is_bonding_curve_launch(d):
+        if lp < PULSE_LAUNCH_MIN_LP_USD:
+            return None
+        if vol / lp > PULSE_VOLUME_MAX_TURNOVER:
+            return None   # a pool turning over its whole size dozens of times: wash trading, the same rule as the DEX volume headline
     chg = d.get("price_change_24h")
     return {
         "contract": d.get("contract"), "name": d.get("name") or "Unknown", "symbol": d.get("symbol") or "",
