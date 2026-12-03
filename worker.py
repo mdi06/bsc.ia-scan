@@ -25,7 +25,7 @@ import monitor
 from chain import flap, launchpads
 from common.runtime import run_memory_guard_loop
 from db import db
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, Tuple
 
 history_lock = threading.RLock()
 
@@ -625,8 +625,16 @@ def reevaluate_ready_flags(history: list) -> list:
 # contract -> time of the last supply-cap probe, so NFTs without a cap getter aren't re-probed every sweep
 _supply_probe_at: Dict[str, float] = {}
 SUPPLY_PROBE_INTERVAL_SEC = 3600.0
-# contracts per batched RPC request in fast_sweep_batch (BscRpcClient falls back to single calls if refused)
-SWEEP_BATCH_SIZE = 50
+# contracts per batched RPC request in fast_sweep_batch (BscRpcClient falls back to single calls if refused).
+# Not above BscRpcClient.BATCH_CHUNK: three of the public endpoints refuse batches larger than ~30.
+SWEEP_BATCH_SIZE = 30
+# Hot-lane contracts whose minted count hasn't moved for SWEEP_QUIET_AFTER_SEC are read only every
+# SWEEP_QUIET_EVERY-th cycle (once a minute instead of every 15 s); a change puts them back on every cycle.
+# Re-reading ~1,000 unchanged contracts every 15 s was most of the worker's outbound (billed) traffic.
+SWEEP_QUIET_AFTER_SEC = 60.0
+SWEEP_QUIET_EVERY = 4
+# contract (lowercase) -> when the sweeper last saw it change (or first saw it)
+_sweep_last_change: Dict[str, float] = {}
 # contract -> its core() companion address (or None); analyze_contract reads supply from both
 _core_addr_cache: Dict[str, Optional[str]] = {}
 
@@ -763,6 +771,26 @@ def fast_sweep_batch(rpc: monitor.BscRpcClient, items: list) -> list:
     return results
 
 
+def _split_by_activity(items: list, now: float) -> Tuple[list, list]:
+    """(hot, quiet): quiet ones haven't changed for SWEEP_QUIET_AFTER_SEC. A contract seen for the first time counts
+    as just changed, so it is swept every cycle until it has been quiet for that long."""
+    hot, quiet = [], []
+    for it in items:
+        last = _sweep_last_change.setdefault((it.get("contract") or "").lower(), now)
+        (hot if now - last < SWEEP_QUIET_AFTER_SEC else quiet).append(it)
+    return hot, quiet
+
+
+def _note_sweep_changes(results: list, now: float, active: Optional[set] = None) -> None:
+    """Records which swept contracts changed; drops entries for contracts no longer active (when `active` is given)."""
+    for c, _minted, _supply, _holders, changed in results:
+        if c and changed:
+            _sweep_last_change[c.lower()] = now
+    if active is not None and len(_sweep_last_change) > 2 * max(len(active), 1000):
+        for c in [c for c in _sweep_last_change if c not in active]:
+            del _sweep_last_change[c]
+
+
 def _next_cold_batch(items: list, offset: int, size: int = 50):
     """The next `size` items, wrapping around the list, and the offset to continue from."""
     if len(items) <= size:
@@ -800,6 +828,7 @@ def run_fast_track_progress_sweeper_loop():
 
     lane2_counter = 0
     lane2_offset = 0
+    quiet_counter = 0
 
     while True:
         try:
@@ -849,8 +878,15 @@ def run_fast_track_progress_sweeper_loop():
                 else:
                     lane2_items.append(item)
 
+            now = time.time()
+            hot_items, quiet_items = _split_by_activity(lane1_items, now)
+            quiet_counter += 1
+            sweep_targets = list(hot_items)
+            if quiet_counter >= SWEEP_QUIET_EVERY:
+                sweep_targets.extend(quiet_items)
+                quiet_counter = 0
+
             lane2_counter += 1
-            sweep_targets = list(lane1_items)
             if lane2_counter >= 4 or not lane1_items:
                 # A bounded batch of cold contracts per cycle, to avoid exhausting the RPC pool. The batch
                 # moves along the list each time, so every cold contract is eventually swept.
@@ -864,6 +900,8 @@ def run_fast_track_progress_sweeper_loop():
                 changed_items = []
 
                 sweep_results = fast_sweep_batch(rpc, sweep_targets)
+                _note_sweep_changes(sweep_results, now,
+                                    {(x.get("contract") or "").lower() for x in active_contracts})
 
                 # Apply under the lock: other threads read and mutate the same history items.
                 with history_lock:
