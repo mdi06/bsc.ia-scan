@@ -3759,7 +3759,8 @@ function launchpadBadgeHtml(d) {
   if (!label) return '';
   const meta = LAUNCHPAD_BADGES[label] || { name: label, color: '#9aa4b2' };
   const c = meta.color;
-  return ` <span class="badge badge-launchpad" style="color: ${c}; border-color: ${c}66; background: ${c}1f;" title="Created through ${escapeHtml(meta.name)} (read from its own on-chain creation event)">${escapeHtml(meta.name)}</span>`;
+  // Its own line (.lp-line): the Type column is too narrow to hold it beside the PROXY / standard badge, where it was clipped.
+  return `<div class="lp-line"><span class="badge badge-launchpad" style="color: ${c}; border-color: ${c}66; background: ${c}1f;" title="Created through ${escapeHtml(meta.name)} (read from its own on-chain creation event)">${escapeHtml(meta.name)}</span></div>`;
 }
 // Sub-filter inside the Launchpad tab: '' = every launchpad, else one label. Only records that carry that label match, so
 // unlabelled (heuristic) records drop out while one launchpad is selected. Chips come from LAUNCHPAD_BADGES.
