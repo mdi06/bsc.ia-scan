@@ -8095,3 +8095,9 @@ button.search-empty-btn {
   white-space: nowrap;
   box-shadow: none;
 }
+/* the badge sits on its own line under the type badge (the Type column is too narrow for both side by side) */
+.col-type .lp-line { display: block; margin-top: 3px; }
+@media (max-width: 768px) {
+  /* mobile cards lay .col-type out as a flex row: keep the badge beside the type badge */
+  .col-type .lp-line { display: inline-block; margin: 0 0 0 4px; }
+}
