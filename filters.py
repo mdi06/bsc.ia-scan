@@ -188,6 +188,21 @@ def _js_or0(v):
     return v if v else 0
 
 
+AGENT_ID_SCOPE_GATES = ("agent_id", "whitelist")
+
+
+def is_agent_id_scope(d) -> bool:
+    """The default Live Radar view and /api/feed?filter=agent_id: mints that need an Agent ID (or an allowlist), plus
+    tokens created through a launchpad (the `launchpad` label is read from the launchpad's own creation event). Mints
+    open to everyone and records whose gate is not known stay out of this view; they remain under ALL."""
+    if not d or not isinstance(d, dict):
+        return False
+    if d.get("launchpad"):
+        return True
+    terms = d.get("mint_terms") if isinstance(d.get("mint_terms"), dict) else {}
+    return terms.get("gate") in AGENT_ID_SCOPE_GATES
+
+
 def is_free_mint(d) -> bool:
     if not d:
         return False

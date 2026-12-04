@@ -411,7 +411,10 @@
         <!-- Row 2: Filter Toolbar (Approach 1: DexScreener/GMGN Model) -->
         <div class="filter-toolbar-row">
           <div class="filter-pills" id="filterPillsContainer" role="toolbar" aria-label="Filter Drops">
-            <button class="pill active" draggable="true" data-filter="ALL" id="pillAll">ALL</button>
+            <button class="pill active" draggable="true" data-filter="AGENT_ID" id="pillAgentId"
+              style="color: #4cc9ff; border-color: rgba(76, 201, 255, 0.45); font-weight: 700;" title="Mints that need an Agent ID or an allowlist, plus tokens created through a launchpad">🪪 AGENT ID (<span
+                id="agentIdCount">0</span>)</button>
+            <button class="pill" draggable="true" data-filter="ALL" id="pillAll">ALL</button>
             <button class="pill" draggable="true" data-filter="LAUNCHPAD" id="pillLaunchpad"
               style="color: #f0b90b; border-color: rgba(240, 185, 11, 0.45); font-weight: 700;">🚀 LAUNCHPAD (<span
                 id="launchpadCount">0</span>)</button>
