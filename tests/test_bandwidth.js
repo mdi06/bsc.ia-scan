@@ -145,25 +145,31 @@ const BIG = '0x' + 'ab'.repeat(2000);
   console.log('✔ Market overlay: _stale clears seeded numbers, absent fields are left alone: PASS');
 
   // ---- Secondary list: slim records, first page now and the rest in the background
-  const { loadSecondaryDrops, getAllDrops } = app;
+  const { loadSecondaryDrops, loadSecondaryRest, secondaryFeed, getAllDrops } = app;
   const sec = (n, extra = {}) => ({ contract: '0x' + n.toString(16).padStart(40, '0'), name: 'S' + n, symbol: 'S' + n,
     standard: 'BEP-20 Token (18 decimals)', block: 1000 - n, lp_usd: 5000, token_price_usd: 0.1, market_cap: 100000 - n, _slim: true, ...extra });
   setAllDrops([]);
   const secUrls = [];
   global.fetch = async (url) => {
     secUrls.push(String(url));
-    const second = String(url).includes('offset=140');
+    const second = String(url).includes('offset=3');
     return { ok: true, status: 200, json: async () => (second
-      ? { projects: [sec(145), sec(146), sec(200)], has_more: false, view: 'list' }
-      : { projects: [sec(1, { has_mint_calldata: true }), sec(2), sec(145)], has_more: true, view: 'list' }) };
+      ? { projects: [sec(145), sec(146), sec(200)], has_more: false, filter_total: 6, view: 'list' }
+      : { projects: [sec(1, { has_mint_calldata: true }), sec(2), sec(145)], has_more: true, filter_total: 6, view: 'list' }) };
   };
   await loadSecondaryDrops();
   assert.ok(secUrls[0].includes('/api/feed?filter=secondary&limit=150&view=list'), 'the first page asks for 150 slim records');
-  await new Promise(r => setTimeout(r, 60));
-  assert.ok(secUrls[1].includes('/api/feed?filter=secondary&limit=160&offset=140&view=list'), 'the rest starts 10 rows early');
+  assert.strictEqual(secUrls.length, 1, 'only the first page is fetched up front');
+  assert.strictEqual(secondaryFeed.total, 6, 'the server total is kept for the tab badge and "showing X of Y"');
+  assert.strictEqual(secondaryFeed.hasMore, true);
+  await loadSecondaryRest();           // what scrolling / Load more does
+  assert.ok(secUrls[1].includes('/api/feed?filter=secondary&limit=150&offset=3&view=list'), 'the next page starts after the rows received');
   assert.strictEqual(secUrls.length, 2);
+  assert.strictEqual(secondaryFeed.hasMore, false, 'the last page ends the paging');
+  await loadSecondaryRest();
+  assert.strictEqual(secUrls.length, 2, 'no more requests once the list is exhausted');
   assert.deepStrictEqual(getAllDrops().map(d => d.name).sort(), ['S1', 'S145', 'S146', 'S2', 'S200'], 'the overlapping row is kept once');
-  console.log('✔ Secondary list: slim first page now, the rest in the background, overlap merged once: PASS');
+  console.log('✔ Secondary list: slim first page now, further pages on demand, duplicates merged once: PASS');
 
   // ---- a slim record opened from a list row is upgraded once, in place, with one request
   const slimRow = getAllDrops().find(d => d.name === 'S1');
