@@ -36,3 +36,19 @@ console.log('launchpad filter ok');
   assert.strictEqual(matchesLaunchpadSub({ launchpad: 'four.meme' }), true);
   assert.strictEqual(matchesLaunchpadSub({}), true);
 }
+
+// AGENT ID view: gated drops (Agent ID / whitelist) come before launchpad tokens, newest first inside each group
+{
+  const app = require('../app.js');
+  const gated = (n, g, block) => ({ contract: '0x' + n.toString(16).padStart(40, '0'), name: 'G' + n, block, mint_terms: { gate: g } });
+  const lp = (n, block) => ({ contract: '0x' + n.toString(16).padStart(40, '0'), name: 'L' + n, block, launchpad: 'four.meme' });
+  assert.strictEqual(app.agentIdGateRank(gated(1, 'agent_id', 1)), 0);
+  assert.strictEqual(app.agentIdGateRank(gated(1, 'whitelist', 1)), 0);
+  assert.strictEqual(app.agentIdGateRank(lp(1, 1)), 1);
+  app.setAllDrops([lp(1, 900), gated(2, 'agent_id', 100), lp(3, 800), gated(4, 'whitelist', 300), gated(5, 'open', 950)]);
+  app.setActiveFilter('AGENT_ID');
+  const names = app.getFilteredDrops().map(d => d.name);
+  assert.deepStrictEqual(names, ['G4', 'G2', 'L1', 'L3'], 'gated first (newest first), then launchpad; open mints are out');
+  app.setActiveFilter('ALL');
+  console.log('agent id gated-first sort ok');
+}

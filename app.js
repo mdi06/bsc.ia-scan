@@ -1665,8 +1665,10 @@ function countDropsByFilter(drops = allDrops, stats = globalStats) {
   if (stats && Number(stats.free_mintable) > 0) counts.freeMints = Math.max(counts.freeMints, Number(stats.free_mintable));
   // AGENT ID: the server's count over the whole list (the view pages through it, loadAgentIdPage), never below what is loaded.
   if (stats && Number(stats.agent_id) > 0) counts.agentId = Math.max(counts.agentId, Number(stats.agent_id));
-  // Secondary = pairs actually loaded (what the table can show), not the server's total: a 2,809 badge over an
-  // empty table read as broken. The server total stays in globalStats.secondary for the overview stats.
+  // Secondary = the server's count for the list the tab pages through (secondaryFeed.total, known once the tab has
+  // loaded its first page), never below the pairs loaded here. Before that it is just what is loaded, so the badge
+  // never promises rows the table cannot reach.
+  if (secondaryFeed.total) counts.secondary = Math.max(counts.secondary, secondaryFeed.total);
   return counts;
 }
 
@@ -3808,6 +3810,13 @@ function isAgentIdScopeDrop(d) {
   return gate === 'agent_id' || gate === 'whitelist';
 }
 
+// In the AGENT ID view, drops that really need an Agent ID or an allowlist come before launchpad tokens (which have no
+// gate and launch far more often, so a plain newest-first list buried the gated ones). 0 = gated, 1 = the rest.
+function agentIdGateRank(d) {
+  const gate = d && d.mint_terms && d.mint_terms.gate;
+  return (gate === 'agent_id' || gate === 'whitelist') ? 0 : 1;
+}
+
 function isLaunchpadDrop(d) {
   if (!d) return false;
   if (launchpadLabel(d)) return true;
@@ -3892,6 +3901,9 @@ let isLoadingSecondaryDrops = false;
 // merge ignores contracts it already has.
 const SECONDARY_FIRST_PAGE = 150;
 const SECONDARY_REST_PAGE = 150;
+// The tab pages through the server's whole list (/api/feed?filter=secondary, market cap first) as the user scrolls or
+// presses Load more: `offset` counts rows received, `total` is the server's filter_total.
+const secondaryFeed = { offset: 0, hasMore: false, loading: false, total: null };
 const SECONDARY_OVERLAP = 10;
 let secondaryRestRequested = false;
 
@@ -3905,19 +3917,27 @@ function afterSecondaryMerge() {
 }
 
 async function loadSecondaryRest() {
-  if (secondaryRestRequested) return;
-  secondaryRestRequested = true;
+  if (secondaryFeed.loading || !secondaryFeed.hasMore) return;
+  secondaryFeed.loading = true;
   try {
-    const offset = SECONDARY_FIRST_PAGE - SECONDARY_OVERLAP;
     const res = await fetchWithTimeout(
-      `${BACKEND_URL}/api/feed?filter=secondary&limit=${SECONDARY_REST_PAGE + SECONDARY_OVERLAP}&offset=${offset}&view=list`,
+      `${BACKEND_URL}/api/feed?filter=secondary&limit=${SECONDARY_REST_PAGE}&offset=${secondaryFeed.offset}&view=list`,
       { cache: 'default' }, 8000);
-    if (!res || !res.ok) { secondaryRestRequested = false; return; }
+    if (!res || !res.ok) return;           // hasMore stays true: the next scroll / Load more retries
     const payload = await res.json();
     const drops = Array.isArray(payload) ? payload : (payload.projects || []);
-    if (drops.length > 0 && mergeDropsIntoAllDrops(drops) > 0) afterSecondaryMerge();
+    secondaryFeed.offset += drops.length;
+    secondaryFeed.hasMore = Boolean(payload && payload.has_more) && drops.length > 0;
+    if (payload && payload.filter_total !== undefined) secondaryFeed.total = Number(payload.filter_total);
+    // appendUniqueDrops, not mergeDropsIntoAllDrops: that one skips contracts seen earlier but no longer in allDrops
+    if (drops.length > 0 && appendUniqueDrops(drops) > 0) {
+      allDrops.sort((a, b) => getSanitizedMcap(b) - getSanitizedMcap(a));
+    }
+    afterSecondaryMerge();
   } catch (err) {
-    secondaryRestRequested = false;      // the first page is already on screen; a later load tries again
+    console.warn('Secondary list:', err);
+  } finally {
+    secondaryFeed.loading = false;
   }
 }
 
@@ -3949,8 +3969,10 @@ async function loadSecondaryDrops() {
       if (Array.isArray(drops) && drops.length > 0) {
         mergeDropsIntoAllDrops(drops);
         hasLoadedSecondaryDrops = true;
+        secondaryFeed.offset = drops.length;
+        secondaryFeed.hasMore = Boolean(payload && payload.has_more);
+        if (payload && payload.filter_total !== undefined) secondaryFeed.total = Number(payload.filter_total);
         afterSecondaryMerge();
-        if (payload && payload.has_more) setTimeout(loadSecondaryRest, 0);
       }
     }
   } catch (err) {
@@ -3965,7 +3987,8 @@ if (typeof window !== 'undefined') {
 
 function updateSecondaryTabCount() {
   if (typeof document === 'undefined') return;
-  const count = allDrops.filter(d => isSecondaryMarketAsset(d)).length;
+  const loaded = allDrops.filter(d => isSecondaryMarketAsset(d)).length;
+  const count = Math.max(loaded, Number(secondaryFeed.total) || 0);
   const tabEl = document.getElementById('secondaryTabCount');
   if (tabEl) tabEl.textContent = count;
   if (typeof syncMobileTabSelector === 'function') syncMobileTabSelector();
@@ -5419,6 +5442,8 @@ function getFilteredDrops() {
     // NEWEST / Default
     if (activeTab === 'SECONDARY' && sortMode === 'NEWEST') {
       list.sort((a, b) => (getSanitizedMcap(b) - getSanitizedMcap(a)) || (Number(b.block || 0) - Number(a.block || 0)));
+    } else if (activeTab === 'RADAR' && activeFilter === 'AGENT_ID') {
+      list.sort((a, b) => (agentIdGateRank(a) - agentIdGateRank(b)) || (Number(b.block || 0) - Number(a.block || 0)));
     } else {
       list.sort((a, b) => Number(b.block || 0) - Number(a.block || 0));
     }
@@ -10281,6 +10306,7 @@ if (typeof window !== 'undefined') window.loadFreeMintsPage = loadFreeMintsPage;
 // The server list that "Load more" / infinite scroll pages for the current view: the feed on ALL, the free list on
 // FREE, none elsewhere (other views only page what is already loaded).
 function serverPagedList() {
+  if (activeTab === 'SECONDARY' && !searchQuery) return { hasMore: secondaryFeed.hasMore, busy: secondaryFeed.loading, load: loadSecondaryRest, total: secondaryFeed.total };
   if (activeTab !== 'RADAR' || searchQuery) return null;
   if (activeFilter === 'ALL') return { hasMore: hasMoreDrops, busy: isLoadingMore, load: loadMoreDrops, total: globalStats ? globalStats.total : null };
   if (activeFilter === 'AGENT_ID') return { hasMore: agentIdFeed.hasMore, busy: agentIdFeed.loading, load: loadAgentIdPage, total: agentIdFeed.total };
@@ -11811,6 +11837,9 @@ if (typeof module !== 'undefined' && module.exports) {
     agentIdFeed,
     loadAgentIdPage,
     isAgentIdScopeDrop,
+    agentIdGateRank,
+    secondaryFeed,
+    loadSecondaryRest,
     requestNotificationPermission,
     sendDesktopNotification,
     buildMintTxParams,
