@@ -3411,11 +3411,14 @@ function isFreeMintableNow(d) {
 }
 
 // Back to the default pill (AGENT ID), More Filters cleared. Used when the user switches tabs.
+// A tab switch clears the pill filter. Only the Live Radar has a default view (AGENT_ID); on every other tab the pills
+// are not part of the list's own rule, so it resets to ALL (AGENT_ID there silently hid most of the Secondary list).
 function resetActiveFilterToAll() {
-  activeFilter = DEFAULT_FILTER;
+  const key = activeTab === 'RADAR' ? DEFAULT_FILTER : 'ALL';
+  activeFilter = key;
   if (typeof document === 'undefined' || !document.querySelectorAll) return;
   document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
-  const pillAll = document.querySelector(`.pill[data-filter="${DEFAULT_FILTER}"]`);
+  const pillAll = document.querySelector(`.pill[data-filter="${key}"]`);
   if (pillAll) pillAll.classList.add('active');
   const mfTrigger = document.getElementById('moreFiltersTrigger');
   const mfLabel = document.getElementById('moreFiltersLabel');
@@ -11837,6 +11840,7 @@ if (typeof module !== 'undefined' && module.exports) {
     agentIdFeed,
     loadAgentIdPage,
     isAgentIdScopeDrop,
+    resetActiveFilterToAll,
     agentIdGateRank,
     secondaryFeed,
     loadSecondaryRest,

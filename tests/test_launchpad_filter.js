@@ -52,3 +52,15 @@ console.log('launchpad filter ok');
   app.setActiveFilter('ALL');
   console.log('agent id gated-first sort ok');
 }
+
+// A tab switch resets the pill filter: the Radar goes back to its default view (AGENT_ID), every other tab to ALL.
+// (AGENT_ID kept on Secondary hid most of its list.)
+{
+  const app = require('../app.js');
+  app.setActiveTab('SECONDARY'); app.setActiveFilter('AGENT_ID'); app.resetActiveFilterToAll();
+  assert.strictEqual(app.getActiveFilter(), 'ALL');
+  app.setActiveTab('RADAR'); app.setActiveFilter('FREE'); app.resetActiveFilterToAll();
+  assert.strictEqual(app.getActiveFilter(), 'AGENT_ID');
+  app.setActiveTab('RADAR'); app.setActiveFilter('ALL');
+  console.log('tab-switch filter reset ok');
+}
