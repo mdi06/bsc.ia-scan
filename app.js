@@ -11,7 +11,10 @@ let allDrops = [];
 let dropsDataVersion = 0;
 function markDropsDataChanged() { dropsDataVersion++; }
 let activeTab = 'RADAR';
-let activeFilter = 'ALL';
+// The Live Radar opens on the Agent ID view (mints that need an Agent ID or an allowlist, plus launchpad tokens); ALL shows
+// everything. A saved choice or ?filter= wins (restoreSavedFilter).
+const DEFAULT_FILTER = 'AGENT_ID';
+let activeFilter = DEFAULT_FILTER;
 let sortMode = 'NEWEST';
 let searchQuery = '';
 // USD per BNB from /api/bnb-price. null until the first answer: no silent fallback number is ever shown.
@@ -430,6 +433,7 @@ async function onDropAlertToggleClick() {
 function dropMatchesToolbarFilter(d, key) {
   if (!d) return false;
   switch (key) {
+    case 'AGENT_ID': return isAgentIdScopeDrop(d);
     case 'LAUNCHPAD': return isLaunchpadDrop(d);
     case 'SNIPER_READY': return isSniperReady(d);
     case 'NFT_SURGE': return Boolean(d.is_nft_surge);
@@ -1641,7 +1645,7 @@ function countDropsByFilter(drops = allDrops, stats = globalStats) {
   const needSniper = !(stats && stats.sniper_ready !== undefined);
   const needSurge = !(stats && stats.nft_surge !== undefined);
   const needProxy = !(stats && stats.proxy !== undefined);
-  const counts = { favorites: 0, sniperReady: 0, freeMints: 0, nftSurge: 0, proxy: 0, launchpad: 0, secondary: 0 };
+  const counts = { favorites: 0, sniperReady: 0, freeMints: 0, nftSurge: 0, proxy: 0, launchpad: 0, secondary: 0, agentId: 0 };
   for (const d of drops) {
     if (!d) continue;
     if (isFavorited(d.contract, d)) counts.favorites++;
@@ -1650,6 +1654,7 @@ function countDropsByFilter(drops = allDrops, stats = globalStats) {
     if (needSurge && d.is_nft_surge) counts.nftSurge++;
     if (needProxy && d.is_proxy_clone) counts.proxy++;
     if (isLaunchpadDrop(d)) counts.launchpad++;
+    if (isAgentIdScopeDrop(d)) counts.agentId++;
     if (isSecondaryMarketAsset(d)) counts.secondary++;
   }
   if (!needSniper) counts.sniperReady = stats.sniper_ready;
@@ -1658,6 +1663,8 @@ function countDropsByFilter(drops = allDrops, stats = globalStats) {
   // FREE MINTS: the server's count over the whole list (the tab pages through it, loadFreeMintsPage), never below
   // what is loaded here (delta-polled drops can be newer than the server's snapshot).
   if (stats && Number(stats.free_mintable) > 0) counts.freeMints = Math.max(counts.freeMints, Number(stats.free_mintable));
+  // AGENT ID: the server's count over the whole list (the view pages through it, loadAgentIdPage), never below what is loaded.
+  if (stats && Number(stats.agent_id) > 0) counts.agentId = Math.max(counts.agentId, Number(stats.agent_id));
   // Secondary = pairs actually loaded (what the table can show), not the server's total: a 2,809 badge over an
   // empty table read as broken. The server total stays in globalStats.secondary for the overview stats.
   return counts;
@@ -1670,6 +1677,7 @@ function updateAllFilterCounts() {
   setText('favCount', counts.favorites);
   setText('sniperReadyCount', counts.sniperReady);
   setText('freeMintsCount', counts.freeMints);
+  setText('agentIdCount', counts.agentId);
   setText('nftSurgeCount', counts.nftSurge);
   setText('proxyCount', counts.proxy);
   setText('launchpadTabCount', counts.launchpad);
@@ -2833,6 +2841,7 @@ function applyOverviewStats(data, persist = true) {
       nft_surge: Number(s.nft_surge !== undefined ? s.nft_surge : 0),
       secondary: Number(s.secondary !== undefined ? s.secondary : 0),
       free_mintable: Number(s.free_mintable !== undefined ? s.free_mintable : 0),
+      agent_id: Number(s.agent_id !== undefined ? s.agent_id : 0),
       latest_block: s.latest_block || latestKnownBlock || 0,
       agent_wallets: Number(s.agent_wallets || s.total_created_wallets || currentAgentWalletsCount),
       mint_progress: (s.mint_progress && typeof s.mint_progress === 'object') ? s.mint_progress : null,
@@ -2888,6 +2897,7 @@ function applyOverviewStatsFallback() {
     nft_surge: (globalStats && globalStats.nft_surge) ? globalStats.nft_surge : localNft,
     secondary: (globalStats && globalStats.secondary) ? globalStats.secondary : localSecondary,
     free_mintable: (globalStats && globalStats.free_mintable) ? globalStats.free_mintable : 0,
+    agent_id: (globalStats && globalStats.agent_id) ? globalStats.agent_id : 0,
     latest_block: latestKnownBlock || (allDrops[0] ? allDrops[0].block : 0),
     agent_wallets: currentAgentWalletsCount,
     mint_progress: (globalStats && globalStats.mint_progress) || null,
@@ -3398,12 +3408,12 @@ function isFreeMintableNow(d) {
   return !terms.ended && !terms.notStarted && !terms.closed && !terms.stateEnded && !terms.stateSoldOut;
 }
 
-// Back to the ALL pill, More Filters cleared. Used when the user switches tabs.
+// Back to the default pill (AGENT ID), More Filters cleared. Used when the user switches tabs.
 function resetActiveFilterToAll() {
-  activeFilter = 'ALL';
+  activeFilter = DEFAULT_FILTER;
   if (typeof document === 'undefined' || !document.querySelectorAll) return;
   document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
-  const pillAll = document.querySelector('.pill[data-filter="ALL"]');
+  const pillAll = document.querySelector(`.pill[data-filter="${DEFAULT_FILTER}"]`);
   if (pillAll) pillAll.classList.add('active');
   const mfTrigger = document.getElementById('moreFiltersTrigger');
   const mfLabel = document.getElementById('moreFiltersLabel');
@@ -3789,6 +3799,15 @@ if (typeof document !== 'undefined') {
     scheduleTableRender();
   });
 }
+// Twin of filters.is_agent_id_scope (the server's ?filter=agent_id): gated by an Agent ID or an allowlist, or created
+// through a launchpad (the worker's creation-event label, never the loose heuristic).
+function isAgentIdScopeDrop(d) {
+  if (!d) return false;
+  if (launchpadLabel(d)) return true;
+  const gate = d.mint_terms && d.mint_terms.gate;
+  return gate === 'agent_id' || gate === 'whitelist';
+}
+
 function isLaunchpadDrop(d) {
   if (!d) return false;
   if (launchpadLabel(d)) return true;
@@ -5147,9 +5166,9 @@ function dropMatchesQuery(d, q) {
 // explicit choice is remembered (localStorage) and `?filter=free` links work. Only filters that need no async
 // data are restored; "FOLLOWED" / "SMART" / "FAVORITES" always start from ALL.
 const FILTER_STORAGE_KEY = 'agentRadar.filter';
-const RESTORABLE_FILTERS = ['ALL', 'LAUNCHPAD', 'SNIPER_READY', 'FREE', 'ACTIVE', 'NFT_SURGE', 'PROXY', 'LP'];
+const RESTORABLE_FILTERS = ['ALL', 'AGENT_ID', 'LAUNCHPAD', 'SNIPER_READY', 'FREE', 'ACTIVE', 'NFT_SURGE', 'PROXY', 'LP'];
 const FILTER_URL_ALIASES = {
-  all: 'ALL', free: 'FREE', freemints: 'FREE', launchpad: 'LAUNCHPAD', snipe: 'SNIPER_READY',
+  all: 'ALL', agentid: 'AGENT_ID', gated: 'AGENT_ID', free: 'FREE', freemints: 'FREE', launchpad: 'LAUNCHPAD', snipe: 'SNIPER_READY',
   sniper: 'SNIPER_READY', sniperready: 'SNIPER_READY', active: 'ACTIVE', nft: 'NFT_SURGE', proxy: 'PROXY', lp: 'LP'
 };
 
@@ -5193,7 +5212,7 @@ function restoreSavedFilter() {
       if (saved && RESTORABLE_FILTERS.includes(saved)) { key = saved; source = 'saved'; }
     } catch (_) { /* storage blocked */ }
   }
-  if (!key || key === 'ALL') return false;
+  if (!key) return false;                       // nothing saved: the page keeps DEFAULT_FILTER
   if (!applyFilterSelection(key)) return false;
   trackAnalytics('filter_restored', { filter: key, source });
   return true;
@@ -5208,7 +5227,7 @@ function resetViewForSearch() {
 }
 
 const FILTER_LABELS = {
-  FREE: 'Free Mints', LAUNCHPAD: 'Launchpad', SNIPER_READY: 'Snipe Ready', ACTIVE: 'Active Mints', FAVORITES: 'Favorites',
+  AGENT_ID: 'Agent ID', FREE: 'Free Mints', LAUNCHPAD: 'Launchpad', SNIPER_READY: 'Snipe Ready', ACTIVE: 'Active Mints', FAVORITES: 'Favorites',
   NFT_SURGE: 'NFT Surge', PROXY: 'Proxy', LP: 'LP', SMART: 'Smart Money', FOLLOWED: 'Followed'
 };
 const TAB_LABELS = { SECONDARY: 'Secondary Market', LAUNCHPAD: 'Launchpad', SMART: 'Smart Money', PORTFOLIO: 'My Portfolio' };
@@ -5296,6 +5315,8 @@ function getFilteredDrops() {
         return sw.some(w => followedWallets.has(String(w).toLowerCase().trim()));
       });
     }
+  } else if (activeFilter === 'AGENT_ID') {
+    list = list.filter(d => isAgentIdScopeDrop(d));
   } else if (activeFilter === 'FREE') {
     list = list.filter(d => isFreeMintableNow(d));
   } else if (activeFilter === 'SMART') {
@@ -6252,6 +6273,7 @@ function renderTable(keepLimit = false) {
   }
   // not during the first load: the bundled snapshot replaces allDrops then, and would drop a free list that came first
   if (!isInitialLoad && activeTab === 'RADAR' && activeFilter === 'FREE' && !freeMintsFeed.requested) loadFreeMintsPage();
+  if (!isInitialLoad && activeTab === 'RADAR' && activeFilter === 'AGENT_ID' && !agentIdFeed.requested) loadAgentIdPage();
   const filtered = getFilteredDrops();
 
   // The table's reserved height (style.css .table-reserve) only covers the wait for the first feed render; after that,
@@ -10218,37 +10240,42 @@ if (typeof window !== 'undefined') window.loadMoreDrops = loadMoreDrops;
 // Slim records (view=list): the modal upgrades them to the full record when it opens.
 const FREE_MINTS_PAGE = 150;
 const freeMintsFeed = { offset: 0, hasMore: true, loading: false, requested: false, total: null };
-async function loadFreeMintsPage() {
-  if (freeMintsFeed.loading || !freeMintsFeed.hasMore) return;
-  freeMintsFeed.loading = true;
-  freeMintsFeed.requested = true;
+// The AGENT ID view (the default) pages its own server list the same way (/api/feed?filter=agent_id).
+const agentIdFeed = { offset: 0, hasMore: true, loading: false, requested: false, total: null };
+async function loadFilterFeedPage(feed, filterName, activeKey, label) {
+  if (feed.loading || !feed.hasMore) return;
+  feed.loading = true;
+  feed.requested = true;
   const btn = typeof document !== 'undefined' ? document.getElementById('loadMoreBtn') : null;
-  if (btn) btn.innerHTML = '<span>⏳ Loading Free Mints...</span>';
+  if (btn) btn.innerHTML = `<span>⏳ Loading ${label}...</span>`;
   try {
     const res = await fetchWithTimeout(
-      `${BACKEND_URL}/api/feed?filter=free_mintable&limit=${FREE_MINTS_PAGE}&offset=${freeMintsFeed.offset}&view=list`,
+      `${BACKEND_URL}/api/feed?filter=${filterName}&limit=${FREE_MINTS_PAGE}&offset=${feed.offset}&view=list`,
       { cache: 'default' }, 8000);
-    if (!res || !res.ok) throw new Error('free mints list failed');
+    if (!res || !res.ok) throw new Error(`${filterName} list failed`);
     const data = await res.json();
     const drops = (data && Array.isArray(data.projects)) ? data.projects : [];
-    freeMintsFeed.offset += drops.length;
-    freeMintsFeed.hasMore = Boolean(data && data.has_more) && drops.length > 0;
-    if (data && data.filter_total !== undefined) freeMintsFeed.total = Number(data.filter_total);
+    feed.offset += drops.length;
+    feed.hasMore = Boolean(data && data.has_more) && drops.length > 0;
+    if (data && data.filter_total !== undefined) feed.total = Number(data.filter_total);
     // appendUniqueDrops, not mergeDropsIntoAllDrops: that one skips every contract in knownContracts, which also
-    // holds drops seen earlier but not in allDrops now, so most of the free list would be dropped.
+    // holds drops seen earlier but not in allDrops now, so most of the list would be dropped.
     if (drops.length > 0 && appendUniqueDrops(drops) > 0) {
       allDrops.sort((a, b) => Number(b.block || 0) - Number(a.block || 0));
       refreshFilterPillCounts();
     }
   } catch (err) {
-    console.warn('Free mints list:', err);   // hasMore stays true: the Load more button retries
+    console.warn(`${label} list:`, err);   // hasMore stays true: the Load more button retries
   } finally {
-    freeMintsFeed.loading = false;
+    feed.loading = false;
     // the button's usual label (shared with ALL); renderTable fills in the two counts
     if (btn) btn.innerHTML = '<span>⬇️ Load Older Drops (<span id="loadedCount"></span> of <span id="totalAvailableCount"></span>)</span>';
-    if (activeTab === 'RADAR' && activeFilter === 'FREE') renderTable(true);
+    if (activeTab === 'RADAR' && activeFilter === activeKey) renderTable(true);
   }
 }
+function loadFreeMintsPage() { return loadFilterFeedPage(freeMintsFeed, 'free_mintable', 'FREE', 'Free Mints'); }
+function loadAgentIdPage() { return loadFilterFeedPage(agentIdFeed, 'agent_id', 'AGENT_ID', 'Agent ID drops'); }
+if (typeof window !== 'undefined') window.loadAgentIdPage = loadAgentIdPage;
 if (typeof window !== 'undefined') window.loadFreeMintsPage = loadFreeMintsPage;
 
 // The server list that "Load more" / infinite scroll pages for the current view: the feed on ALL, the free list on
@@ -10256,6 +10283,7 @@ if (typeof window !== 'undefined') window.loadFreeMintsPage = loadFreeMintsPage;
 function serverPagedList() {
   if (activeTab !== 'RADAR' || searchQuery) return null;
   if (activeFilter === 'ALL') return { hasMore: hasMoreDrops, busy: isLoadingMore, load: loadMoreDrops, total: globalStats ? globalStats.total : null };
+  if (activeFilter === 'AGENT_ID') return { hasMore: agentIdFeed.hasMore, busy: agentIdFeed.loading, load: loadAgentIdPage, total: agentIdFeed.total };
   if (activeFilter === 'FREE') return { hasMore: freeMintsFeed.hasMore, busy: freeMintsFeed.loading, load: loadFreeMintsPage, total: freeMintsFeed.total };
   return null;
 }
@@ -10453,6 +10481,7 @@ async function fetchDrops() {
     isInitialLoad = false;
     if (!isLiveSource) scheduleLiveFeedRetry();
     if (activeTab === 'RADAR' && activeFilter === 'FREE' && !freeMintsFeed.requested) loadFreeMintsPage();   // ?filter=free / remembered FREE
+    if (activeTab === 'RADAR' && activeFilter === 'AGENT_ID' && !agentIdFeed.requested) loadAgentIdPage();   // the default view
 
     // Header Counters with Global Pre-Calculated Stats
     const rEl = document.getElementById('radarCount');
@@ -10527,6 +10556,7 @@ async function fetchDrops() {
 // Manual Tab Sequence Customization & Drag-and-Drop
 // ========================================================
 const DEFAULT_PILLS_SEQUENCE = [
+  'AGENT_ID',
   'ALL',
   'LAUNCHPAD',
   'SNIPER_READY',
@@ -11778,6 +11808,9 @@ if (typeof module !== 'undefined' && module.exports) {
     compareGainers,
     tableShowingCounts,
     freeMintsFeed,
+    agentIdFeed,
+    loadAgentIdPage,
+    isAgentIdScopeDrop,
     requestNotificationPermission,
     sendDesktopNotification,
     buildMintTxParams,

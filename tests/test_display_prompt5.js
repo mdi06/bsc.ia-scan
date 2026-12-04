@@ -54,6 +54,7 @@ function tableHtml(items, tab = 'RADAR') {
   body.innerHTML = '';
   setAllDrops(items);
   setActiveTab(tab);
+  app.setActiveFilter('ALL');   // these tests are about the row's content; the default AGENT_ID view hides ungated records
   renderTable();
   return body.innerHTML;
 }

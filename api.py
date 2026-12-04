@@ -307,6 +307,7 @@ FEED_FILTERS = {
     "proxy": lambda d: d.get("is_proxy_clone"),
     "nft_surge": lambda d: d.get("is_nft_surge"),
     "free_mintable": filters.is_free_mintable_now,
+    "agent_id": filters.is_agent_id_scope,
 }
 
 
@@ -554,7 +555,7 @@ def _filter_counts(projects) -> dict:
 MOMENTUM_TOP_NAMES = 3     # the stats bar names this many momentum drops
 # Part of every feed / stats ETag. Bump it when the response bodies gain or change fields: a browser holding a body
 # from before (same content version and totals, e.g. right after a restart) must not get a 304 and keep the old shape.
-RESPONSE_SHAPE = 5     # 5: records may carry `launchpad` ("four.meme" | "flap")
+RESPONSE_SHAPE = 6     # 6: stats carry `agent_id` (count of the default view); 5: records may carry `launchpad` ("four.meme" | "flap")
 
 
 def compute_mint_progress_stats(projects, now: Optional[float] = None) -> dict:
@@ -663,6 +664,7 @@ def _overview_stats(all_projs, counts, pulse, mint_progress=None) -> dict:
         "nft_surge": counts["nft_surge"],
         "secondary": counts["secondary"],
         "free_mintable": counts["free_mintable"],
+        "agent_id": counts["agent_id"],
         "latest_block": all_projs[0].get("block") if all_projs else None,
         "agent_wallets": total_agent_wallets,
         "total_created_wallets": total_agent_wallets,
@@ -682,6 +684,7 @@ def _overview_stats_fallback(all_projs) -> dict:
         "nft_surge": 0,
         "secondary": 0,
         "free_mintable": 0,
+        "agent_id": 0,
         "latest_block": None,
         "agent_wallets": None,
         "total_created_wallets": None,

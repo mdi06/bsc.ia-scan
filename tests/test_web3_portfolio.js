@@ -704,9 +704,10 @@ if (!global.localStorage) {
 }
 
 // 1. Verify DEFAULT_PILLS_SEQUENCE contents
-assert.strictEqual(DEFAULT_PILLS_SEQUENCE.length, 6, 'Default pills sequence must have 6 items (ALL, LAUNCHPAD, SNIPER_READY, FREE, ACTIVE, FAVORITES)');
-assert.strictEqual(DEFAULT_PILLS_SEQUENCE[0], 'ALL', 'First item must be ALL');
-assert.strictEqual(DEFAULT_PILLS_SEQUENCE[1], 'LAUNCHPAD', 'Second item must be LAUNCHPAD');
+assert.strictEqual(DEFAULT_PILLS_SEQUENCE.length, 7, 'Default pills sequence must have 7 items (AGENT_ID, ALL, LAUNCHPAD, SNIPER_READY, FREE, ACTIVE, FAVORITES)');
+assert.strictEqual(DEFAULT_PILLS_SEQUENCE[0], 'AGENT_ID', 'First item must be AGENT_ID (the default view)');
+assert.strictEqual(DEFAULT_PILLS_SEQUENCE[1], 'ALL', 'Second item must be ALL');
+assert.strictEqual(DEFAULT_PILLS_SEQUENCE[2], 'LAUNCHPAD', 'Third item must be LAUNCHPAD');
 assert(DEFAULT_PILLS_SEQUENCE.includes('SNIPER_READY'), 'Must include SNIPER_READY');
 assert(DEFAULT_PILLS_SEQUENCE.includes('ACTIVE'), 'Must include ACTIVE');
 assert(DEFAULT_PILLS_SEQUENCE.includes('FAVORITES'), 'Must include FAVORITES');
@@ -884,10 +885,11 @@ assert.deepStrictEqual(seqInitial, DEFAULT_PILLS_SEQUENCE, 'Current sequence sho
 console.log('✔ getCurrentPillSequence: PASS');
 
 // 5. Test movePill (move down and move up)
-movePill('ALL', 1); // Swap ALL and LAUNCHPAD -> [LAUNCHPAD, ALL, ...]
+movePill('ALL', 1); // Swap ALL and LAUNCHPAD -> [AGENT_ID, LAUNCHPAD, ALL, ...]
 const seqAfterSwap = getCurrentPillSequence();
-assert.strictEqual(seqAfterSwap[0], 'LAUNCHPAD', 'LAUNCHPAD should now be first');
-assert.strictEqual(seqAfterSwap[1], 'ALL', 'ALL should now be second');
+assert.strictEqual(seqAfterSwap[0], 'AGENT_ID', 'AGENT_ID should stay first');
+assert.strictEqual(seqAfterSwap[1], 'LAUNCHPAD', 'LAUNCHPAD should now be second');
+assert.strictEqual(seqAfterSwap[2], 'ALL', 'ALL should now be third');
 assert.strictEqual(mockResetBtn.style.display, 'inline-flex', 'Reset button should appear when sequence is customized');
 
 const savedInStorage = JSON.parse(global.localStorage.getItem(PILL_SEQUENCE_STORAGE_KEY));
@@ -895,7 +897,7 @@ assert.deepStrictEqual(savedInStorage, seqAfterSwap, 'Storage must match new seq
 console.log('✔ movePill & Persistence: PASS');
 
 // 6. Test movePillToTop
-movePillToTop('FAVORITES'); // Move FAVORITES to top -> [FAVORITES, LAUNCHPAD, ALL, ...]
+movePillToTop('FAVORITES'); // Move FAVORITES to top -> [FAVORITES, AGENT_ID, LAUNCHPAD, ALL, ...]
 const seqAfterTop = getCurrentPillSequence();
 assert.strictEqual(seqAfterTop[0], 'FAVORITES', 'FAVORITES should be at top index 0');
 console.log('✔ movePillToTop: PASS');
@@ -903,7 +905,7 @@ console.log('✔ movePillToTop: PASS');
 // 7. Test renderReorderModalList
 openReorderModal();
 assert(mockReorderModal.open, 'Reorder modal should be opened');
-assert.strictEqual(mockReorderList.children.length, 6, 'Reorder list must render 6 items');
+assert.strictEqual(mockReorderList.children.length, DEFAULT_PILLS_SEQUENCE.length, 'Reorder list must render every pill');
 assert(mockReorderList.children[0].textContent.includes('#1'), 'First item must show #1');
 console.log('✔ openReorderModal & renderReorderModalList: PASS');
 
