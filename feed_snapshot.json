@@ -3,49 +3,1855 @@
     "signals": [
       "Block-0 Agent ID Registry Drop"
     ],
-    "tx_hash": "0x85f6347556099618b324491abd744106a2408356f42ef9a7889d768825960423",
-    "deployer": "0xf4f0bdce2b710a76d2c92ba605a141be9e31cc9e",
-    "security": {},
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xa471a8b09f0f306bd7756e7b0af7ab5bc03affff",
+    "tx_hash": "0xbd9d19d8d3e0c41a33d9989b27895e0209711808861a150d5b8f3c730ebb4c88",
+    "deployer": "0x2ad1f48898ec2912fb68451ef0c917ac06949fde",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": false,
+      "buy_tax": 0.0,
+      "dev_root": "0x2ad1f48898ec2912fb68451ef0c917ac06949fde",
+      "sell_tax": 0.0,
+      "cluster_n": 2,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "market_url": "https://element.market/collections/agentwall-badge",
     "risk_flags": [],
-    "mint_calldata": "0x095ea7b30000000000000000000000005c952063c7fc8610ffdb798152d69f0b9550762b0000000000000000000000000000000000000000033b2e3c9fd0803ce8000000",
-    "icon": "🪙",
-    "name": "Gen Z",
-    "block": 137616095,
-    "score": 10,
-    "lp_usd": 0,
+    "fdv": 0.0,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🎨",
+    "name": "AgentWall Badge",
+    "block": 137664145,
+    "score": 0,
+    "lp_usd": 0.0,
     "rating": "🌱 EARLY",
-    "symbol": "GenZ",
+    "symbol": "AWB",
     "buys_1h": null,
     "holders": null,
-    "lp_wbnb": 0,
+    "lp_wbnb": 0.0,
     "buys_24h": null,
-    "contract": "0xa471a8b09f0f306bd7756e7b0af7ab5bc03affff",
+    "contract": "0xbe9bb8dcc50368a95a18bab1234c60b7e3e17ead",
+    "dev_root": "0x2ad1f48898ec2912fb68451ef0c917ac06949fde",
     "pair_url": "",
-    "standard": "BEP-20 Token (18 decimals)",
+    "standard": "ERC-721 (NFT Collection)",
+    "cluster_n": 2,
     "is_paused": null,
     "sells_24h": 0,
     "has_refund": false,
+    "market_cap": 0.0,
     "max_supply": null,
+    "mint_terms": {
+      "v": 5,
+      "cap": "unknown",
+      "gate": "agent_id",
+      "gate_from": "bytecode",
+      "mint_call": "invalid",
+      "checked_at": 1796515644
+    },
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
     "volume_24h": 0.0,
+    "detected_at": "2026-12-06 00:07:24",
+    "cluster_devs": 1,
+    "is_nft_surge": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "AWB",
+    "total_minted": 0,
+    "has_free_mint": false,
+    "sniper_status": "TRACKING",
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "TBD",
+    "mint_value_wei": "0",
+    "nft_surge_badge": "",
+    "token_price_usd": 0.0,
+    "price_change_24h": 0.0,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
+    ],
+    "secondary_vol_bnb": 0,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_transfers": 0,
+    "secondary_sales_count": 0,
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": null,
+      "secondary": false
+    },
+    "has_mint_calldata": true
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "Taxes: 0%/0%",
+        "Open Source"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Taxes: 0%/0%",
+      "Open Source"
+    ],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0x4c34a10c1ac22a9cc1fb7e3a4e3bff382e2ee496726503fa9faf2a8302ae5350",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x67db1f0a50b3e44c80977eab53555c3c0a004444",
+    "deployer": "",
+    "fdv": 4254.64,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "4Mouse",
+    "block": 137657515,
+    "score": 10,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "4Mouse",
+    "buys_1h": 8,
+    "holders": 0,
+    "lp_wbnb": 0.0,
+    "buys_24h": 8,
+    "contract": "0x67db1f0a50b3e44c80977eab53555c3c0a004444",
+    "pair_url": "https://dexscreener.com/bsc/0x67db1f0a50b3e44c80977eab53555c3c0a004444:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 2,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": 4254.64,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟢 Clean",
+    "risk_level": "SAFE",
+    "volume_24h": 588.68,
+    "detected_at": "2026-12-05 23:17:38",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "4Mouse",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796512551,
+    "token_price_bnb": 1.008e-08,
+    "token_price_usd": 4.254e-06,
+    "price_change_24h": 27.14,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796514542.4722085,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": 4.254e-06,
+    "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": 4254.64,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟡 Med Risk",
+      "risk_flags": [
+        "Closed Source"
+      ],
+      "risk_level": "MED",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": false,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Closed Source"
+    ],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0xfdea2177709110baecb82b75f06188b1cb66e69a5a524851a45ee072978cf6f0",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x584dd6bf8cd0c2ffc7b68a2b182cebea9b674444",
+    "deployer": "",
+    "fdv": null,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "4Mouse",
+    "block": 137657278,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "4Mouse",
+    "buys_1h": 10,
+    "holders": 0,
+    "lp_wbnb": 0.0,
+    "buys_24h": 10,
+    "contract": "0x584dd6bf8cd0c2ffc7b68a2b182cebea9b674444",
+    "pair_url": "https://dexscreener.com/bsc/0x584dd6bf8cd0c2ffc7b68a2b182cebea9b674444:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 10,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": null,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟡 Med Risk",
+    "risk_level": "MED",
+    "volume_24h": 0.0,
+    "detected_at": "2026-12-05 23:15:51",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "4Mouse",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796512539,
+    "token_price_usd": 0.0,
+    "price_change_24h": 0.0,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796515605.5047698,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": null,
+    "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": null,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": false,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0x936493f2e6cfbd7e50c38500bc032ccaaa503a98ede8f8a465798568390c299e",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x1ab172744cd82866233da4c82187502724efffff",
+    "deployer": "",
+    "fdv": 3169.5,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "杭四杭岭杭初杭源",
+    "block": 137656938,
+    "score": 20,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "Mousetronauts",
+    "buys_1h": 50,
+    "holders": null,
+    "lp_wbnb": 0.0,
+    "buys_24h": 50,
+    "contract": "0x1ab172744cd82866233da4c82187502724efffff",
+    "pair_url": "https://dexscreener.com/bsc/0x1ab172744cd82866233da4c82187502724efffff:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 40,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": 3169.5,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟢 Clean",
+    "risk_level": "SAFE",
+    "volume_24h": 3568.46,
+    "detected_at": "2026-12-05 23:13:19",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "Mousetronauts",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796512396,
+    "token_price_bnb": 7.524e-09,
+    "token_price_usd": 3.169e-06,
+    "price_change_24h": -1.24,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796513841.003129,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": 3.169e-06,
+    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": 3169.5,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "Taxes: 0%/0%",
+        "Open Source"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Taxes: 0%/0%",
+      "Open Source"
+    ],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0x169dc1a04b293aa7903f96bfed689f215de6914337aa48f82bc8d3ea7d4badc0",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xc3044fa82afbc10e1ebee3bcee05a2889b41ffff",
+    "deployer": "",
+    "fdv": 3167.37,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "Quantum Cat",
+    "block": 137655374,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "QCAT",
+    "buys_1h": 0,
+    "holders": 0,
+    "lp_wbnb": 0.0,
+    "buys_24h": 1,
+    "contract": "0xc3044fa82afbc10e1ebee3bcee05a2889b41ffff",
+    "pair_url": "https://dexscreener.com/bsc/0xc3044fa82afbc10e1ebee3bcee05a2889b41ffff:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 1,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": 3167.37,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟢 Clean",
+    "risk_level": "SAFE",
+    "volume_24h": 58.41,
+    "detected_at": "2026-12-05 23:01:34",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "QCAT",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796511456,
+    "token_price_bnb": 7.499e-09,
+    "token_price_usd": 3.167e-06,
+    "price_change_24h": -2.16,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796515605.5047698,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": 3.167e-06,
+    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": 3167.37,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "Taxes: 0%/0%",
+        "Open Source"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Taxes: 0%/0%",
+      "Open Source"
+    ],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0xb8d286b2119ec6dfa19957a3b1a6ed21df8c570d520c3f20bd3654c37b24e758",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x8a520663ea44d98c0e4d9af1dfdfb760ce7effff",
+    "deployer": "",
+    "fdv": 3180.18,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "Last Day Of Fortnite",
+    "block": 137649745,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "LDOF",
+    "buys_1h": 0,
+    "holders": 0,
+    "lp_wbnb": 0.0,
+    "buys_24h": 2,
+    "contract": "0x8a520663ea44d98c0e4d9af1dfdfb760ce7effff",
+    "pair_url": "https://dexscreener.com/bsc/0x8a520663ea44d98c0e4d9af1dfdfb760ce7effff:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 1,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": 3180.18,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟢 Clean",
+    "risk_level": "SAFE",
+    "volume_24h": 1.81,
+    "detected_at": "2026-12-05 22:19:21",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "LDOF",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796509060,
+    "token_price_bnb": 7.426e-09,
+    "token_price_usd": 3.18e-06,
+    "price_change_24h": -0.02,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796515605.5047698,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": 3.18e-06,
+    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": 3180.18,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x5b70ea9f",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": false,
+      "buy_tax": 0.0,
+      "dev_root": "0x0a905bfe81e03005db5e33ce89621c03317604a3",
+      "sell_tax": 0.0,
+      "cluster_n": 4,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "🧬 Dev Cluster (1 linked devs, 4 drops)"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_dev_cluster": true,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "🧬 Dev Cluster (1 linked devs, 4 drops)"
+    ],
+    "signals": [
+      "Discovered via smart wallet 2777.ai"
+    ],
+    "tx_hash": "0xc74d1f430ce43449433504347c7aa8c5ca94b9439d5f5013a215ce84f703c655",
+    "market_url": "https://element.market/collections/claude-ant",
+    "deployer": "",
+    "fdv": 0.0,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🎨",
+    "name": "Claude ANT",
+    "block": 137642763,
+    "score": 5,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "ANT",
+    "buys_1h": null,
+    "holders": null,
+    "lp_wbnb": 0.0,
+    "buys_24h": null,
+    "contract": "0xb84061c5b482358566b7a1732a3867222aefbc3e",
+    "dev_root": "0x0a905bfe81e03005db5e33ce89621c03317604a3",
+    "pair_url": "",
+    "standard": "ERC-721 (NFT Collection)",
+    "cluster_n": 4,
+    "is_paused": null,
+    "sells_24h": 0,
+    "has_refund": false,
+    "market_cap": 0.0,
+    "max_supply": 1000.0,
+    "mint_terms": {
+      "v": 5,
+      "cap": "capped",
+      "gate": "open",
+      "checked_at": 1796513273,
+      "per_wallet": 1,
+      "per_wallet_getter": "maxPerWallet()"
+    },
+    "risk_badge": "🧬 Dev Cluster",
+    "risk_level": "MED",
+    "volume_24h": 0.0,
+    "detected_at": "2026-12-05 21:26:58",
+    "cluster_devs": 1,
+    "is_nft_surge": false,
+    "last_mint_at": 1796507706,
+    "sniper_badge": "⏳ Track (0%)",
+    "sniper_ready": false,
+    "token_symbol": "ANT",
+    "total_minted": 3,
+    "has_free_mint": true,
+    "smart_minters": [
+      "2777.ai"
+    ],
+    "smart_wallets": [
+      "2777.ai"
+    ],
+    "sniper_status": "TRACKING",
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "⭐ FREE",
+    "mint_value_wei": "0",
+    "nft_surge_badge": "",
+    "token_price_usd": 0.0,
+    "holders_estimate": 3,
+    "price_change_24h": 0.0,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0.3% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
+    ],
+    "secondary_vol_bnb": 0,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_transfers": 0,
+    "secondary_sales_count": 0,
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": null,
+      "secondary": false
+    }
+  },
+  {
+    "mint_calldata": "0xa0712d680000000000000000000000000000000000000000000000000000000000000001",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": false,
+      "buy_tax": 0.0,
+      "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
+      "sell_tax": 0.0,
+      "cluster_n": 6,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "🚨 Serial Dev (5 contracts deployed)",
+        "🧬 Dev Cluster (1 linked devs, 6 drops)"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "serial_count": 5,
+      "is_serial_dev": true,
+      "lp_locked_pct": 0.0,
+      "is_dev_cluster": true,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "🚨 Serial Dev (5 contracts deployed)",
+      "🧬 Dev Cluster (1 linked devs, 6 drops)"
+    ],
+    "signals": [
+      "Block-0 Agent ID Registry Drop"
+    ],
+    "tx_hash": "0x68d668651ded297b2838379ce14d546e35b813b1ef0eaac958447c6844771aec",
+    "market_url": "https://element.market/collections/sidecoo-avalon-table",
+    "deployer": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
+    "fdv": 0.0,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🎨",
+    "name": "sidecoo Avalon Table",
+    "block": 137634093,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "SCAVLN",
+    "buys_1h": null,
+    "holders": null,
+    "lp_wbnb": 0.0,
+    "buys_24h": null,
+    "contract": "0x261db7f9f923f8244e677563a2d3f8dea3d74ea6",
+    "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
+    "pair_url": "",
+    "standard": "ERC-721 (NFT Collection)",
+    "cluster_n": 6,
+    "is_paused": null,
+    "sells_24h": 0,
+    "has_refund": false,
+    "market_cap": 0.0,
+    "max_supply": null,
+    "mint_terms": {
+      "v": 5,
+      "cap": "unknown",
+      "gate": "agent_id",
+      "checked_at": 1796509348
+    },
+    "risk_badge": "🚨 Serial Dev",
+    "risk_level": "RUG",
+    "volume_24h": 0.0,
+    "detected_at": "2026-12-05 20:21:55",
+    "cluster_devs": 1,
+    "is_nft_surge": false,
+    "risk_rules_v": 1,
+    "sniper_badge": "🚨 Rug Risk",
+    "sniper_ready": false,
+    "token_symbol": "SCAVLN",
+    "total_minted": 0,
+    "has_free_mint": true,
+    "smart_minters": [
+      "0xshenyuan.ai",
+      "7770.ai",
+      "2777.ai",
+      "alfrzxnxx.ai",
+      "james88.ai",
+      "sexymfr.ai",
+      "apples.ai"
+    ],
+    "smart_wallets": [
+      "0xshenyuan.ai",
+      "7770.ai",
+      "2777.ai",
+      "alfrzxnxx.ai",
+      "james88.ai",
+      "sexymfr.ai",
+      "apples.ai"
+    ],
+    "sniper_status": "RUG_RISK",
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "⭐ FREE",
+    "mint_value_wei": "0",
+    "nft_surge_badge": "",
+    "token_price_usd": 0.0,
+    "price_change_24h": 0.0,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [red]✖[/red] Deployer: 🚨 Serial Dev (5 contracts recorded from this deployer)",
+      "▫ [red]✖[/red] Capital Drain: 🚨 Empty contract with no DEX LP (Funds pocketed)",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
+    ],
+    "secondary_vol_bnb": 0,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_transfers": 0,
+    "secondary_sales_count": 0,
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": null,
+      "secondary": false
+    }
+  },
+  {
+    "mint_calldata": "0xa0712d680000000000000000000000000000000000000000000000000000000000000001",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": false,
+      "buy_tax": 0.0,
+      "dev_root": "0xbec1105b06e036d0489df68f8810b259ed194cd0",
+      "sell_tax": 0.0,
+      "cluster_n": 15,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "🚨 Serial Dev (14 contracts deployed)",
+        "🧬 Dev Cluster (1 linked devs, 15 drops)"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "serial_count": 14,
+      "is_serial_dev": true,
+      "lp_locked_pct": 0.0,
+      "is_dev_cluster": true,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "🚨 Serial Dev (14 contracts deployed)",
+      "🧬 Dev Cluster (1 linked devs, 15 drops)"
+    ],
+    "signals": [
+      "Block-0 Agent ID Registry Drop"
+    ],
+    "tx_hash": "0xe7cf05b008b8e3eed0a3f34425da7e3140971737ced03ee9c5e5917f92bbb305",
+    "market_url": "https://element.market/collections/sidecoo-nile-scarabs",
+    "deployer": "0xbec1105b06e036d0489df68f8810b259ed194cd0",
+    "fdv": 0.0,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🎨",
+    "name": "sidecoo Nile Scarabs",
+    "block": 137624523,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "SCNILE",
+    "buys_1h": null,
+    "holders": null,
+    "lp_wbnb": 0.0,
+    "buys_24h": null,
+    "contract": "0x8b084800c725b733af9fee84c05937551b5013fe",
+    "dev_root": "0xbec1105b06e036d0489df68f8810b259ed194cd0",
+    "pair_url": "",
+    "standard": "ERC-721 (NFT Collection)",
+    "cluster_n": 15,
+    "is_paused": null,
+    "sells_24h": 0,
+    "has_refund": false,
+    "market_cap": 0.0,
+    "max_supply": null,
+    "mint_terms": {
+      "v": 5,
+      "cap": "unknown",
+      "gate": "agent_id",
+      "checked_at": 1796512309
+    },
+    "risk_badge": "🚨 Serial Dev",
+    "risk_level": "RUG",
+    "volume_24h": 0.0,
+    "detected_at": "2026-12-05 19:10:04",
+    "cluster_devs": 1,
+    "is_nft_surge": false,
+    "risk_rules_v": 1,
+    "sniper_badge": "🚨 Rug Risk",
+    "sniper_ready": false,
+    "token_symbol": "SCNILE",
+    "total_minted": 0,
+    "has_free_mint": true,
+    "smart_minters": [
+      "7770.ai",
+      "2777.ai",
+      "alfrzxnxx.ai",
+      "james88.ai",
+      "sexymfr.ai",
+      "apples.ai",
+      "deerjc.ai",
+      "cans.ai",
+      "tzz.ai"
+    ],
+    "smart_wallets": [
+      "7770.ai",
+      "2777.ai",
+      "alfrzxnxx.ai",
+      "james88.ai",
+      "sexymfr.ai",
+      "apples.ai",
+      "deerjc.ai",
+      "cans.ai",
+      "tzz.ai"
+    ],
+    "sniper_status": "RUG_RISK",
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "⭐ FREE",
+    "mint_value_wei": "0",
+    "nft_surge_badge": "",
+    "token_price_usd": 0.0,
+    "price_change_24h": 0.0,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [red]✖[/red] Deployer: 🚨 Serial Dev (14 contracts recorded from this deployer)",
+      "▫ [red]✖[/red] Capital Drain: 🚨 Empty contract with no DEX LP (Funds pocketed)",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
+    ],
+    "secondary_vol_bnb": 0,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_transfers": 0,
+    "secondary_sales_count": 0,
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": null,
+      "secondary": false
+    }
+  },
+  {
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": false,
+      "buy_tax": 0.0,
+      "dev_root": "0x1fc41ed794bf6f5e84b95b51a1741edcb653ccd6",
+      "sell_tax": 0.0,
+      "cluster_n": 4,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "🚨 Serial Dev (3 contracts deployed)",
+        "🧬 Dev Cluster (1 linked devs, 4 drops)"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "serial_count": 3,
+      "is_serial_dev": true,
+      "lp_locked_pct": 0.0,
+      "is_dev_cluster": true,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "🚨 Serial Dev (3 contracts deployed)",
+      "🧬 Dev Cluster (1 linked devs, 4 drops)"
+    ],
+    "signals": [
+      "Block-0 Agent ID Registry Drop"
+    ],
+    "tx_hash": "0xffc793b9c82403acf23215c90d7ccb539116929b2620e4e185c83e8529130c44",
+    "market_url": "https://element.market/collections/antid",
+    "deployer": "0x1fc41ed794bf6f5e84b95b51a1741edcb653ccd6",
+    "fdv": 0.0,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🎨",
+    "name": "AntID",
+    "block": 137622439,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "AntID",
+    "buys_1h": null,
+    "holders": null,
+    "lp_wbnb": 0.0,
+    "buys_24h": null,
+    "contract": "0xfb0a64e1e9aca54a55264b7c95f0a4386a735b0d",
+    "dev_root": "0x1fc41ed794bf6f5e84b95b51a1741edcb653ccd6",
+    "pair_url": "",
+    "standard": "ERC-721 (NFT Collection)",
+    "cluster_n": 4,
+    "is_paused": null,
+    "sells_24h": 0,
+    "has_refund": false,
+    "market_cap": 0.0,
+    "max_supply": null,
+    "mint_terms": {
+      "v": 5,
+      "cap": "unknown",
+      "gate": "unknown",
+      "mint_call": "invalid",
+      "checked_at": 1796511345
+    },
+    "risk_badge": "🚨 Serial Dev",
+    "risk_level": "HIGH",
+    "volume_24h": 0.0,
+    "detected_at": "2026-12-05 18:54:26",
+    "cluster_devs": 1,
+    "is_nft_surge": false,
+    "risk_rules_v": 1,
+    "sniper_badge": "🚨 Serial Dev",
+    "sniper_ready": false,
+    "token_symbol": "AntID",
+    "total_minted": 0,
+    "has_free_mint": false,
+    "sniper_status": "SERIAL_DEV",
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "TBD",
+    "mint_value_wei": "0",
+    "nft_surge_badge": "",
+    "token_price_usd": 0.0,
+    "price_change_24h": 0.0,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [red]✖[/red] Deployer: 🚨 Serial Dev (3 contracts recorded from this deployer)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
+    ],
+    "secondary_vol_bnb": 0,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_transfers": 0,
+    "secondary_sales_count": 0,
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": null,
+      "secondary": false
+    },
+    "has_mint_calldata": true
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 0.0,
+      "has_refund": false,
+      "risk_badge": "🟢 Clean",
+      "risk_flags": [
+        "Taxes: 0%/0%",
+        "Open Source"
+      ],
+      "risk_level": "SAFE",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Taxes: 0%/0%",
+      "Open Source"
+    ],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0xa9df65f388f6ba66682a2f0297c1ba99ae786e62dc1476e183aa342e4c027ba8",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x566f2755b4a606a35cfd666cdc6028e10f9affff",
+    "deployer": "",
+    "fdv": 3182.68,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "Blep",
+    "block": 137618528,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "BLEP",
+    "buys_1h": 0,
+    "holders": 0,
+    "lp_wbnb": 0.0,
+    "buys_24h": 1,
+    "contract": "0x566f2755b4a606a35cfd666cdc6028e10f9affff",
+    "pair_url": "https://dexscreener.com/bsc/0x566f2755b4a606a35cfd666cdc6028e10f9affff:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 1,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": 3182.68,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟢 Clean",
+    "risk_level": "SAFE",
+    "volume_24h": 3.37,
+    "detected_at": "2026-12-05 18:25:05",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "BLEP",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796494044,
+    "token_price_bnb": 7.389e-09,
+    "token_price_usd": 3.182e-06,
+    "price_change_24h": -0.65,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796514542.4722085,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": 3.182e-06,
+    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": 3182.68,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 100.0,
+      "has_refund": false,
+      "risk_badge": "🟡 Med Risk",
+      "risk_flags": [
+        "Top 10 Holds 100%"
+      ],
+      "risk_level": "MED",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Top 10 Holds 100%"
+    ],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0x95c07066b15cae17ee5330ee1f0e587aa14ce63963088df0e98a3544502e7b4c",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xfa708fcf7f7bb466f2e6781dcbdcb397f0faffff",
+    "deployer": "",
+    "fdv": 3185.62,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "Quantum Doge",
+    "block": 137617359,
+    "score": 10,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "QDOGE",
+    "buys_1h": 0,
+    "holders": 1,
+    "lp_wbnb": 0.0,
+    "buys_24h": 4,
+    "contract": "0xfa708fcf7f7bb466f2e6781dcbdcb397f0faffff",
+    "pair_url": "https://dexscreener.com/bsc/0xfa708fcf7f7bb466f2e6781dcbdcb397f0faffff:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 4,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": 3185.62,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟡 Med Risk",
+    "risk_level": "MED",
+    "volume_24h": 546.0,
+    "detected_at": "2026-12-05 18:16:19",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "QDOGE",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796494541,
+    "token_price_bnb": 7.373e-09,
+    "token_price_usd": 3.185e-06,
+    "price_change_24h": -5.86,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796514542.4722085,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": 3.185e-06,
+    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": 3185.62,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x1249c58b",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": null,
+      "sell_tax": 0.0,
+      "cluster_n": 1,
+      "top10_pct": 100.0,
+      "has_refund": false,
+      "risk_badge": "🟡 Med Risk",
+      "risk_flags": [
+        "Top 10 Holds 100%"
+      ],
+      "risk_level": "MED",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Top 10 Holds 100%"
+    ],
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0x64e08ccc6c3db2968c61694e37bfc4029ebe6deb81810fd72ede7b12d1f10381",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x1968ec5c9675ceaab7db93b036b407eea629ffff",
+    "deployer": "",
+    "fdv": 3213.96,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "AUREUS A. Holding",
+    "block": 137617146,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "AUREUS",
+    "buys_1h": 0,
+    "holders": 2,
+    "lp_wbnb": 0.0,
+    "buys_24h": 4,
+    "contract": "0x1968ec5c9675ceaab7db93b036b407eea629ffff",
+    "pair_url": "https://dexscreener.com/bsc/0x1968ec5c9675ceaab7db93b036b407eea629ffff:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 1,
+    "is_paused": null,
+    "launchpad": "four.meme",
+    "sells_24h": 1,
+    "has_refund": false,
+    "is_factory": false,
+    "market_cap": 3213.96,
+    "max_supply": null,
+    "proxy_type": "EIP-1167 Clone",
+    "risk_badge": "🟡 Med Risk",
+    "risk_level": "MED",
+    "volume_24h": 100.93,
+    "detected_at": "2026-12-05 18:14:43",
+    "cluster_devs": 1,
+    "market_stale": false,
+    "sniper_badge": "⏳ Tracking",
+    "sniper_ready": false,
+    "token_symbol": "AUREUS",
+    "total_minted": 1000000000.0,
+    "factory_badge": null,
+    "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
+    "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
+    "is_proxy_clone": true,
+    "mint_price_bnb": 0.0,
+    "mint_price_str": "DEX Traded",
+    "mint_value_wei": "0",
+    "pair_created_at": 1796492771,
+    "token_price_bnb": 7.433e-09,
+    "token_price_usd": 3.213e-06,
+    "price_change_24h": 0.54,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796514542.4722085,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": 3.213e-06,
+    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
+    "server_metrics": {
+      "excluded": false,
+      "market_cap": 3213.96,
+      "secondary": true
+    }
+  },
+  {
+    "mint_calldata": "0x095ea7b30000000000000000000000005c952063c7fc8610ffdb798152d69f0b9550762b0000000000000000000000000000000000000000033b2e3c9fd0803ce8000000",
+    "security": {
+      "hold": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      },
+      "audited": true,
+      "buy_tax": 0.0,
+      "dev_root": "0xf4f0bdce2b710a76d2c92ba605a141be9e31cc9e",
+      "sell_tax": 0.0,
+      "cluster_n": 2,
+      "top10_pct": 99.99999999999999,
+      "has_refund": false,
+      "risk_badge": "🟡 Med Risk",
+      "risk_flags": [
+        "Top 10 Holds 100%"
+      ],
+      "risk_level": "MED",
+      "is_honeypot": false,
+      "cluster_devs": 1,
+      "lp_locked_pct": 0.0,
+      "is_open_source": true,
+      "refund_methods": [],
+      "cannot_sell_all": false,
+      "holder_distribution": {
+        "dev": 0.0,
+        "fresh": 0.0,
+        "smart": 0.0,
+        "public": 100.0,
+        "sniper": 0.0,
+        "insider": 0.0
+      }
+    },
+    "risk_flags": [
+      "Top 10 Holds 100%"
+    ],
+    "signals": [
+      "Block-0 Agent ID Registry Drop"
+    ],
+    "tx_hash": "0x85f6347556099618b324491abd744106a2408356f42ef9a7889d768825960423",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xa471a8b09f0f306bd7756e7b0af7ab5bc03affff",
+    "deployer": "0xf4f0bdce2b710a76d2c92ba605a141be9e31cc9e",
+    "fdv": null,
+    "hold": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "icon": "🪙",
+    "name": "Gen Z",
+    "block": 137616095,
+    "score": 0,
+    "lp_usd": 0.0,
+    "rating": "🌱 EARLY",
+    "symbol": "GenZ",
+    "buys_1h": 0,
+    "holders": 5,
+    "lp_wbnb": 0.0,
+    "buys_24h": 0,
+    "contract": "0xa471a8b09f0f306bd7756e7b0af7ab5bc03affff",
+    "dev_root": "0xf4f0bdce2b710a76d2c92ba605a141be9e31cc9e",
+    "pair_url": "https://dexscreener.com/bsc/0xa471a8b09f0f306bd7756e7b0af7ab5bc03affff:4meme",
+    "standard": "BEP-20 Token (18 decimals)",
+    "cluster_n": 2,
+    "is_paused": null,
+    "sells_24h": 1,
+    "has_refund": false,
+    "market_cap": null,
+    "max_supply": null,
+    "risk_badge": "🟡 Med Risk",
+    "risk_level": "MED",
+    "volume_24h": 0.0,
     "detected_at": "2026-12-05 18:06:50",
+    "cluster_devs": 1,
+    "market_stale": false,
     "sniper_badge": "⏳ Tracking",
     "sniper_ready": false,
     "token_symbol": "GenZ",
     "total_minted": 1000000000.0,
     "has_free_mint": false,
+    "market_source": "dexscreener",
+    "mint_cost_usd": null,
     "sniper_status": "TRACKING",
+    "ath_multiplier": null,
+    "ath_profit_usd": null,
     "mint_price_bnb": 0.0,
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
-    "token_price_usd": 0,
-    "sniper_checklist": [],
+    "pair_created_at": 1786623375,
+    "token_price_usd": 0.0,
+    "price_change_24h": 0.0,
+    "sniper_checklist": [
+      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
+      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
+      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
+      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
+    ],
+    "market_updated_at": 1796514542.4722085,
+    "current_multiplier": null,
+    "current_profit_usd": null,
+    "holder_distribution": {
+      "dev": 0.0,
+      "fresh": 0.0,
+      "smart": 0.0,
+      "public": 100.0,
+      "sniper": 0.0,
+      "insider": 0.0
+    },
+    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false
+      "secondary": true
     }
   },
   {
@@ -167,11 +1973,7 @@
     }
   },
   {
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0x7190f7bd233aab529733fa5468b95b3877b6e97be7e946d795de4587046f6219",
-    "deployer": "",
+    "mint_calldata": "0x1249c58b",
     "security": {
       "hold": {
         "dev": 0.0,
@@ -209,12 +2011,16 @@
         "insider": 0.0
       }
     },
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x1617b29b8a09ade4174747ced803b753d8f8ffff",
     "risk_flags": [
       "Taxes: 0%/0%",
       "Open Source"
     ],
-    "mint_calldata": "0x1249c58b",
+    "signals": [
+      "Factory Clone: EIP-1167 Clone via Factory"
+    ],
+    "tx_hash": "0x7190f7bd233aab529733fa5468b95b3877b6e97be7e946d795de4587046f6219",
+    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x1617b29b8a09ade4174747ced803b753d8f8ffff",
+    "deployer": "",
     "fdv": 3179.3,
     "hold": {
       "dev": 0.0,
@@ -231,7 +2037,7 @@
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "Charizard",
-    "buys_1h": 2,
+    "buys_1h": 0,
     "holders": 0,
     "lp_wbnb": 0.0,
     "buys_24h": 2,
@@ -279,7 +2085,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -363,7 +2169,7 @@
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "miao",
-    "buys_1h": 2,
+    "buys_1h": 0,
     "holders": 0,
     "lp_wbnb": 0.0,
     "buys_24h": 3,
@@ -411,7 +2217,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -540,7 +2346,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -622,7 +2428,7 @@
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "STRK",
-    "buys_1h": 1,
+    "buys_1h": 0,
     "holders": 6,
     "lp_wbnb": 0.0,
     "buys_24h": 1,
@@ -669,7 +2475,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -750,7 +2556,7 @@
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "TGL",
-    "buys_1h": 1,
+    "buys_1h": 0,
     "holders": 131,
     "lp_wbnb": 0.0,
     "buys_24h": 1,
@@ -794,7 +2600,7 @@
       "▫ [red]✖[/red] Refund Guarantee: ⚠️ No refund method (Capital trapped if unfilled)",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -862,7 +2668,7 @@
     "tx_hash": "0xcc47d96afd9ded9abbeb62ca9f9ea7bd46ea88b831363312709345c569b17774",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xc749f296a416391132b6a2ec03ae884fe7254444",
     "deployer": "",
-    "fdv": 4354.48,
+    "fdv": 4304.25,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -878,10 +2684,10 @@
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "miao",
-    "buys_1h": 2,
+    "buys_1h": 0,
     "holders": 0,
     "lp_wbnb": 0.0,
-    "buys_24h": 12,
+    "buys_24h": 13,
     "contract": "0xc749f296a416391132b6a2ec03ae884fe7254444",
     "pair_url": "https://dexscreener.com/bsc/0xc749f296a416391132b6a2ec03ae884fe7254444:4meme",
     "standard": "BEP-20 Token (18 decimals)",
@@ -891,12 +2697,12 @@
     "sells_24h": 3,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 4354.48,
+    "market_cap": 4304.25,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 632.94,
+    "volume_24h": 633.77,
     "detected_at": "2026-12-05 16:50:25",
     "cluster_devs": 1,
     "market_stale": false,
@@ -917,8 +2723,8 @@
     "mint_value_wei": "0",
     "pair_created_at": 1796489377,
     "token_price_bnb": 1.012e-08,
-    "token_price_usd": 4.354e-06,
-    "price_change_24h": 32.87,
+    "token_price_usd": 4.304e-06,
+    "price_change_24h": 31.33,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -926,7 +2732,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -937,11 +2743,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 4.354e-06,
+    "secondary_price_usd": 4.304e-06,
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 4354.48,
+      "market_cap": 4304.25,
       "secondary": true
     }
   },
@@ -1051,7 +2857,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -1117,7 +2923,7 @@
     "tx_hash": "0xcb84112773dfbfd7dea4546be0f610bc7a2419d4bf4018d25680b82fd8484584",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x0578288d94118784002615e5b66ca23b4b40ffff",
     "deployer": "",
-    "fdv": 3909.03,
+    "fdv": 3877.4,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -1143,15 +2949,15 @@
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 15,
+    "sells_24h": 16,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3909.03,
+    "market_cap": 3877.4,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 1496.43,
+    "volume_24h": 1496.47,
     "detected_at": "2026-12-05 16:47:28",
     "cluster_devs": 1,
     "market_stale": false,
@@ -1172,8 +2978,8 @@
     "mint_value_wei": "0",
     "pair_created_at": 1796489231,
     "token_price_bnb": 9.117e-09,
-    "token_price_usd": 3.909e-06,
-    "price_change_24h": 12.14,
+    "token_price_usd": 3.877e-06,
+    "price_change_24h": 11.23,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -1181,7 +2987,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -1192,11 +2998,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.909e-06,
+    "secondary_price_usd": 3.877e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3909.03,
+      "market_cap": 3877.4,
       "secondary": true
     }
   },
@@ -1368,7 +3174,7 @@
     "tx_hash": "0x206fbacb3ae3b0cbb61435319085136f66d6fa710236fd506ddbf0869471b878",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x5df4c62d0b3d8960ab5b1a82b739c13076fd4444",
     "deployer": "",
-    "fdv": 4308.42,
+    "fdv": 4292.1,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -1380,29 +3186,29 @@
     "icon": "🪙",
     "name": "牛尊",
     "block": 137601569,
-    "score": 10,
+    "score": 20,
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "NIUZUN",
     "buys_1h": 0,
     "holders": 0,
     "lp_wbnb": 0.0,
-    "buys_24h": 18,
+    "buys_24h": 24,
     "contract": "0x5df4c62d0b3d8960ab5b1a82b739c13076fd4444",
     "pair_url": "https://dexscreener.com/bsc/0x5df4c62d0b3d8960ab5b1a82b739c13076fd4444:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 5,
+    "sells_24h": 7,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 4308.42,
+    "market_cap": 4292.1,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 639.81,
+    "volume_24h": 659.86,
     "detected_at": "2026-12-05 16:17:53",
     "cluster_devs": 1,
     "market_stale": false,
@@ -1422,9 +3228,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796487298,
-    "token_price_bnb": 9.95629449394774e-09,
-    "token_price_usd": 4.308e-06,
-    "price_change_24h": 31.29,
+    "token_price_bnb": 1.013286422274442e-08,
+    "token_price_usd": 4.292e-06,
+    "price_change_24h": 30.79,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -1432,7 +3238,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -1443,11 +3249,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 4.308e-06,
+    "secondary_price_usd": 4.292e-06,
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 4308.42,
+      "market_cap": 4292.1,
       "secondary": true
     }
   },
@@ -1554,7 +3360,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796486476,
-    "token_price_bnb": 7.381709520350298e-09,
+    "token_price_bnb": 7.481796597522147e-09,
     "token_price_usd": 3.194e-06,
     "price_change_24h": 0.16,
     "sniper_checklist": [
@@ -1564,7 +3370,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -1694,7 +3500,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -1819,7 +3625,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -1880,7 +3686,7 @@
     "tx_hash": "0x51ce09ad7f94b6c9a397587136280133d359824d243d423ea546f3223d20ef62",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x2ebd6c638a6a5eb18a9c5358977247751d88ffff",
     "deployer": "",
-    "fdv": 20043.97,
+    "fdv": 3198.38,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -1896,25 +3702,25 @@
     "lp_usd": 0.0,
     "rating": "🚀 HIGH",
     "symbol": "加密领头羊",
-    "buys_1h": 53,
+    "buys_1h": 0,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 541,
+    "buys_24h": 608,
     "contract": "0x2ebd6c638a6a5eb18a9c5358977247751d88ffff",
     "pair_url": "https://dexscreener.com/bsc/0x2ebd6c638a6a5eb18a9c5358977247751d88ffff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 60,
+    "sells_24h": 172,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 20043.97,
+    "market_cap": 3198.38,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 6230.15,
+    "volume_24h": 12120.76,
     "detected_at": "2026-12-05 15:23:06",
     "cluster_devs": 1,
     "market_stale": false,
@@ -1934,9 +3740,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796484182,
-    "token_price_bnb": 4.631479611390732e-08,
-    "token_price_usd": 2.004e-05,
-    "price_change_24h": 514.0,
+    "token_price_bnb": 7.491166411670578e-09,
+    "token_price_usd": 3.198e-06,
+    "price_change_24h": -2.1,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -1944,7 +3750,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -1955,11 +3761,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 2.004e-05,
+    "secondary_price_usd": 3.198e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 20043.97,
+      "market_cap": 3198.38,
       "secondary": true
     }
   },
@@ -2064,7 +3870,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796483945,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": -2.4,
     "sniper_checklist": [
@@ -2074,7 +3880,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -2203,7 +4009,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -2333,7 +4139,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -2465,7 +4271,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -2533,7 +4339,7 @@
     "tx_hash": "0xaec0da25e4531440f36dab84120cab7e20c7dc70467b427abe35d883045f4e36",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x77db75f22eee8606c7f66e3b1f52ea0a8c42ffff",
     "deployer": "",
-    "fdv": 3161.62,
+    "fdv": 3193.5,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -2559,15 +4365,15 @@
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 1,
+    "sells_24h": 2,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3161.62,
+    "market_cap": 3193.5,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 54.93,
+    "volume_24h": 54.97,
     "detected_at": "2026-12-05 14:39:53",
     "cluster_devs": 1,
     "market_stale": false,
@@ -2588,8 +4394,8 @@
     "mint_value_wei": "0",
     "pair_created_at": 1796480893,
     "token_price_bnb": 7.517e-09,
-    "token_price_usd": 3.161e-06,
-    "price_change_24h": -2.23,
+    "token_price_usd": 3.193e-06,
+    "price_change_24h": -1.24,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -2597,7 +4403,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -2608,11 +4414,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.161e-06,
+    "secondary_price_usd": 3.193e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3161.62,
+      "market_cap": 3193.5,
       "secondary": true
     }
   },
@@ -2688,13 +4494,13 @@
     "sells_24h": 0,
     "has_refund": false,
     "market_cap": 0.0,
-    "max_supply": 1000,
+    "max_supply": 1000.0,
     "mint_terms": {
       "v": 5,
       "cap": "capped",
       "gate": "open",
       "open": true,
-      "checked_at": 1796488604
+      "checked_at": 1796510317
     },
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
@@ -2702,10 +4508,11 @@
     "detected_at": "2026-12-05 14:36:01",
     "cluster_devs": 1,
     "is_nft_surge": false,
+    "last_mint_at": 1796490315,
     "sniper_badge": "⏳ Track (0%)",
     "sniper_ready": false,
     "token_symbol": "EXDC",
-    "total_minted": 1,
+    "total_minted": 2,
     "has_free_mint": false,
     "smart_minters": [
       "2777.ai"
@@ -2719,9 +4526,10 @@
     "mint_value_wei": "0",
     "nft_surge_badge": "",
     "token_price_usd": 0.0,
+    "holders_estimate": 2,
     "price_change_24h": 0.0,
     "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0.1% (<60% threshold, tracking)",
+      "▫ [yellow]⏳[/yellow] Progress: 0.2% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
       "▫ [green]✔[/green] Capital Safety: No fund drain detected",
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
@@ -2856,7 +4664,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -2988,7 +4796,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -3098,7 +4906,7 @@
       "cap": "unknown",
       "gate": "unknown",
       "open": true,
-      "checked_at": 1796488181
+      "checked_at": 1796509892
     },
     "risk_badge": "🚨 Serial Dev",
     "risk_level": "RUG",
@@ -3235,7 +5043,7 @@
       "v": 5,
       "cap": "unknown",
       "gate": "unknown",
-      "checked_at": 1796488060
+      "checked_at": 1796509711
     },
     "risk_badge": "🚨 Serial Dev",
     "risk_level": "HIGH",
@@ -3395,7 +5203,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -3463,7 +5271,7 @@
     "tx_hash": "0x3bf980f3a6cb60072d60dcfedffca3203bdcfdadabe0d3040bcf2a0ee9524b03",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xc27095b88d8057a064c95d6dbb5dd16fab9effff",
     "deployer": "",
-    "fdv": 5041.72,
+    "fdv": 4905.19,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -3479,25 +5287,25 @@
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "Four",
-    "buys_1h": 1,
+    "buys_1h": 0,
     "holders": 0,
     "lp_wbnb": 0.0,
-    "buys_24h": 49,
+    "buys_24h": 50,
     "contract": "0xc27095b88d8057a064c95d6dbb5dd16fab9effff",
     "pair_url": "https://dexscreener.com/bsc/0xc27095b88d8057a064c95d6dbb5dd16fab9effff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 19,
+    "sells_24h": 22,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 5041.72,
+    "market_cap": 4905.19,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 2277.33,
+    "volume_24h": 2282.72,
     "detected_at": "2026-12-05 14:25:23",
     "cluster_devs": 1,
     "market_stale": false,
@@ -3518,8 +5326,8 @@
     "mint_value_wei": "0",
     "pair_created_at": 1796480522,
     "token_price_bnb": 1.164e-08,
-    "token_price_usd": 5.041e-06,
-    "price_change_24h": 44.35,
+    "token_price_usd": 4.905e-06,
+    "price_change_24h": 40.44,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -3527,7 +5335,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796513841.003129,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -3538,11 +5346,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 5.041e-06,
+    "secondary_price_usd": 4.905e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 5041.72,
+      "market_cap": 4905.19,
       "secondary": true
     }
   },
@@ -3633,7 +5441,7 @@
       "gate": "agent_id",
       "gate_from": "bytecode",
       "mint_call": "invalid",
-      "checked_at": 1796487819
+      "checked_at": 1796509470
     },
     "risk_badge": "🧬 Dev Cluster",
     "risk_level": "MED",
@@ -3763,7 +5571,7 @@
       "open": true,
       "gate_from": "bytecode",
       "mint_call": "invalid",
-      "checked_at": 1796487819
+      "checked_at": 1796509470
     },
     "risk_badge": "🚨 High Dev Share",
     "risk_level": "HIGH",
@@ -3913,7 +5721,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -3975,7 +5783,7 @@
     "tx_hash": "0x522626838ae09ea5c9418930dcf4afc5273e899a512b2eddd4fc6ae171110e7a",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x597dc276a310b9abaf478af2b1d7c63971f8ffff",
     "deployer": "",
-    "fdv": 3201.33,
+    "fdv": 3221.83,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -4001,15 +5809,15 @@
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 6,
+    "sells_24h": 7,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3201.33,
+    "market_cap": 3221.83,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 424.85,
+    "volume_24h": 424.89,
     "detected_at": "2026-12-05 13:54:05",
     "cluster_devs": 1,
     "market_stale": false,
@@ -4030,8 +5838,8 @@
     "mint_value_wei": "0",
     "pair_created_at": 1796478841,
     "token_price_bnb": 7.645e-09,
-    "token_price_usd": 3.201e-06,
-    "price_change_24h": -0.24,
+    "token_price_usd": 3.221e-06,
+    "price_change_24h": 0.4,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -4039,7 +5847,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -4050,11 +5858,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.201e-06,
+    "secondary_price_usd": 3.221e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3201.33,
+      "market_cap": 3221.83,
       "secondary": true
     }
   },
@@ -4174,7 +5982,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($5,157) -> Trade on DEX instead of minting"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -4304,7 +6112,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492358.319005,
+    "market_updated_at": 1796514543.1314197,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -4389,7 +6197,7 @@
     "buys_1h": 0,
     "holders": 3,
     "lp_wbnb": 0.0,
-    "buys_24h": 2,
+    "buys_24h": 0,
     "contract": "0xcbdf6a81e88b24f5e9a862517ace5e389759ffff",
     "pair_url": "https://dexscreener.com/bsc/0xcbdf6a81e88b24f5e9a862517ace5e389759ffff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
@@ -4404,7 +6212,7 @@
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 3.93,
+    "volume_24h": 1.86,
     "detected_at": "2026-12-05 13:27:27",
     "cluster_devs": 1,
     "market_stale": false,
@@ -4426,7 +6234,7 @@
     "pair_created_at": 1796420351,
     "token_price_bnb": 6.71e-09,
     "token_price_usd": 2.791e-06,
-    "price_change_24h": -12.31,
+    "price_change_24h": 0.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -4434,7 +6242,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -4566,7 +6374,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -4692,7 +6500,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -4819,7 +6627,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -4951,7 +6759,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -5081,7 +6889,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -5201,7 +7009,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796370190,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": 0.0,
     "sniper_checklist": [
@@ -5211,7 +7019,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -5343,7 +7151,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -5421,7 +7229,7 @@
     "icon": "🎨",
     "name": "STAYERS",
     "block": 137571931,
-    "score": 15,
+    "score": 20,
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "STAYER",
@@ -5438,7 +7246,7 @@
     "sells_24h": 0,
     "has_refund": false,
     "market_cap": 0.0,
-    "max_supply": 4444,
+    "max_supply": 4444.0,
     "mint_terms": {
       "v": 5,
       "cap": "capped",
@@ -5448,7 +7256,7 @@
       "start": 1796475600,
       "alt_call": "mint(address)",
       "mint_call": "invalid",
-      "checked_at": 1796488604,
+      "checked_at": 1796510318,
       "per_wallet": 4,
       "per_wallet_getter": "MAX_PER_WALLET()"
     },
@@ -5458,20 +7266,23 @@
     "detected_at": "2026-12-05 12:35:28",
     "cluster_devs": 1,
     "is_nft_surge": false,
-    "sniper_badge": "⏳ Tracking",
+    "last_mint_at": 1796507706,
+    "sniper_badge": "⏳ Track (0%)",
     "sniper_ready": false,
     "token_symbol": "STAYER",
-    "total_minted": 0,
+    "total_minted": 21,
     "has_free_mint": false,
     "smart_minters": [
       "apples.ai",
       "james88.ai",
-      "2777.ai"
+      "2777.ai",
+      "7770.ai"
     ],
     "smart_wallets": [
       "apples.ai",
       "james88.ai",
-      "2777.ai"
+      "2777.ai",
+      "7770.ai"
     ],
     "sniper_status": "TRACKING",
     "mint_price_bnb": 0.0,
@@ -5479,9 +7290,10 @@
     "mint_value_wei": "0",
     "nft_surge_badge": "",
     "token_price_usd": 0.0,
+    "holders_estimate": 18,
     "price_change_24h": 0.0,
     "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
+      "▫ [yellow]⏳[/yellow] Progress: 0.5% (<60% threshold, tracking)",
       "▫ [yellow]⚠️[/yellow] Deployer: Fresh wallet (<8h, low nonce)",
       "▫ [green]✔[/green] Capital Safety: No fund drain detected",
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
@@ -5547,7 +7359,7 @@
     "tx_hash": "0xed9c223201f0c4e1b319b2dffa5d3eda16a6074d6c8c1f449fae657f94b39630",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xdd774d28657eb1a740b89136c073df32f918ffff",
     "deployer": "",
-    "fdv": 3232.39,
+    "fdv": 3226.3,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -5566,22 +7378,22 @@
     "buys_1h": 0,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 573,
+    "buys_24h": 575,
     "contract": "0xdd774d28657eb1a740b89136c073df32f918ffff",
     "pair_url": "https://dexscreener.com/bsc/0xdd774d28657eb1a740b89136c073df32f918ffff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 171,
+    "sells_24h": 175,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3232.39,
+    "market_cap": 3226.3,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 12056.19,
+    "volume_24h": 12084.1,
     "detected_at": "2026-12-05 12:28:05",
     "cluster_devs": 1,
     "market_stale": false,
@@ -5601,9 +7413,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796473680,
-    "token_price_bnb": 7.46953198803136e-09,
-    "token_price_usd": 3.232e-06,
-    "price_change_24h": -1.06,
+    "token_price_bnb": 7.556755110709596e-09,
+    "token_price_usd": 3.226e-06,
+    "price_change_24h": -1.25,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -5611,7 +7423,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -5622,11 +7434,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.232e-06,
+    "secondary_price_usd": 3.226e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3232.39,
+      "market_cap": 3226.3,
       "secondary": true
     }
   },
@@ -5692,14 +7504,14 @@
     "buys_1h": 0,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 95,
+    "buys_24h": 96,
     "contract": "0x8814696ba19e5c807fa8d853abc6f4843180ffff",
     "pair_url": "https://dexscreener.com/bsc/0x8814696ba19e5c807fa8d853abc6f4843180ffff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 73,
+    "sells_24h": 75,
     "has_refund": false,
     "is_factory": false,
     "market_cap": null,
@@ -5736,7 +7548,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -5802,7 +7614,7 @@
     "tx_hash": "0x1a594c35bb54e12b507048f9eb2b58b2544253c0a25c0cda264f977112330cda",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x5be0819dd310e66e05fac0da8b10eff761a8ffff",
     "deployer": "",
-    "fdv": 3946.48,
+    "fdv": 3929.65,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -5814,29 +7626,29 @@
     "icon": "🪙",
     "name": "后量子专项支持计划",
     "block": 137565394,
-    "score": 10,
+    "score": 20,
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "PQSP",
     "buys_1h": 0,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 20,
+    "buys_24h": 21,
     "contract": "0x5be0819dd310e66e05fac0da8b10eff761a8ffff",
     "pair_url": "https://dexscreener.com/bsc/0x5be0819dd310e66e05fac0da8b10eff761a8ffff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 22,
+    "sells_24h": 23,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3946.48,
+    "market_cap": 3929.65,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 1756.39,
+    "volume_24h": 1844.04,
     "detected_at": "2026-12-05 11:46:24",
     "cluster_devs": 1,
     "market_stale": false,
@@ -5856,9 +7668,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796471174,
-    "token_price_bnb": 9.567e-09,
-    "token_price_usd": 3.946e-06,
-    "price_change_24h": 18.51,
+    "token_price_bnb": 9.16e-09,
+    "token_price_usd": 3.929e-06,
+    "price_change_24h": 18.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -5866,7 +7678,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -5877,11 +7689,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.946e-06,
+    "secondary_price_usd": 3.929e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3946.48,
+      "market_cap": 3929.65,
       "secondary": true
     }
   },
@@ -6110,7 +7922,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -6239,7 +8051,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -6331,7 +8143,7 @@
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 126,
+    "sells_24h": 127,
     "has_refund": false,
     "is_factory": false,
     "market_cap": 3243.54,
@@ -6359,7 +8171,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796468613,
-    "token_price_bnb": 7.48772641931995e-09,
+    "token_price_bnb": 7.596576820840428e-09,
     "token_price_usd": 3.243e-06,
     "price_change_24h": -0.72,
     "sniper_checklist": [
@@ -6369,7 +8181,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -6498,7 +8310,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -6624,7 +8436,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -6754,7 +8566,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -6816,7 +8628,7 @@
     "tx_hash": "0x3490851c47caf3dce0596989037c307b73406b4850b70987e0c3fdfc63dfc870",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xdec5113ba05d9cbcf5e70df0b644bba8c7b77075",
     "deployer": "",
-    "fdv": 1219135.0,
+    "fdv": 7103379.0,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -6829,28 +8641,28 @@
     "name": "危机就是机遇",
     "block": 137549503,
     "score": 90,
-    "lp_usd": 16194.28,
+    "lp_usd": 39657.95,
     "rating": "🔥 SURGING",
     "symbol": "机遇",
-    "buys_1h": 98,
+    "buys_1h": 97,
     "holders": null,
     "lp_wbnb": 0.42014793207569345,
-    "buys_24h": 815,
+    "buys_24h": 1429,
     "contract": "0xdec5113ba05d9cbcf5e70df0b644bba8c7b77075",
     "pair_url": "https://dexscreener.com/bsc/0x14c57004533d4ef5e347d542f6fd246f7bb18ce3",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
-    "sells_24h": 210,
-    "ath_lp_usd": 18798.66,
+    "sells_24h": 368,
+    "ath_lp_usd": 40974.43,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 1219135.0,
+    "market_cap": 7103379.0,
     "max_supply": null,
     "proxy_type": "EIP-1967 Proxy",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 287777.39,
+    "volume_24h": 511197.73,
     "detected_at": "2026-12-05 09:47:11",
     "cluster_devs": 1,
     "market_stale": false,
@@ -6858,8 +8670,8 @@
     "sniper_ready": false,
     "token_symbol": "机遇",
     "total_minted": 1000000000000.0,
-    "ath_price_usd": 1.703e-06,
-    "ath_timestamp": 1796490946,
+    "ath_price_usd": 7.62e-06,
+    "ath_timestamp": 1796515255,
     "factory_badge": null,
     "has_free_mint": false,
     "market_source": "dexscreener",
@@ -6872,17 +8684,17 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796463943,
-    "token_price_bnb": 2.823e-09,
-    "token_price_usd": 1.219e-06,
-    "price_change_24h": 1540294.0,
+    "token_price_bnb": 1.662e-08,
+    "token_price_usd": 7.103e-06,
+    "price_change_24h": 8975118.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
       "▫ [green]✔[/green] Capital Safety: No fund drain detected",
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($16,194) -> Trade on DEX instead of minting"
+      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($39,658) -> Trade on DEX instead of minting"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -6893,11 +8705,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 1.219e-06,
+    "secondary_price_usd": 7.103e-06,
     "master_implementation": "0xf302e82a14b6f61aa4c18094a0d3c7e88e4ebbbe",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 1219135.0,
+      "market_cap": 7103379.0,
       "secondary": true
     }
   },
@@ -7310,7 +9122,7 @@
     "tx_hash": "0x1324b37c018aa5ad34f0d0143eeee61261404bdb774bf1cc819e8769a39d90af",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xa36b00832594c323d5f62885b01017b2287515d4",
     "deployer": "",
-    "fdv": 145216.0,
+    "fdv": 282565.0,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -7322,29 +9134,29 @@
     "icon": "🪙",
     "name": "华人的命也是命",
     "block": 137549018,
-    "score": 90,
-    "lp_usd": 37039.56,
+    "score": 100,
+    "lp_usd": 52006.99,
     "rating": "🔥 SURGING",
     "symbol": "CLM",
-    "buys_1h": 101,
+    "buys_1h": 99,
     "holders": null,
     "lp_wbnb": null,
-    "buys_24h": 837,
+    "buys_24h": 1445,
     "contract": "0xa36b00832594c323d5f62885b01017b2287515d4",
     "pair_url": "https://dexscreener.com/bsc/0xe958c8267d24a849ab15d0d72a36f1d717c7ef1c",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
-    "sells_24h": 215,
-    "ath_lp_usd": 37039.56,
+    "sells_24h": 372,
+    "ath_lp_usd": 52241.5,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 145216.0,
+    "market_cap": 282565.0,
     "max_supply": null,
     "proxy_type": "EIP-1967 Proxy",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 293659.28,
+    "volume_24h": 506205.21,
     "detected_at": "2026-12-05 09:43:33",
     "cluster_devs": 1,
     "market_stale": false,
@@ -7352,8 +9164,8 @@
     "sniper_ready": false,
     "token_symbol": "CLM",
     "total_minted": 1000000000000.0,
-    "ath_price_usd": 1.452e-07,
-    "ath_timestamp": 1796493772,
+    "ath_price_usd": 2.87e-07,
+    "ath_timestamp": 1796515074,
     "factory_badge": null,
     "has_free_mint": false,
     "market_source": "dexscreener",
@@ -7366,17 +9178,17 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796463721,
-    "token_price_bnb": 3.363e-10,
-    "token_price_usd": 1.452e-07,
-    "price_change_24h": 6393.0,
+    "token_price_bnb": 6.614e-10,
+    "token_price_usd": 2.825e-07,
+    "price_change_24h": 12534.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
       "▫ [green]✔[/green] Capital Safety: No fund drain detected",
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($37,040) -> Trade on DEX instead of minting"
+      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($52,007) -> Trade on DEX instead of minting"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -7387,11 +9199,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 1.452e-07,
+    "secondary_price_usd": 2.825e-07,
     "master_implementation": "0xa6eafff8d1c3493d53b5421b5d92082fcfd0895e",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 145216.0,
+      "market_cap": 282565.0,
       "secondary": true
     }
   },
@@ -8737,7 +10549,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -8867,7 +10679,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -8996,7 +10808,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -9062,7 +10874,7 @@
     "tx_hash": "0xef15c6b048ba0955ff8a10d9eb57bcb6dfbff122f1d2fd25176808eedd2e726f",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x2d6b8c9db21667e52bd41c504b4612017ff9ffff",
     "deployer": "",
-    "fdv": 2811.26,
+    "fdv": 3004.47,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -9078,10 +10890,10 @@
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "ALGO",
-    "buys_1h": 0,
+    "buys_1h": 1,
     "holders": 5,
     "lp_wbnb": 0.0,
-    "buys_24h": 5,
+    "buys_24h": 6,
     "contract": "0x2d6b8c9db21667e52bd41c504b4612017ff9ffff",
     "pair_url": "https://dexscreener.com/bsc/0x2d6b8c9db21667e52bd41c504b4612017ff9ffff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
@@ -9091,12 +10903,12 @@
     "sells_24h": 1,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 2811.26,
+    "market_cap": 3004.47,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 229.87,
+    "volume_24h": 300.9,
     "detected_at": "2026-12-05 08:50:52",
     "cluster_devs": 1,
     "market_stale": false,
@@ -9116,9 +10928,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796310680,
-    "token_price_bnb": 6.79e-09,
-    "token_price_usd": 2.811e-06,
-    "price_change_24h": -3.98,
+    "token_price_bnb": 7.123e-09,
+    "token_price_usd": 3.004e-06,
+    "price_change_24h": 2.62,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -9126,7 +10938,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -9137,11 +10949,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 2.811e-06,
+    "secondary_price_usd": 3.004e-06,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 2811.26,
+      "market_cap": 3004.47,
       "secondary": true
     }
   },
@@ -9237,7 +11049,7 @@
       "start": 1796459687,
       "gate_from": "bytecode",
       "mint_call": "invalid",
-      "checked_at": 1796488605
+      "checked_at": 1796510318
     },
     "risk_badge": "🚨 Serial Dev",
     "risk_level": "HIGH",
@@ -9404,7 +11216,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -9533,7 +11345,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -9662,7 +11474,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -9794,7 +11606,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -9925,7 +11737,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -9991,7 +11803,7 @@
     "tx_hash": "0x723ac60c47b104f60073c7f95fad596decc619a232af1d7f4c6670f19073e40d",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x228ee08b4de93f657f98150d436d97df9b174444",
     "deployer": "",
-    "fdv": 29890.89,
+    "fdv": 30351.73,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -10007,25 +11819,25 @@
     "lp_usd": 0.0,
     "rating": "🚀 HIGH",
     "symbol": "SpaceXCoin",
-    "buys_1h": 27,
+    "buys_1h": 12,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 665,
+    "buys_24h": 783,
     "contract": "0x228ee08b4de93f657f98150d436d97df9b174444",
     "pair_url": "https://dexscreener.com/bsc/0x228ee08b4de93f657f98150d436d97df9b174444:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 114,
+    "sells_24h": 151,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 29890.89,
+    "market_cap": 30351.73,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 7846.28,
+    "volume_24h": 8058.45,
     "detected_at": "2026-12-05 08:20:41",
     "cluster_devs": 1,
     "market_stale": false,
@@ -10045,9 +11857,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796458834,
-    "token_price_bnb": 6.907930418386675e-08,
-    "token_price_usd": 2.989e-05,
-    "price_change_24h": 327.0,
+    "token_price_bnb": 7.109346485122015e-08,
+    "token_price_usd": 3.035e-05,
+    "price_change_24h": 333.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -10055,7 +11867,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -10066,11 +11878,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 2.989e-05,
+    "secondary_price_usd": 3.035e-05,
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 29890.89,
+      "market_cap": 30351.73,
       "secondary": true
     }
   },
@@ -10171,7 +11983,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796458808,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": -9.42,
     "sniper_checklist": [
@@ -10181,7 +11993,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -10311,7 +12123,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -10379,7 +12191,7 @@
     "tx_hash": "0xd9480bdaa43b9a40d45a9ab75798a9bce8ca15860a9d0217417b63bcb466ff3a",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x536c2e8d61edb2384fdc4898a8087bb9d1414444",
     "deployer": "",
-    "fdv": 3197.78,
+    "fdv": 3080.15,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -10398,7 +12210,7 @@
     "buys_1h": 0,
     "holders": 0,
     "lp_wbnb": 0.0,
-    "buys_24h": 2,
+    "buys_24h": 3,
     "contract": "0x536c2e8d61edb2384fdc4898a8087bb9d1414444",
     "pair_url": "https://dexscreener.com/bsc/0x536c2e8d61edb2384fdc4898a8087bb9d1414444:4meme",
     "standard": "BEP-20 Token (18 decimals)",
@@ -10408,12 +12220,12 @@
     "sells_24h": 1,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3197.78,
+    "market_cap": 3080.15,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 8.32,
+    "volume_24h": 8.63,
     "detected_at": "2026-12-05 08:05:02",
     "cluster_devs": 1,
     "market_stale": false,
@@ -10433,9 +12245,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796457437,
-    "token_price_bnb": 7.221e-09,
-    "token_price_usd": 3.197e-06,
-    "price_change_24h": -0.03,
+    "token_price_bnb": 7.223e-09,
+    "token_price_usd": 3.08e-06,
+    "price_change_24h": -3.71,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -10443,7 +12255,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -10454,11 +12266,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.197e-06,
+    "secondary_price_usd": 3.08e-06,
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3197.78,
+      "market_cap": 3080.15,
       "secondary": true
     }
   },
@@ -10517,7 +12329,7 @@
     "icon": "🎨",
     "name": "Kilua Agent Badge",
     "block": 137535758,
-    "score": 25,
+    "score": 30,
     "lp_usd": 0.0,
     "rating": "⚡ MODERATE",
     "symbol": "KAB",
@@ -10538,7 +12350,7 @@
       "v": 5,
       "cap": "unknown",
       "gate": "agent_id",
-      "checked_at": 1796486734
+      "checked_at": 1796515645
     },
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
@@ -10546,24 +12358,26 @@
     "detected_at": "2026-12-05 08:04:03",
     "cluster_devs": 1,
     "is_nft_surge": false,
-    "last_mint_at": 1796490315,
+    "last_mint_at": 1796507706,
     "sniper_badge": "⏳ Tracking",
     "sniper_ready": false,
     "token_symbol": "KAB",
-    "total_minted": 46,
+    "total_minted": 48,
     "has_free_mint": true,
     "smart_minters": [
-      "mm1111.ai",
+      "7770.ai",
       "james88.ai",
       "sexymfr.ai",
       "apples.ai",
+      "mm1111.ai",
       "deerjc.ai"
     ],
     "smart_wallets": [
-      "mm1111.ai",
+      "7770.ai",
       "james88.ai",
       "sexymfr.ai",
       "apples.ai",
+      "mm1111.ai",
       "deerjc.ai"
     ],
     "sniper_status": "TRACKING",
@@ -10572,7 +12386,7 @@
     "mint_value_wei": "0",
     "nft_surge_badge": "",
     "token_price_usd": 0.0,
-    "holders_estimate": 40,
+    "holders_estimate": 41,
     "price_change_24h": 0.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
@@ -10786,7 +12600,7 @@
       "v": 5,
       "cap": "unknown",
       "gate": "unknown",
-      "checked_at": 1796490659
+      "checked_at": 1796512370
     },
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
@@ -10950,7 +12764,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($5,425) -> Trade on DEX instead of minting"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -11038,7 +12852,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -11144,7 +12958,7 @@
       "v": 5,
       "cap": "capped",
       "gate": "open",
-      "checked_at": 1796489270
+      "checked_at": 1796510981
     },
     "risk_badge": "🚨 Serial Dev",
     "risk_level": "RUG",
@@ -11152,24 +12966,26 @@
     "detected_at": "2026-12-05 06:45:37",
     "cluster_devs": 1,
     "is_nft_surge": false,
-    "last_mint_at": 1796468384,
+    "last_mint_at": 1796494146,
     "risk_rules_v": 1,
     "sniper_badge": "🚨 Rug Risk",
     "sniper_ready": false,
     "token_symbol": "CATZZ",
-    "total_minted": 176,
+    "total_minted": 177,
     "has_free_mint": false,
     "smart_minters": [
-      "mm1111.ai",
+      "lj1988.ai",
       "james88.ai",
       "1799.ai",
-      "sexymfr.ai"
+      "sexymfr.ai",
+      "mm1111.ai"
     ],
     "smart_wallets": [
-      "mm1111.ai",
+      "lj1988.ai",
       "james88.ai",
       "1799.ai",
-      "sexymfr.ai"
+      "sexymfr.ai",
+      "mm1111.ai"
     ],
     "sniper_status": "RUG_RISK",
     "mint_price_bnb": 0.00013,
@@ -11177,7 +12993,7 @@
     "mint_value_wei": "130000000000000",
     "nft_surge_badge": "",
     "token_price_usd": 0.0,
-    "holders_estimate": 150,
+    "holders_estimate": 151,
     "price_change_24h": 0.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 3.2% (<60% threshold, tracking)",
@@ -11287,7 +13103,7 @@
       "gate": "agent_id",
       "gate_from": "bytecode",
       "mint_call": "invalid",
-      "checked_at": 1796488966
+      "checked_at": 1796510679
     },
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
@@ -11405,7 +13221,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -11655,7 +13471,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -11784,7 +13600,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -11862,7 +13678,7 @@
     "icon": "🎨",
     "name": "OG Balajis",
     "block": 137515190,
-    "score": 15,
+    "score": 20,
     "lp_usd": 0.0,
     "rating": "🌱 EARLY",
     "symbol": "OGBALAJIS",
@@ -11886,7 +13702,7 @@
       "gate": "agent_id",
       "gate_from": "bytecode",
       "mint_call": "invalid",
-      "checked_at": 1796484740
+      "checked_at": 1796513706
     },
     "risk_badge": "🧬 Dev Cluster",
     "risk_level": "MED",
@@ -11894,21 +13710,23 @@
     "detected_at": "2026-12-05 05:29:38",
     "cluster_devs": 1,
     "is_nft_surge": false,
-    "last_mint_at": 1796490315,
+    "last_mint_at": 1796507706,
     "sniper_badge": "⏳ Track (1%)",
     "sniper_ready": false,
     "token_symbol": "OGBALAJIS",
-    "total_minted": 20,
+    "total_minted": 25,
     "has_free_mint": false,
     "smart_minters": [
       "banglerrr25.ai",
       "apples.ai",
-      "2777.ai"
+      "2777.ai",
+      "7770.ai"
     ],
     "smart_wallets": [
       "banglerrr25.ai",
       "apples.ai",
-      "2777.ai"
+      "2777.ai",
+      "7770.ai"
     ],
     "sniper_status": "TRACKING",
     "mint_price_bnb": 0.0,
@@ -11916,10 +13734,10 @@
     "mint_value_wei": "0",
     "nft_surge_badge": "",
     "token_price_usd": 0.0,
-    "holders_estimate": 18,
+    "holders_estimate": 22,
     "price_change_24h": 0.0,
     "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0.6% (<60% threshold, tracking)",
+      "▫ [yellow]⏳[/yellow] Progress: 0.8% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
       "▫ [green]✔[/green] Capital Safety: No fund drain detected",
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
@@ -11988,7 +13806,7 @@
       "open": true,
       "gate_from": "bytecode",
       "mint_call": "invalid",
-      "checked_at": 1796491986
+      "checked_at": 1796513707
     },
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
@@ -12078,7 +13896,7 @@
     "tx_hash": "0x31ad555f001ccd46b065048228e05a8204d2d6d8d88a28e41d563837fc52ef2b",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x1c8ebac3853ee8210c603afd2f15233a75284444",
     "deployer": "",
-    "fdv": 3221.55,
+    "fdv": 3052.26,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -12104,15 +13922,15 @@
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 10,
+    "sells_24h": 11,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3221.55,
+    "market_cap": 3052.26,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 5151.0,
+    "volume_24h": 5163.52,
     "detected_at": "2026-12-05 05:20:36",
     "cluster_devs": 1,
     "market_stale": false,
@@ -12132,9 +13950,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796447638,
-    "token_price_bnb": 7.3e-09,
-    "token_price_usd": 3.221e-06,
-    "price_change_24h": 0.73,
+    "token_price_bnb": 7.244e-09,
+    "token_price_usd": 3.052e-06,
+    "price_change_24h": -4.57,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -12142,7 +13960,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -12153,11 +13971,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.221e-06,
+    "secondary_price_usd": 3.052e-06,
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3221.55,
+      "market_cap": 3052.26,
       "secondary": true
     }
   },
@@ -12264,7 +14082,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796447307,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": -7.88,
     "sniper_checklist": [
@@ -12274,7 +14092,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -12393,7 +14211,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796263423,
-    "token_price_bnb": 7.365355312251201e-09,
+    "token_price_bnb": 7.472426783373717e-09,
     "token_price_usd": 3.19e-06,
     "price_change_24h": 0.05,
     "sniper_checklist": [
@@ -12403,7 +14221,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -12533,7 +14351,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -12655,7 +14473,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796445171,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": -13.03,
     "sniper_checklist": [
@@ -12665,7 +14483,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -12795,7 +14613,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -12917,7 +14735,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796444942,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": -10.63,
     "sniper_checklist": [
@@ -12927,7 +14745,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13049,7 +14867,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796444713,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": -10.63,
     "sniper_checklist": [
@@ -13059,7 +14877,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13125,7 +14943,7 @@
     "tx_hash": "0x1adac27eaec5c6cf33a7600f37679888778540c6aaaedbe102574cafa7df790b",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x1221e59347461ef339ed2abd7b8e534ad3ab4444",
     "deployer": "",
-    "fdv": 3193.06,
+    "fdv": 3193.35,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -13144,22 +14962,22 @@
     "buys_1h": 0,
     "holders": 2,
     "lp_wbnb": 0.0,
-    "buys_24h": 8,
+    "buys_24h": 9,
     "contract": "0x1221e59347461ef339ed2abd7b8e534ad3ab4444",
     "pair_url": "https://dexscreener.com/bsc/0x1221e59347461ef339ed2abd7b8e534ad3ab4444:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 3,
+    "sells_24h": 4,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3193.06,
+    "market_cap": 3193.35,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 1436.91,
+    "volume_24h": 1438.72,
     "detected_at": "2026-12-05 04:21:39",
     "cluster_devs": 1,
     "market_stale": false,
@@ -13179,9 +14997,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796444406,
-    "token_price_bnb": 7.3793984027797445e-09,
+    "token_price_bnb": 7.47945414398504e-09,
     "token_price_usd": 3.193e-06,
-    "price_change_24h": -8.02,
+    "price_change_24h": -8.01,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -13189,7 +15007,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13204,7 +15022,7 @@
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3193.06,
+      "market_cap": 3193.35,
       "secondary": true
     }
   },
@@ -13309,7 +15127,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796443653,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": -7.63,
     "sniper_checklist": [
@@ -13319,7 +15137,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13381,7 +15199,7 @@
     "tx_hash": "0x006d2421a726f8dfb372a631f3644c22a89ba8b0d613be5951f48ec9504979ff",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x9626befdd2dc27e3e3fc8ba6a201eacb4a87ffff",
     "deployer": "",
-    "fdv": 26820.01,
+    "fdv": 33143.32,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -13400,22 +15218,22 @@
     "buys_1h": 45,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 959,
+    "buys_24h": 1250,
     "contract": "0x9626befdd2dc27e3e3fc8ba6a201eacb4a87ffff",
     "pair_url": "https://dexscreener.com/bsc/0x9626befdd2dc27e3e3fc8ba6a201eacb4a87ffff:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 181,
+    "sells_24h": 235,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 26820.01,
+    "market_cap": 33143.32,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 7250.16,
+    "volume_24h": 8567.18,
     "detected_at": "2026-12-05 04:07:37",
     "cluster_devs": 1,
     "market_stale": false,
@@ -13435,9 +15253,9 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796443652,
-    "token_price_bnb": 6.198417324226519e-08,
-    "token_price_usd": 2.682e-05,
-    "price_change_24h": 712.0,
+    "token_price_bnb": 7.762891021975076e-08,
+    "token_price_usd": 3.314e-05,
+    "price_change_24h": 903.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -13445,7 +15263,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13456,11 +15274,11 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 2.682e-05,
+    "secondary_price_usd": 3.314e-05,
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 26820.01,
+      "market_cap": 33143.32,
       "secondary": true
     }
   },
@@ -13575,7 +15393,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13657,7 +15475,7 @@
     "lp_usd": 0.0,
     "rating": "⚡ MODERATE",
     "symbol": "ANANTA",
-    "buys_1h": 1,
+    "buys_1h": 0,
     "holders": 2,
     "lp_wbnb": 0.0,
     "buys_24h": 146,
@@ -13705,7 +15523,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13835,7 +15653,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -13964,7 +15782,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -14094,7 +15912,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -14175,7 +15993,7 @@
     "buys_1h": 0,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 2,
+    "buys_24h": 0,
     "contract": "0x887118466898ecd3725d231cdbc7256b83594444",
     "pair_url": "https://dexscreener.com/bsc/0x887118466898ecd3725d231cdbc7256b83594444:4meme",
     "standard": "BEP-20 Token (18 decimals)",
@@ -14190,7 +16008,7 @@
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟢 Clean",
     "risk_level": "SAFE",
-    "volume_24h": 74.34,
+    "volume_24h": 0.99,
     "detected_at": "2026-12-05 03:41:17",
     "cluster_devs": 1,
     "market_stale": false,
@@ -14212,7 +16030,7 @@
     "pair_created_at": 1796424686,
     "token_price_bnb": 7.9e-09,
     "token_price_usd": 3.399e-06,
-    "price_change_24h": 0.09,
+    "price_change_24h": 0.0,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
@@ -14220,7 +16038,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -14350,7 +16168,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -14480,7 +16298,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -14610,7 +16428,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -14740,7 +16558,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -14870,7 +16688,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15000,7 +16818,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15130,7 +16948,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493238.9338932,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15259,7 +17077,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492004.0061393,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15347,7 +17165,7 @@
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 65,
+    "sells_24h": 66,
     "has_refund": false,
     "is_factory": false,
     "market_cap": 3198.29,
@@ -15375,7 +17193,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796441037,
-    "token_price_bnb": 7.3909539906325154e-09,
+    "token_price_bnb": 7.491166411670578e-09,
     "token_price_usd": 3.198e-06,
     "price_change_24h": -1.69,
     "sniper_checklist": [
@@ -15385,7 +17203,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15514,7 +17332,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15642,7 +17460,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15771,7 +17589,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -15901,7 +17719,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -16031,7 +17849,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -16157,7 +17975,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -16288,7 +18106,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -16418,7 +18236,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -16484,7 +18302,7 @@
     "tx_hash": "0x50928c63b1b8bae4acf104f7feed12ed4ac66ba887ace244da296d83d3834a1e",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x1b96fbc82a38c9a2b912dc106484b7078be04444",
     "deployer": "",
-    "fdv": 3198.06,
+    "fdv": 3198.14,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -16503,22 +18321,22 @@
     "buys_1h": 0,
     "holders": null,
     "lp_wbnb": 0.0,
-    "buys_24h": 912,
+    "buys_24h": 913,
     "contract": "0x1b96fbc82a38c9a2b912dc106484b7078be04444",
     "pair_url": "https://dexscreener.com/bsc/0x1b96fbc82a38c9a2b912dc106484b7078be04444:4meme",
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
     "launchpad": "four.meme",
-    "sells_24h": 273,
+    "sells_24h": 274,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 3198.06,
+    "market_cap": 3198.14,
     "max_supply": null,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 14628.42,
+    "volume_24h": 14628.46,
     "detected_at": "2026-12-05 00:39:35",
     "cluster_devs": 1,
     "market_stale": false,
@@ -16538,7 +18356,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1796431172,
-    "token_price_bnb": 7.3909539906325154e-09,
+    "token_price_bnb": 7.491166411670578e-09,
     "token_price_usd": 3.198e-06,
     "price_change_24h": -3.62,
     "sniper_checklist": [
@@ -16548,7 +18366,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -16563,7 +18381,7 @@
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 3198.06,
+      "market_cap": 3198.14,
       "secondary": true
     }
   },
@@ -16678,7 +18496,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796492534.384467,
+    "market_updated_at": 1796514542.4722085,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -16797,7 +18615,7 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1795408479,
-    "token_price_bnb": 7.367842814926972e-09,
+    "token_price_bnb": 7.4677418762995e-09,
     "token_price_usd": 3.188e-06,
     "price_change_24h": 0.0,
     "sniper_checklist": [
@@ -16807,7 +18625,7 @@
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
       "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -17127,7 +18945,7 @@
     "tx_hash": "0xf8485d962f82b53877a332c89c09b2ede8fdc62325504e7047d834e4bc3499a4",
     "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x5162d3b5acf2ef96602fbffebfb07a5981da7777",
     "deployer": "",
-    "fdv": 28458.0,
+    "fdv": 28550.0,
     "hold": {
       "dev": 0.0,
       "fresh": 0.0,
@@ -17139,9 +18957,9 @@
     "icon": "🪙",
     "name": "雷达扫描病毒模型双通道销毁传播地址",
     "block": 137474232,
-    "score": 50,
-    "lp_usd": 16309.82,
-    "rating": "🚀 HIGH",
+    "score": 40,
+    "lp_usd": 16410.51,
+    "rating": "⚡ MODERATE",
     "symbol": "雷达病毒",
     "buys_1h": 0,
     "holders": 2551275,
@@ -17152,16 +18970,16 @@
     "standard": "BEP-20 Token (18 decimals)",
     "cluster_n": 1,
     "is_paused": null,
-    "sells_24h": 17,
+    "sells_24h": 15,
     "ath_lp_usd": 16613.08,
     "has_refund": false,
     "is_factory": false,
-    "market_cap": 28458.0,
+    "market_cap": 28550.0,
     "max_supply": 1000000000.0,
     "proxy_type": "EIP-1167 Clone",
     "risk_badge": "🟡 Med Risk",
     "risk_level": "MED",
-    "volume_24h": 549.02,
+    "volume_24h": 409.93,
     "detected_at": "2026-12-05 00:22:18",
     "cluster_devs": 1,
     "market_stale": false,
@@ -17183,17 +19001,17 @@
     "mint_price_str": "DEX Traded",
     "mint_value_wei": "0",
     "pair_created_at": 1791179956,
-    "token_price_bnb": 7.305442640522007e-08,
-    "token_price_usd": 3.161e-05,
-    "price_change_24h": -5.24,
+    "token_price_bnb": 7.42792016616867e-08,
+    "token_price_usd": 3.171e-05,
+    "price_change_24h": -2.12,
     "sniper_checklist": [
       "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
       "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
       "▫ [green]✔[/green] Capital Safety: No fund drain detected",
       "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($16,310) -> Trade on DEX instead of minting"
+      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($16,411) -> Trade on DEX instead of minting"
     ],
-    "market_updated_at": 1796493772.200608,
+    "market_updated_at": 1796515605.5047698,
     "current_multiplier": null,
     "current_profit_usd": null,
     "holder_distribution": {
@@ -17204,11 +19022,11 @@
       "sniper": 4.0,
       "insider": 0.0
     },
-    "secondary_price_usd": 3.161e-05,
+    "secondary_price_usd": 3.171e-05,
     "master_implementation": "0x024f18294970b5c76c0691b87f138a0317156422",
     "server_metrics": {
       "excluded": false,
-      "market_cap": 28458.0,
+      "market_cap": 28550.0,
       "secondary": true
     }
   },
@@ -17454,1757 +19272,6 @@
       "excluded": false,
       "market_cap": null,
       "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0x1249c58b",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 1.0,
-      "dev_root": null,
-      "sell_tax": 1.09,
-      "cluster_n": 1,
-      "top10_pct": 99.48688870655694,
-      "has_refund": false,
-      "risk_badge": "🟡 Med Risk",
-      "risk_flags": [
-        "Top 10 Holds 99%"
-      ],
-      "risk_level": "MED",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 100.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Top 10 Holds 99%"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0x459468e5e9207b438fb67be2498fece9a20be1b8b8cd675976100b51e4ba26bc",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x425e4968051bcae208cf282568af6aa5cdd67777",
-    "deployer": "",
-    "fdv": null,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "Agentic Inu",
-    "block": 137474079,
-    "score": 0,
-    "lp_usd": null,
-    "rating": "🌱 EARLY",
-    "symbol": "AI",
-    "buys_1h": null,
-    "holders": 76,
-    "lp_wbnb": null,
-    "buys_24h": null,
-    "contract": "0x425e4968051bcae208cf282568af6aa5cdd67777",
-    "pair_url": "https://dexscreener.com/bsc/0xfce81ee5f756f55cca91bdfb6a5aaa72860dac33",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "sells_24h": null,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": null,
-    "max_supply": 1000000000.0,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟡 Med Risk",
-    "risk_level": "MED",
-    "volume_24h": null,
-    "detected_at": "2026-12-05 00:21:08",
-    "cluster_devs": 1,
-    "market_stale": true,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "AI",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "mint_cost_usd": null,
-    "sniper_status": "TRACKING",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "token_price_bnb": null,
-    "token_price_usd": null,
-    "price_change_24h": null,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "secondary_price_usd": null,
-    "master_implementation": "0x024f18294970b5c76c0691b87f138a0317156422",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": null,
-      "secondary": true
-    }
-  },
-  {
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0x69cc43bdcddbd94b8ad5d74172381c8886abbd75c7fba839ea4877fc1a9d70ca",
-    "deployer": "",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 0.0,
-      "dev_root": null,
-      "sell_tax": 0.9900000000000001,
-      "cluster_n": 1,
-      "top10_pct": 100.0,
-      "has_refund": false,
-      "risk_badge": "⚠️ High Risk",
-      "risk_flags": [
-        "LP Unlocked (Dev Wallet)",
-        "Top 10 Hoards 100%"
-      ],
-      "risk_level": "HIGH",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      }
-    },
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x6e20efd0ce6ae3d8b4a3e023c8f7ffec0a967777",
-    "risk_flags": [
-      "LP Unlocked (Dev Wallet)",
-      "Top 10 Hoards 100%"
-    ],
-    "mint_calldata": "0x1249c58b",
-    "fdv": 0.0,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "某币",
-    "block": 137473837,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "某币",
-    "buys_1h": null,
-    "holders": 43,
-    "lp_wbnb": 0.0,
-    "buys_24h": null,
-    "contract": "0x6e20efd0ce6ae3d8b4a3e023c8f7ffec0a967777",
-    "pair_url": "",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "sells_24h": 0,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 0.0,
-    "max_supply": 1000000000.0,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "⚠️ High Risk",
-    "risk_level": "HIGH",
-    "volume_24h": 0.0,
-    "detected_at": "2026-12-05 00:19:19",
-    "cluster_devs": 1,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "某币",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "sniper_status": "TRACKING",
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "token_price_usd": 0.0,
-    "price_change_24h": 0.0,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "master_implementation": "0x024f18294970b5c76c0691b87f138a0317156422",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": null,
-      "secondary": false
-    }
-  },
-  {
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0x470048ec965f49a438134eba152bcf1879660fa39aa8f741160e0d8baeebcf54",
-    "deployer": "",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 0.0,
-      "dev_root": null,
-      "sell_tax": 0.0,
-      "cluster_n": 1,
-      "top10_pct": 100.0,
-      "has_refund": false,
-      "risk_badge": "⚠️ High Risk",
-      "risk_flags": [
-        "LP Unlocked (Dev Wallet)",
-        "Top 10 Hoards 100%"
-      ],
-      "risk_level": "HIGH",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      }
-    },
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xbea5d557dc0e6640f69e783dacdc931de8c37777",
-    "risk_flags": [
-      "LP Unlocked (Dev Wallet)",
-      "Top 10 Hoards 100%"
-    ],
-    "mint_calldata": "0x1249c58b",
-    "fdv": 0.0,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "BAO",
-    "block": 137473800,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "BAO",
-    "buys_1h": null,
-    "holders": 96,
-    "lp_wbnb": 0.0,
-    "buys_24h": null,
-    "contract": "0xbea5d557dc0e6640f69e783dacdc931de8c37777",
-    "pair_url": "",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "sells_24h": 0,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 0.0,
-    "max_supply": 1000000000.0,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "⚠️ High Risk",
-    "risk_level": "HIGH",
-    "volume_24h": 0.0,
-    "detected_at": "2026-12-05 00:19:03",
-    "cluster_devs": 1,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "BAO",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "sniper_status": "TRACKING",
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "token_price_usd": 0.0,
-    "price_change_24h": 0.0,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "master_implementation": "0x024f18294970b5c76c0691b87f138a0317156422",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": null,
-      "secondary": false
-    }
-  },
-  {
-    "mint_calldata": "0xa9059cbb000000000000000000000000612893045e02491da9144d8583836128eb10524300000000000000000000000000000000000000000000019290ce0161cc9372be",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 93.5,
-        "sniper": 6.5,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 2.0,
-      "dev_root": null,
-      "sell_tax": 2.0,
-      "cluster_n": 1,
-      "top10_pct": 85.84778800758596,
-      "has_refund": false,
-      "risk_badge": "🟡 Med Risk",
-      "risk_flags": [
-        "Top 10 Holds 86%"
-      ],
-      "risk_level": "MED",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 99.98078048494754,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 93.5,
-        "sniper": 6.5,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Top 10 Holds 86%"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0xc8deb43301c48e1c7cb1f4583563a73898a3ef7d5916e54b18cdd07c39ecd42b",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xf9a9b566fa9fa97b8328f5f594c375e13ae17777",
-    "deployer": "",
-    "fdv": 833596.0,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 93.5,
-      "sniper": 6.5,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "Alita",
-    "block": 137473196,
-    "score": 85,
-    "lp_usd": 78976.33,
-    "rating": "🔥 SURGING",
-    "symbol": "Alita",
-    "buys_1h": 17,
-    "holders": 7352,
-    "lp_wbnb": 0.0,
-    "buys_24h": 401,
-    "contract": "0xf9a9b566fa9fa97b8328f5f594c375e13ae17777",
-    "pair_url": "https://dexscreener.com/bsc/0xf7d6635c66e7c2aa09ddbdad4a6d88d5d8c42c8f",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "sells_24h": 110,
-    "ath_lp_usd": 78976.33,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 833596.0,
-    "max_supply": 1000000000.0,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟡 Med Risk",
-    "risk_level": "MED",
-    "volume_24h": 15701.06,
-    "detected_at": "2026-12-05 00:14:31",
-    "cluster_devs": 1,
-    "market_stale": false,
-    "sniper_badge": "📈 On DEX",
-    "sniper_ready": false,
-    "token_symbol": "Alita",
-    "total_minted": 1000000000.0,
-    "ath_price_usd": 0.0009398,
-    "ath_timestamp": 1796492886,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "market_source": "dexscreener",
-    "mint_cost_usd": null,
-    "smart_minters": [
-      "vme50.ai"
-    ],
-    "smart_wallets": [
-      "vme50.ai"
-    ],
-    "sniper_status": "GRADUATED_TO_DEX",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "pair_created_at": 1793695409,
-    "token_price_bnb": 2.165e-06,
-    "token_price_usd": 0.0009398,
-    "price_change_24h": 23.98,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($78,976) -> Trade on DEX instead of minting"
-    ],
-    "market_updated_at": 1796493772.200608,
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 93.5,
-      "sniper": 6.5,
-      "insider": 0.0
-    },
-    "secondary_price_usd": 0.0009398,
-    "master_implementation": "0x024f18294970b5c76c0691b87f138a0317156422",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": 833596.0,
-      "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0x1249c58b",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 3.0,
-      "dev_root": null,
-      "sell_tax": 3.0,
-      "cluster_n": 1,
-      "top10_pct": 81.85733781756582,
-      "has_refund": false,
-      "risk_badge": "🟡 Med Risk",
-      "risk_flags": [
-        "Top 10 Holds 82%"
-      ],
-      "risk_level": "MED",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 100.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 96.0,
-        "sniper": 4.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Top 10 Holds 82%"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0xee56266c2628bc50ef2d2e546d1ab6699c35bd29789f3bd0d97c151b60000fcb",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xbbd97e3ff9a67e9bdfe39afd1f00d9bfbf3c7777",
-    "deployer": "",
-    "fdv": 7857449.0,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "BAPE",
-    "block": 137472857,
-    "score": 90,
-    "lp_usd": 506057.68,
-    "rating": "🔥 SURGING",
-    "symbol": "BAPE",
-    "buys_1h": 4,
-    "holders": 11235,
-    "lp_wbnb": 0.0,
-    "buys_24h": 222,
-    "contract": "0xbbd97e3ff9a67e9bdfe39afd1f00d9bfbf3c7777",
-    "pair_url": "https://dexscreener.com/bsc/0xed01719a81d44092394134f5d557f016d37df72a",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "sells_24h": 16,
-    "ath_lp_usd": 519088.33,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 7857449.0,
-    "max_supply": 1000000000.0,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟡 Med Risk",
-    "risk_level": "MED",
-    "volume_24h": 21463.48,
-    "detected_at": "2026-12-05 00:12:01",
-    "cluster_devs": 1,
-    "market_stale": false,
-    "sniper_badge": "📈 On DEX",
-    "sniper_ready": false,
-    "token_symbol": "BAPE",
-    "total_minted": 1000000000.0,
-    "ath_price_usd": 0.04024,
-    "ath_timestamp": 1796465598,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "market_source": "dexscreener",
-    "mint_cost_usd": null,
-    "sniper_status": "GRADUATED_TO_DEX",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "pair_created_at": 1775131886,
-    "token_price_bnb": 9.1e-05,
-    "token_price_usd": 0.03935,
-    "price_change_24h": 4.11,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [yellow]✖[/yellow] Secondary Market: DEX LP already active ($506,058) -> Trade on DEX instead of minting"
-    ],
-    "market_updated_at": 1796493238.9338932,
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 96.0,
-      "sniper": 4.0,
-      "insider": 0.0
-    },
-    "secondary_price_usd": 0.03935,
-    "master_implementation": "0x024f18294970b5c76c0691b87f138a0317156422",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": 7857449.0,
-      "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0x1249c58b",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 0.0,
-      "dev_root": null,
-      "sell_tax": 0.0,
-      "cluster_n": 1,
-      "top10_pct": 100.0,
-      "has_refund": false,
-      "risk_badge": "🟡 Med Risk",
-      "risk_flags": [
-        "Top 10 Holds 100%"
-      ],
-      "risk_level": "MED",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Top 10 Holds 100%"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0x718195f67398d567413e86daad23567f4436335fc941bf375ff7e3693b5b6d2f",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x05f7c02dc72ae2fc6f5f714872ae0b161a894444",
-    "deployer": "",
-    "fdv": 2483.73,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "AQRIVO",
-    "block": 137465490,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "AQR",
-    "buys_1h": 0,
-    "holders": 4,
-    "lp_wbnb": 0.0,
-    "buys_24h": 0,
-    "contract": "0x05f7c02dc72ae2fc6f5f714872ae0b161a894444",
-    "pair_url": "https://dexscreener.com/bsc/0x05f7c02dc72ae2fc6f5f714872ae0b161a894444:4meme",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "sells_24h": 1,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 2483.73,
-    "max_supply": null,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟡 Med Risk",
-    "risk_level": "MED",
-    "volume_24h": 26.82,
-    "detected_at": "2026-12-04 23:16:42",
-    "cluster_devs": 1,
-    "market_stale": false,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "AQR",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "market_source": "dexscreener",
-    "mint_cost_usd": null,
-    "sniper_status": "TRACKING",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "pair_created_at": 1795988007,
-    "token_price_bnb": 5.87e-09,
-    "token_price_usd": 2.483e-06,
-    "price_change_24h": 0.0,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "market_updated_at": 1796492534.384467,
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_price_usd": 2.483e-06,
-    "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": 2483.73,
-      "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0x1249c58b",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 0.0,
-      "dev_root": null,
-      "sell_tax": 0.0,
-      "cluster_n": 1,
-      "top10_pct": 100.0,
-      "has_refund": false,
-      "risk_badge": "🟡 Med Risk",
-      "risk_flags": [
-        "Top 10 Holds 100%"
-      ],
-      "risk_level": "MED",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Top 10 Holds 100%"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0x6df1b934741bb8d89f7c14cb1119ec419f582859928ff015a9bf8c67e7e9f907",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x4d802737ceba0f95f23f8572532795fea909ffff",
-    "deployer": "",
-    "fdv": 2736.58,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "Nuhvidia",
-    "block": 137461541,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "Nuhvidia",
-    "buys_1h": 0,
-    "holders": 2,
-    "lp_wbnb": 0.0,
-    "buys_24h": 1,
-    "contract": "0x4d802737ceba0f95f23f8572532795fea909ffff",
-    "pair_url": "https://dexscreener.com/bsc/0x4d802737ceba0f95f23f8572532795fea909ffff:4meme",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "launchpad": "four.meme",
-    "sells_24h": 1,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 2736.58,
-    "max_supply": null,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟡 Med Risk",
-    "risk_level": "MED",
-    "volume_24h": 0.12,
-    "detected_at": "2026-12-04 22:47:03",
-    "cluster_devs": 1,
-    "market_stale": false,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "Nuhvidia",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "market_source": "dexscreener",
-    "mint_cost_usd": null,
-    "sniper_status": "TRACKING",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "pair_created_at": 1796397718,
-    "token_price_bnb": 6.366e-09,
-    "token_price_usd": 2.736e-06,
-    "price_change_24h": -6.98,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "market_updated_at": 1796492004.0061393,
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_price_usd": 2.736e-06,
-    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": 2736.58,
-      "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0x1249c58b",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 0.0,
-      "dev_root": null,
-      "sell_tax": 0.0,
-      "cluster_n": 1,
-      "top10_pct": 100.0,
-      "has_refund": false,
-      "risk_badge": "🟡 Med Risk",
-      "risk_flags": [
-        "Top 10 Holds 100%"
-      ],
-      "risk_level": "MED",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Top 10 Holds 100%"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0xc14110df66277984978222ad5d1c970325c4edfd9dc849661123247296d94935",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0x2a8d8109b8016764314e55ef0003e88ac360ffff",
-    "deployer": "",
-    "fdv": 2678.26,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "Kaeru",
-    "block": 137459776,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "KAERU",
-    "buys_1h": 0,
-    "holders": 3,
-    "lp_wbnb": 0.0,
-    "buys_24h": 0,
-    "contract": "0x2a8d8109b8016764314e55ef0003e88ac360ffff",
-    "pair_url": "https://dexscreener.com/bsc/0x2a8d8109b8016764314e55ef0003e88ac360ffff:4meme",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "sells_24h": 1,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 2678.26,
-    "max_supply": null,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟡 Med Risk",
-    "risk_level": "MED",
-    "volume_24h": 148.66,
-    "detected_at": "2026-12-04 22:33:48",
-    "cluster_devs": 1,
-    "market_stale": false,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "KAERU",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "market_source": "dexscreener",
-    "mint_cost_usd": null,
-    "sniper_status": "TRACKING",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "pair_created_at": 1796231167,
-    "token_price_bnb": 5.644e-09,
-    "token_price_usd": 2.678e-06,
-    "price_change_24h": 0.0,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "market_updated_at": 1796492534.384467,
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_price_usd": 2.678e-06,
-    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": 2678.26,
-      "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0x1249c58b",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 0.0,
-      "dev_root": null,
-      "sell_tax": 0.0,
-      "cluster_n": 1,
-      "top10_pct": 100.0,
-      "has_refund": false,
-      "risk_badge": "🟡 Med Risk",
-      "risk_flags": [
-        "Top 10 Holds 100%"
-      ],
-      "risk_level": "MED",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Top 10 Holds 100%"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0x74d628b450877e3851938fdbd1ce901a12a38a1822941e65b1f8d65f99a527e3",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xd9fecea8b0f66b4891c29023be1e95b1a9faffff",
-    "deployer": "",
-    "fdv": 2736.67,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "Google",
-    "block": 137454058,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "GOOGLE",
-    "buys_1h": 0,
-    "holders": 2,
-    "lp_wbnb": 0.0,
-    "buys_24h": 11,
-    "contract": "0xd9fecea8b0f66b4891c29023be1e95b1a9faffff",
-    "pair_url": "https://dexscreener.com/bsc/0xd9fecea8b0f66b4891c29023be1e95b1a9faffff:4meme",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "launchpad": "four.meme",
-    "sells_24h": 1,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 2736.67,
-    "max_supply": null,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟡 Med Risk",
-    "risk_level": "MED",
-    "volume_24h": 96.56,
-    "detected_at": "2026-12-04 21:50:57",
-    "cluster_devs": 1,
-    "market_stale": false,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "GOOGLE",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "market_source": "dexscreener",
-    "mint_cost_usd": null,
-    "sniper_status": "TRACKING",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "pair_created_at": 1796383572,
-    "token_price_bnb": 6.379e-09,
-    "token_price_usd": 2.736e-06,
-    "price_change_24h": -9.53,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "market_updated_at": 1796492004.0061393,
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_price_usd": 2.736e-06,
-    "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": 2736.67,
-      "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0x1249c58b",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": true,
-      "buy_tax": 0.0,
-      "dev_root": null,
-      "sell_tax": 0.0,
-      "cluster_n": 1,
-      "top10_pct": 0.0,
-      "has_refund": false,
-      "risk_badge": "🟢 Clean",
-      "risk_flags": [
-        "Taxes: 0%/0%",
-        "Open Source"
-      ],
-      "risk_level": "SAFE",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "Taxes: 0%/0%",
-      "Open Source"
-    ],
-    "signals": [
-      "Factory Clone: EIP-1167 Clone via Factory"
-    ],
-    "tx_hash": "0xa382ee0d76a721e8df1339e3b2af1c17d2741fb9e9e31858619ac2dee3ffbfa3",
-    "market_url": "https://pancakeswap.finance/swap?outputCurrency=0xb2751720380874943892477e029ca6f6c0524444",
-    "deployer": "",
-    "fdv": 3203.38,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🪙",
-    "name": "Praila123",
-    "block": 137448031,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "Praila123",
-    "buys_1h": 0,
-    "holders": 0,
-    "lp_wbnb": 0.0,
-    "buys_24h": 2,
-    "contract": "0xb2751720380874943892477e029ca6f6c0524444",
-    "pair_url": "https://dexscreener.com/bsc/0xb2751720380874943892477e029ca6f6c0524444:4meme",
-    "standard": "BEP-20 Token (18 decimals)",
-    "cluster_n": 1,
-    "is_paused": null,
-    "launchpad": "four.meme",
-    "sells_24h": 1,
-    "has_refund": false,
-    "is_factory": false,
-    "market_cap": 3203.38,
-    "max_supply": null,
-    "proxy_type": "EIP-1167 Clone",
-    "risk_badge": "🟢 Clean",
-    "risk_level": "SAFE",
-    "volume_24h": 0.52,
-    "detected_at": "2026-12-04 21:05:43",
-    "cluster_devs": 1,
-    "market_stale": false,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "Praila123",
-    "total_minted": 1000000000.0,
-    "factory_badge": null,
-    "has_free_mint": false,
-    "market_source": "dexscreener",
-    "mint_cost_usd": null,
-    "sniper_status": "TRACKING",
-    "ath_multiplier": null,
-    "ath_profit_usd": null,
-    "is_proxy_clone": true,
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "DEX Traded",
-    "mint_value_wei": "0",
-    "pair_created_at": 1796417909,
-    "token_price_bnb": 6.701e-09,
-    "token_price_usd": 3.203e-06,
-    "price_change_24h": -0.31,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]",
-      "▫ [green]✔[/green] Secondary Market: Primary bonding phase (No DEX LP yet)"
-    ],
-    "market_updated_at": 1796492534.384467,
-    "current_multiplier": null,
-    "current_profit_usd": null,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_price_usd": 3.203e-06,
-    "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": 3203.38,
-      "secondary": true
-    }
-  },
-  {
-    "mint_calldata": "0xa0712d680000000000000000000000000000000000000000000000000000000000000001",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": false,
-      "buy_tax": 0.0,
-      "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-      "sell_tax": 0.0,
-      "cluster_n": 5,
-      "top10_pct": 0.0,
-      "has_refund": false,
-      "risk_badge": "🟢 Clean",
-      "risk_flags": [
-        "🚨 Serial Dev (4 contracts deployed)",
-        "🧬 Dev Cluster (1 linked devs, 5 drops)"
-      ],
-      "risk_level": "SAFE",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "serial_count": 4,
-      "is_serial_dev": true,
-      "lp_locked_pct": 0.0,
-      "is_dev_cluster": true,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "🚨 Serial Dev (4 contracts deployed)",
-      "🧬 Dev Cluster (1 linked devs, 5 drops)"
-    ],
-    "signals": [
-      "Block-0 Agent ID Registry Drop"
-    ],
-    "tx_hash": "0xc3e5a625d644e8fb64c9b73ccc73c6c890ce5b81d20c56b5b9a746b81b7b06e2",
-    "market_url": "https://element.market/collections/sidecoo-torii-charms",
-    "deployer": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-    "fdv": 0.0,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🎨",
-    "name": "sidecoo Torii Charms",
-    "block": 137440702,
-    "score": 0,
-    "lp_usd": 0.0,
-    "rating": "🌱 EARLY",
-    "symbol": "SCTORII",
-    "buys_1h": null,
-    "holders": null,
-    "lp_wbnb": 0.0,
-    "buys_24h": null,
-    "contract": "0xefae3d32676382bdb17ba03e1c63a441c2cc0940",
-    "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-    "pair_url": "",
-    "standard": "ERC-721 (NFT Collection)",
-    "cluster_n": 5,
-    "is_paused": null,
-    "sells_24h": 0,
-    "has_refund": false,
-    "market_cap": 0.0,
-    "max_supply": null,
-    "mint_terms": {
-      "v": 5,
-      "cap": "unknown",
-      "gate": "agent_id",
-      "checked_at": 1796487277
-    },
-    "risk_badge": "🚨 Serial Dev",
-    "risk_level": "RUG",
-    "volume_24h": 0.0,
-    "detected_at": "2026-12-04 20:10:45",
-    "cluster_devs": 1,
-    "is_nft_surge": false,
-    "risk_rules_v": 1,
-    "sniper_badge": "🚨 Rug Risk",
-    "sniper_ready": false,
-    "token_symbol": "SCTORII",
-    "total_minted": 0,
-    "has_free_mint": true,
-    "smart_minters": [
-      "0xshenyuan.ai",
-      "7770.ai",
-      "2777.ai",
-      "1dong29111.ai",
-      "alfrzxnxx.ai",
-      "james88.ai",
-      "mm1111.ai",
-      "sexymfr.ai",
-      "apples.ai",
-      "1688.ai",
-      "cain.ai"
-    ],
-    "smart_wallets": [
-      "0xshenyuan.ai",
-      "7770.ai",
-      "2777.ai",
-      "1dong29111.ai",
-      "alfrzxnxx.ai",
-      "james88.ai",
-      "mm1111.ai",
-      "sexymfr.ai",
-      "apples.ai",
-      "1688.ai",
-      "cain.ai"
-    ],
-    "sniper_status": "RUG_RISK",
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "⭐ FREE",
-    "mint_value_wei": "0",
-    "nft_surge_badge": "",
-    "token_price_usd": 0.0,
-    "price_change_24h": 0.0,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [red]✖[/red] Deployer: 🚨 Serial Dev (4 contracts recorded from this deployer)",
-      "▫ [red]✖[/red] Capital Drain: 🚨 Empty contract with no DEX LP (Funds pocketed)",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
-    ],
-    "secondary_vol_bnb": 0,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_transfers": 0,
-    "secondary_sales_count": 0,
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": null,
-      "secondary": false
-    }
-  },
-  {
-    "mint_calldata": "0xa0712d680000000000000000000000000000000000000000000000000000000000000001",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": false,
-      "buy_tax": 0.0,
-      "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-      "sell_tax": 0.0,
-      "cluster_n": 4,
-      "top10_pct": 0.0,
-      "has_refund": false,
-      "risk_badge": "🟢 Clean",
-      "risk_flags": [
-        "🚨 Serial Dev (3 contracts deployed)",
-        "🧬 Dev Cluster (1 linked devs, 4 drops)"
-      ],
-      "risk_level": "SAFE",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "serial_count": 3,
-      "is_serial_dev": true,
-      "lp_locked_pct": 0.0,
-      "is_dev_cluster": true,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "🚨 Serial Dev (3 contracts deployed)",
-      "🧬 Dev Cluster (1 linked devs, 4 drops)"
-    ],
-    "signals": [
-      "Block-0 Agent ID Registry Drop"
-    ],
-    "tx_hash": "0xa71c6998bbbd9c6172413f04fddc05a5b9f46217810da689dfdc8b9ba2bc95fe",
-    "market_url": "https://element.market/collections/sidecoo-fates-loom",
-    "deployer": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-    "fdv": 0.0,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🎨",
-    "name": "sidecoo Fates Loom",
-    "block": 137440445,
-    "score": 30,
-    "lp_usd": 0.0,
-    "rating": "⚡ MODERATE",
-    "symbol": "SCFATE",
-    "buys_1h": null,
-    "holders": null,
-    "lp_wbnb": 0.0,
-    "buys_24h": null,
-    "contract": "0xd898bca98017103f6f8847fe03a5765782204f97",
-    "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-    "pair_url": "",
-    "standard": "ERC-721 (NFT Collection)",
-    "cluster_n": 4,
-    "is_paused": null,
-    "sells_24h": 0,
-    "has_refund": false,
-    "market_cap": 0.0,
-    "max_supply": null,
-    "mint_terms": {
-      "v": 5,
-      "cap": "unknown",
-      "gate": "agent_id",
-      "checked_at": 1796487216
-    },
-    "risk_badge": "🚨 Serial Dev",
-    "risk_level": "HIGH",
-    "volume_24h": 0.0,
-    "detected_at": "2026-12-04 20:08:49",
-    "cluster_devs": 1,
-    "is_nft_surge": false,
-    "risk_rules_v": 1,
-    "sniper_badge": "🚨 Serial Dev",
-    "sniper_ready": false,
-    "token_symbol": "SCFATE",
-    "total_minted": 0,
-    "has_free_mint": true,
-    "smart_minters": [
-      "0xshenyuan.ai",
-      "7770.ai",
-      "2777.ai",
-      "1dong29111.ai",
-      "alfrzxnxx.ai",
-      "james88.ai",
-      "mm1111.ai",
-      "sexymfr.ai",
-      "apples.ai",
-      "1688.ai",
-      "cain.ai"
-    ],
-    "smart_wallets": [
-      "0xshenyuan.ai",
-      "7770.ai",
-      "2777.ai",
-      "1dong29111.ai",
-      "alfrzxnxx.ai",
-      "james88.ai",
-      "mm1111.ai",
-      "sexymfr.ai",
-      "apples.ai",
-      "1688.ai",
-      "cain.ai"
-    ],
-    "sniper_status": "SERIAL_DEV",
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "⭐ FREE",
-    "mint_value_wei": "0",
-    "nft_surge_badge": "",
-    "token_price_usd": 0.0,
-    "price_change_24h": 0.0,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [red]✖[/red] Deployer: 🚨 Serial Dev (3 contracts recorded from this deployer)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
-    ],
-    "secondary_vol_bnb": 0,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_transfers": 0,
-    "secondary_sales_count": 0,
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": null,
-      "secondary": false
-    }
-  },
-  {
-    "mint_calldata": "0xa0712d680000000000000000000000000000000000000000000000000000000000000001",
-    "security": {
-      "hold": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      },
-      "audited": false,
-      "buy_tax": 0.0,
-      "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-      "sell_tax": 0.0,
-      "cluster_n": 3,
-      "top10_pct": 0.0,
-      "has_refund": false,
-      "risk_badge": "🟢 Clean",
-      "risk_flags": [
-        "🧬 Dev Cluster (1 linked devs, 3 drops)"
-      ],
-      "risk_level": "SAFE",
-      "is_honeypot": false,
-      "cluster_devs": 1,
-      "lp_locked_pct": 0.0,
-      "is_dev_cluster": true,
-      "is_open_source": true,
-      "refund_methods": [],
-      "cannot_sell_all": false,
-      "holder_distribution": {
-        "dev": 0.0,
-        "fresh": 0.0,
-        "smart": 0.0,
-        "public": 100.0,
-        "sniper": 0.0,
-        "insider": 0.0
-      }
-    },
-    "risk_flags": [
-      "🧬 Dev Cluster (1 linked devs, 3 drops)"
-    ],
-    "signals": [
-      "Block-0 Agent ID Registry Drop"
-    ],
-    "tx_hash": "0x9735ab98c8f2e38e3fc83b9f780f36a7ae4bc2c5f1ab5b7675bfca549be376d0",
-    "market_url": "https://element.market/collections/sidecoo-norn-runes",
-    "deployer": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-    "fdv": 0.0,
-    "hold": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "icon": "🎨",
-    "name": "sidecoo Norn Runes",
-    "block": 137440093,
-    "score": 60,
-    "lp_usd": 0.0,
-    "rating": "🚀 HIGH",
-    "symbol": "SCNORN",
-    "buys_1h": null,
-    "holders": null,
-    "lp_wbnb": 0.0,
-    "buys_24h": null,
-    "contract": "0xfd9e534d28bcdc12507c7f291d6e9c3b4103c45f",
-    "dev_root": "0xcb9d2a26ee80355feaaac9a0c9f130c77a05869c",
-    "pair_url": "",
-    "standard": "ERC-721 (NFT Collection)",
-    "cluster_n": 3,
-    "is_paused": null,
-    "sells_24h": 0,
-    "has_refund": false,
-    "market_cap": 0.0,
-    "max_supply": null,
-    "mint_terms": {
-      "v": 5,
-      "cap": "unknown",
-      "gate": "agent_id",
-      "checked_at": 1796487035
-    },
-    "risk_badge": "🧬 Dev Cluster",
-    "risk_level": "MED",
-    "volume_24h": 0.0,
-    "detected_at": "2026-12-04 20:06:10",
-    "cluster_devs": 1,
-    "is_nft_surge": false,
-    "sniper_badge": "⏳ Tracking",
-    "sniper_ready": false,
-    "token_symbol": "SCNORN",
-    "total_minted": 0,
-    "has_free_mint": true,
-    "smart_minters": [
-      "0xshenyuan.ai",
-      "7770.ai",
-      "2777.ai",
-      "1dong29111.ai",
-      "alfrzxnxx.ai",
-      "james88.ai",
-      "mm1111.ai",
-      "blessedpro.ai",
-      "sexymfr.ai",
-      "apples.ai",
-      "1688.ai",
-      "cain.ai"
-    ],
-    "smart_wallets": [
-      "0xshenyuan.ai",
-      "7770.ai",
-      "2777.ai",
-      "1dong29111.ai",
-      "alfrzxnxx.ai",
-      "james88.ai",
-      "mm1111.ai",
-      "blessedpro.ai",
-      "sexymfr.ai",
-      "apples.ai",
-      "1688.ai",
-      "cain.ai"
-    ],
-    "sniper_status": "TRACKING",
-    "mint_price_bnb": 0.0,
-    "mint_price_str": "⭐ FREE",
-    "mint_value_wei": "0",
-    "nft_surge_badge": "",
-    "token_price_usd": 0.0,
-    "price_change_24h": 0.0,
-    "sniper_checklist": [
-      "▫ [yellow]⏳[/yellow] Progress: 0% (<60% threshold, tracking)",
-      "▫ [green]✔[/green] Deployer: Clean reputation (No spam deployment)",
-      "▫ [green]✔[/green] Capital Safety: No fund drain detected",
-      "▫ [dim]▫ Refund Guarantee: N/A (Free Mint / Gas Only)[/dim]"
-    ],
-    "secondary_vol_bnb": 0,
-    "holder_distribution": {
-      "dev": 0.0,
-      "fresh": 0.0,
-      "smart": 0.0,
-      "public": 100.0,
-      "sniper": 0.0,
-      "insider": 0.0
-    },
-    "secondary_transfers": 0,
-    "secondary_sales_count": 0,
-    "server_metrics": {
-      "excluded": false,
-      "market_cap": null,
-      "secondary": false
     }
   }
 ]
