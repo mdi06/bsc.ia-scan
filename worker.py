@@ -23,6 +23,7 @@ import urllib.request
 import filters
 import monitor
 from chain import flap, launchpads
+from chain.activity import ChainActivity
 from common.runtime import run_memory_guard_loop
 from db import db
 from typing import Optional, List, Dict, Any, Tuple
@@ -402,6 +403,8 @@ class SharedBlockSource:
 
 
 SHARED_BLOCKS = SharedBlockSource()
+# Contracts the discovery loop saw transactions to; the fast sweeper re-reads only drops that show up here.
+ACTIVITY = ChainActivity()
 
 
 def run_discovery_loop():
@@ -469,6 +472,7 @@ def run_discovery_loop():
 
                 txs = block.get("transactions", [])
                 print(f"[📡 BSC Block #{b}] {len(txs)} txs", flush=True)
+                ACTIVITY.note_block(b, txs)
 
                 for tx in txs:
                     tx_h = tx.get("hash")
@@ -628,13 +632,19 @@ SUPPLY_PROBE_INTERVAL_SEC = 3600.0
 # contracts per batched RPC request in fast_sweep_batch (BscRpcClient falls back to single calls if refused).
 # Not above BscRpcClient.BATCH_CHUNK: three of the public endpoints refuse batches larger than ~30.
 SWEEP_BATCH_SIZE = 30
-# Hot-lane contracts whose minted count hasn't moved for SWEEP_QUIET_AFTER_SEC are read only every
-# SWEEP_QUIET_EVERY-th cycle (once a minute instead of every 15 s); a change puts them back on every cycle.
-# Re-reading ~1,000 unchanged contracts every 15 s was most of the worker's outbound (billed) traffic.
-SWEEP_QUIET_AFTER_SEC = 60.0
-SWEEP_QUIET_EVERY = 4
-# contract (lowercase) -> when the sweeper last saw it change (or first saw it)
-_sweep_last_change: Dict[str, float] = {}
+# The sweeper runs every SWEEP_INTERVAL_SEC but re-reads only the drops that had on-chain activity since the last
+# cycle (chain.activity: a transaction to the drop or to its core() companion). Polling every live drop every 15 s,
+# changed or not, was ~75% of the worker's outbound (billed) traffic.
+SWEEP_INTERVAL_SEC = 15
+# Safety net for what that misses (blocks the discovery loop skipped while catching up, a drop minted through another
+# contract such as a launchpad): every live drop is still re-read once per SWEEP_FULL_ROTATION_SEC, a slice per cycle,
+# so the load stays even.
+SWEEP_FULL_ROTATION_SEC = float(os.environ.get("SWEEP_FULL_ROTATION_SEC", 1800))
+# A drop whose count moved without any transaction to it is minted through another contract. Once the rotation finds
+# one, it is re-read every cycle until INDIRECT_WATCH_SEC have passed without such a change.
+INDIRECT_WATCH_SEC = 3600.0
+# contract (lowercase) -> re-read it every cycle until this time
+_indirect_until: Dict[str, float] = {}
 # contract -> its core() companion address (or None); analyze_contract reads supply from both
 _core_addr_cache: Dict[str, Optional[str]] = {}
 
@@ -771,24 +781,49 @@ def fast_sweep_batch(rpc: monitor.BscRpcClient, items: list) -> list:
     return results
 
 
-def _split_by_activity(items: list, now: float) -> Tuple[list, list]:
-    """(hot, quiet): quiet ones haven't changed for SWEEP_QUIET_AFTER_SEC. A contract seen for the first time counts
-    as just changed, so it is swept every cycle until it has been quiet for that long."""
-    hot, quiet = [], []
-    for it in items:
-        last = _sweep_last_change.setdefault((it.get("contract") or "").lower(), now)
-        (hot if now - last < SWEEP_QUIET_AFTER_SEC else quiet).append(it)
-    return hot, quiet
+def _rotation_size(active_count: int) -> int:
+    """Drops per cycle so the full rotation covers every live drop once per SWEEP_FULL_ROTATION_SEC."""
+    cycles = max(SWEEP_FULL_ROTATION_SEC / SWEEP_INTERVAL_SEC, 1.0)
+    return max(1, -(-active_count // int(cycles)))
 
 
-def _note_sweep_changes(results: list, now: float, active: Optional[set] = None) -> None:
-    """Records which swept contracts changed; drops entries for contracts no longer active (when `active` is given)."""
-    for c, _minted, _supply, _holders, changed in results:
-        if c and changed:
-            _sweep_last_change[c.lower()] = now
-    if active is not None and len(_sweep_last_change) > 2 * max(len(active), 1000):
-        for c in [c for c in _sweep_last_change if c not in active]:
-            del _sweep_last_change[c]
+def _was_touched(contract: str, touched: set) -> bool:
+    """True if a transaction went to the drop or to its core() companion (`touched` holds lowercase addresses)."""
+    core = _core_addr_cache.get(contract)
+    return contract.lower() in touched or bool(core and core.lower() in touched)
+
+
+def _sweep_targets(active: list, touched: Optional[set], offset: int) -> Tuple[list, int]:
+    """The drops to re-read this cycle and the rotation offset to continue from.
+
+    Every drop that was touched (see _was_touched) or is on the indirect-mint watch, plus the next slice of the full
+    rotation. touched=None means the activity is unknown (the first cycle after a start, or the tracker overflowed):
+    then every live drop is read once."""
+    if touched is None:
+        return list(active), offset
+    targets, picked = [], set()
+    for it in active:
+        c = it.get("contract") or ""
+        if _was_touched(c, touched) or c.lower() in _indirect_until:
+            targets.append(it)
+            picked.add(id(it))
+    batch, offset = _next_cold_batch(active, offset, _rotation_size(len(active)))
+    for it in batch:
+        if id(it) not in picked:
+            targets.append(it)
+            picked.add(id(it))
+    return targets, offset
+
+
+def _note_indirect_changes(results: list, touched: Optional[set], now: float) -> None:
+    """Puts drops whose count moved without a transaction to them on the every-cycle watch (or extends it), and drops
+    expired entries. Skipped when the activity is unknown: then a change says nothing about how the drop is minted."""
+    if touched is not None:
+        for c, _minted, _supply, _holders, changed in results:
+            if c and changed and not _was_touched(c, touched):
+                _indirect_until[c.lower()] = now + INDIRECT_WATCH_SEC
+    for c in [c for c, until in _indirect_until.items() if until <= now]:
+        del _indirect_until[c]
 
 
 def _next_cold_batch(items: list, offset: int, size: int = 50):
@@ -820,18 +855,23 @@ def _print_sniper_alerts(alerts: List[Dict[str, Any]], max_lines: int = MAX_SNIP
 
 
 def run_fast_track_progress_sweeper_loop():
-    """Every 15s, refreshes on-chain minted/supply for active drops. Drops past 45% minted or with
-    50+ holders are swept every cycle; the rest in batches of 50 every 4th cycle."""
-    print("[⚡ Fast-Track Sweeper] Initializing 15-second Tiered Progress Sweeper...", flush=True)
+    """Every 15 s, refreshes on-chain minted/supply for the live drops that had on-chain activity since the last cycle
+    (see chain.activity), plus a slice of a slow rotation that re-reads every live drop once per
+    SWEEP_FULL_ROTATION_SEC. The first cycle after a start reads every live drop."""
+    print("[⚡ Fast-Track Sweeper] Initializing 15-second activity-driven progress sweeper...", flush=True)
     time.sleep(3)
     rpc = monitor.BscRpcClient(monitor.RPC_ENDPOINTS)
 
-    lane2_counter = 0
-    lane2_offset = 0
-    quiet_counter = 0
+    rotation_offset = 0
+    first_cycle = True
 
     while True:
         try:
+            # Taken every cycle, even when nothing is swept, so activity never piles up.
+            touched = ACTIVITY.take()
+            if first_cycle:
+                touched = None
+
             with history_lock:
                 history = get_shared_history()
                 healed = heal_slot_caps(history)
@@ -850,7 +890,7 @@ def run_fast_track_progress_sweeper_loop():
                 print(f"[🎯 Snipe Ready] {len(demoted)} stored 'ready' flags no longer pass the rule: cleared", flush=True)
 
             if not history:
-                time.sleep(15)
+                time.sleep(SWEEP_INTERVAL_SEC)
                 continue
 
             active_contracts = [
@@ -861,38 +901,11 @@ def run_fast_track_progress_sweeper_loop():
             ]
 
             if not active_contracts:
-                time.sleep(15)
+                time.sleep(SWEEP_INTERVAL_SEC)
                 continue
 
-            lane1_items = []
-            lane2_items = []
-
-            for item in active_contracts:
-                tot = item.get("total_minted", 0) or 0
-                sup = _cap_of(item) or 0
-                holders = max(item.get("holders") or 0, item.get("holders_estimate") or 0)
-                pct = (tot / sup * 100.0) if sup > 0 else 0.0
-
-                if pct >= 45.0 or holders >= 50:
-                    lane1_items.append(item)
-                else:
-                    lane2_items.append(item)
-
-            now = time.time()
-            hot_items, quiet_items = _split_by_activity(lane1_items, now)
-            quiet_counter += 1
-            sweep_targets = list(hot_items)
-            if quiet_counter >= SWEEP_QUIET_EVERY:
-                sweep_targets.extend(quiet_items)
-                quiet_counter = 0
-
-            lane2_counter += 1
-            if lane2_counter >= 4 or not lane1_items:
-                # A bounded batch of cold contracts per cycle, to avoid exhausting the RPC pool. The batch
-                # moves along the list each time, so every cold contract is eventually swept.
-                batch, lane2_offset = _next_cold_batch(lane2_items, lane2_offset)
-                sweep_targets.extend(batch)
-                lane2_counter = 0
+            sweep_targets, rotation_offset = _sweep_targets(active_contracts, touched, rotation_offset)
+            first_cycle = False
 
             if sweep_targets:
                 updates_count = 0
@@ -900,8 +913,7 @@ def run_fast_track_progress_sweeper_loop():
                 changed_items = []
 
                 sweep_results = fast_sweep_batch(rpc, sweep_targets)
-                _note_sweep_changes(sweep_results, now,
-                                    {(x.get("contract") or "").lower() for x in active_contracts})
+                _note_indirect_changes(sweep_results, touched, time.time())
 
                 # Apply under the lock: other threads read and mutate the same history items.
                 with history_lock:
@@ -960,7 +972,7 @@ def run_fast_track_progress_sweeper_loop():
         except Exception as e:
             print(f"[⚠️ Fast-Track Sweeper Error] {e}", flush=True)
 
-        time.sleep(15)
+        time.sleep(SWEEP_INTERVAL_SEC)
 
 
 # One request covers up to 30 token addresses and returns the most liquid pair for each. The older
