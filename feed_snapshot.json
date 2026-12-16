@@ -128,18 +128,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2559.3,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.559e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -271,18 +260,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2546.6,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.546e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -412,18 +390,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2557.91,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.557e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -548,18 +515,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -691,18 +647,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2546.32,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.546e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -832,18 +777,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2546.32,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.546e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -975,18 +909,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2546.32,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.546e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -1116,18 +1039,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2558.83,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.558e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -1259,18 +1171,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2558.83,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.558e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -1402,18 +1303,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2567.38,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.567e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -1545,18 +1435,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2558.83,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.558e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -1688,18 +1567,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2546.32,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.546e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -1828,18 +1696,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -1968,18 +1825,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -2108,18 +1954,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -2248,18 +2083,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2600.11,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.6e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -2388,18 +2212,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -2521,27 +2334,10 @@
     },
     "secondary_transfers": 0,
     "secondary_sales_count": 0,
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     },
     "has_mint_calldata": true
   },
@@ -2673,18 +2469,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -2814,18 +2599,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2549.48,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.549e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -2950,18 +2724,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2484.86,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.484e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -3091,18 +2854,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 15504.09,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 1.55e-05,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -3233,18 +2985,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -3373,18 +3114,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -3514,18 +3244,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2760.41,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.76e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -3657,18 +3376,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2554.61,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.554e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -3800,18 +3508,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2555.81,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.555e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -3940,18 +3637,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2671.1,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.671e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -4080,18 +3766,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -4219,18 +3894,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -4359,18 +4023,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2455.73,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.455e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -4498,18 +4151,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -4638,18 +4280,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2470.28,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.47e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -4778,18 +4409,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2500.46,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.5e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -4918,18 +4538,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2461.53,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.461e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -5059,18 +4668,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2549.22,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.549e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -5189,27 +4787,10 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     }
   },
   {
@@ -5339,18 +4920,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2538.23,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.538e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -5443,18 +5013,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2564.18,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.564e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -5583,18 +5142,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2604.07,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.604e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -5723,18 +5271,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -5865,18 +5402,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6005,18 +5531,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 3081.32,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 3.081e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6145,18 +5660,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6287,18 +5791,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6427,18 +5920,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6567,18 +6049,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6707,18 +6178,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6848,18 +6308,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2543.46,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.543e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -6988,18 +6437,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -7129,18 +6567,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2559.61,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.559e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -7269,18 +6696,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -7409,18 +6825,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -7549,18 +6954,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -7691,18 +7085,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -7827,18 +7210,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -7969,18 +7341,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -8111,18 +7472,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -8253,18 +7603,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -8395,18 +7734,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -8535,18 +7863,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -8677,18 +7994,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -8780,18 +8086,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -8920,18 +8215,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -9062,18 +8346,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -9202,18 +8475,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -9342,18 +8604,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -9484,18 +8735,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -9625,18 +8865,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2550.91,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.55e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -9765,18 +8994,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -9907,18 +9125,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -10047,18 +9254,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -10189,18 +9385,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -10329,18 +9514,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -10471,18 +9645,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -10613,18 +9776,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -10755,18 +9907,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -10897,18 +10038,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -11037,18 +10167,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -11177,18 +10296,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -11319,18 +10427,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -11461,18 +10558,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -11603,18 +10689,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -11745,18 +10820,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -11885,18 +10949,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12027,18 +11080,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12168,18 +11210,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2578.68,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.578e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12308,18 +11339,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12448,18 +11468,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12589,18 +11598,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2553.35,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.553e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12730,18 +11728,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2575.24,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.575e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12873,18 +11860,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 7876.37,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 7.876e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -12999,27 +11975,10 @@
       "insider": 0.0
     },
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     }
   },
   {
@@ -13134,27 +12093,10 @@
       "insider": 0.0
     },
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     }
   },
   {
@@ -13269,27 +12211,10 @@
       "insider": 0.0
     },
     "master_implementation": "0x7330d8865f4b6800b72bdd73e2007833a5d45c94",
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     }
   },
   {
@@ -13421,18 +12346,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2551.33,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.551e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -13561,18 +12475,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -13703,18 +12606,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -13846,18 +12738,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2546.68,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.546e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -13989,18 +12870,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2555.44,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.555e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -14126,18 +12996,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2570.03,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.57e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -14266,18 +13125,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -14406,18 +13254,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -14548,18 +13385,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -14688,18 +13514,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -14828,18 +13643,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -14970,18 +13774,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -15110,18 +13903,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -15213,18 +13995,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -15355,18 +14126,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -15496,18 +14256,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2586.75,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.586e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -15636,18 +14385,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -15776,18 +14514,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -15917,18 +14644,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2572.49,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.572e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -16057,18 +14773,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -16199,18 +14904,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -16342,18 +15036,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2555.74,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.555e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -16484,18 +15167,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -16625,18 +15297,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2567.32,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.567e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -16766,18 +15427,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2551.4,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.551e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -16907,18 +15557,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2550.45,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.55e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -17048,18 +15687,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2570.84,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.57e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -17188,18 +15816,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -17328,18 +15945,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -17475,18 +16081,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2553.61,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.553e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -17618,18 +16213,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2558.48,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.558e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -17744,27 +16328,10 @@
       "insider": 0.0
     },
     "master_implementation": "0x46862924e2a229170ebd065e24a0da72af58a986",
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     }
   },
   {
@@ -17896,18 +16463,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2550.2,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.55e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -18062,27 +16618,10 @@
     },
     "secondary_transfers": 0,
     "secondary_sales_count": 0,
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     },
     "holders_onchain": 132,
     "holders_counted_at": 1797403426.319072,
@@ -18215,18 +16754,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2578.91,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.578e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -18356,18 +16884,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2586.01,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.586e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -18499,18 +17016,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2568.58,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.568e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -18639,18 +17145,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2411.53,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.411e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -18779,18 +17274,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2551.02,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.551e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -18919,18 +17403,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2551.02,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.551e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19059,18 +17532,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2402.74,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.402e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19195,18 +17657,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 255986.0,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19335,18 +17786,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2399.25,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.399e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19475,18 +17915,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19618,18 +18047,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2642.3,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.642e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19704,18 +18122,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2551.28,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.551e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19790,18 +18197,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2551.28,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.551e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19876,18 +18272,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2540.21,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.54e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -19962,18 +18347,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2643.87,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.643e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -20103,18 +18477,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2551.13,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.551e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -20246,18 +18609,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2552.76,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.552e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -20377,27 +18729,10 @@
       "sniper": 0.0,
       "insider": 0.0
     },
-    "ath_profit_usd": null,
-    "ath_multiplier": null,
-    "current_profit_usd": null,
-    "current_multiplier": null,
-    "mint_cost_usd": null,
-    "secondary_price_usd": null,
     "server_metrics": {
       "excluded": false,
       "market_cap": null,
-      "secondary": false,
-      "profit": {
-        "sec_usd": 0.0,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": false
     },
     "has_mint_calldata": true
   },
@@ -20530,18 +18865,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2553.19,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.553e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -20673,18 +18997,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2548.11,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.548e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   },
   {
@@ -20814,18 +19127,7 @@
     "server_metrics": {
       "excluded": false,
       "market_cap": 2627.96,
-      "secondary": true,
-      "profit": {
-        "sec_usd": 2.627e-06,
-        "mint_usd": null,
-        "profit": null,
-        "ath_price_usd": null,
-        "ath_profit_usd": null,
-        "ath_multiplier": null,
-        "current_multiplier": null,
-        "is_sold": false,
-        "is_free": false
-      }
+      "secondary": true
     }
   }
 ]
