@@ -84,6 +84,31 @@
   --font-mono: 'JetBrains Mono', 'JetBrains Mono Fallback', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
+/* Maintenance notice (index.html): the scanner is paused and the data is frozen. Amber, because stale data is a risk to
+   anyone acting on it. Remove together with the element when tracking resumes. */
+.maintenance-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(255, 176, 32, 0.12);
+  border-bottom: 1px solid var(--risk-caution);
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  line-height: 1.4;
+  text-align: center;
+}
+
+.maintenance-notice strong {
+  color: var(--risk-caution);
+}
+
+.maintenance-notice__icon {
+  color: var(--risk-caution);
+  flex-shrink: 0;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
